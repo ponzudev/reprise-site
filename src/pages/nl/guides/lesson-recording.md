@@ -29,7 +29,7 @@ Na het importeren wordt de opname op je iPhone getranscribeerd en in zinnen opge
 
 1. Luister alles door en geef uitdrukkingen die je wilt gebruiken een bladwijzer. Veeg naar rechts over zinnen met formuleringen van je docent of stukken die je zelf niet kon zeggen
 2. Luister zin voor zin opnieuw. Tik op een zin om vanaf het begin daarvan af te spelen
-3. Spreek hardop. Met “Pauze na elke zin” volgt er na elke zin een pauze. Probeer de zinnen van je docent na te zeggen ([nazeggen](/nl/guides/repeating))
+3. Spreek hardop. Met “Speel door” en de “Pauzelengte” op “Zo lang als zinsdeel” volgt er na elke zin een pauze. Probeer de zinnen van je docent na te zeggen ([nazeggen](/nl/guides/repeating))
 4. Herhaal alleen de zinnen met een bladwijzer. Met “Alleen zinnen met bladwijzer herhalen” in de lijst met materialen oefen je ze uit al je materialen samen (Reprise Premium)
 
 ## Goed om te weten

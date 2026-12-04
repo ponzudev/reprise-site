@@ -29,7 +29,7 @@ Il existe trois méthodes.
 
 1. Écoutez l'enregistrement en entier et ajoutez des signets aux expressions que vous voulez réutiliser. Balayez vers la droite les formulations du professeur ou les passages que vous n'avez pas réussi à dire
 2. Réécoutez phrase par phrase. Touchez une phrase pour la lire depuis son début
-3. Parlez à voix haute. Avec « Pause après chaque phrase », une pause est insérée après chaque phrase. Imitez les phrases du professeur ([répétition](/fr/guides/repeating))
+3. Parlez à voix haute. Avec « Lecture continue » et la « Durée de la pause » réglée sur « Durée du segment », une pause est insérée après chaque phrase. Imitez les phrases du professeur ([répétition](/fr/guides/repeating))
 4. Révisez uniquement les phrases avec signet. Avec « Réviser uniquement les phrases avec signet » dans l'écran Supports, vous pratiquez à la suite les phrases de tous vos supports (Reprise Premium)
 
 ## Bon à savoir

@@ -27,7 +27,7 @@ Per l'overlapping servono l'audio e il suo testo. Con un audio senza testo, cos�
 Reprise trascrive l'audio importato direttamente sull'iPhone. Puoi usare quella trascrizione come copione.
 
 1. Importa l'audio. Viene diviso in frasi e gli viene associato il testo
-2. Imposta la modalità di riproduzione su “Tutto di seguito”. La frase in riproduzione viene evidenziata, così puoi seguirla con gli occhi mentre sovrapponi la voce
+2. Imposta la modalità di riproduzione su “Tutto di seguito” e la “Durata della pausa” su “Nessuna”. La frase in riproduzione viene evidenziata, così puoi seguirla con gli occhi mentre sovrapponi la voce
 3. Tocca una frase in cui sei andato fuori tempo per riascoltarla dall'inizio, oppure ripetila con “Ripeti 1 frase”
 4. Puoi regolare la velocità tra 0,5× e 2,0× senza cambiare l'intonazione
 

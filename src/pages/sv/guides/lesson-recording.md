@@ -29,7 +29,7 @@ När inspelningen har importerats transkriberas den på din iPhone och delas upp
 
 1. Lyssna igenom och bokmärk uttryck du vill använda. Svep åt höger på meningar med lärarens formuleringar eller där du själv inte fick fram det du ville säga
 2. Lyssna om en mening i taget. Tryck på en mening för att spela upp den från början
-3. Säg meningarna högt. Med ”Paus efter varje mening” kommer en paus efter varje mening. Härma lärarens meningar ([repeating](/sv/guides/repeating))
+3. Säg meningarna högt. Med ”Spela i följd” och ”Pauslängd” på ”Som frasen” kommer en paus efter varje mening. Härma lärarens meningar ([repeating](/sv/guides/repeating))
 4. Repetera bara de bokmärkta meningarna. Med ”Repetera bara bokmärkta meningar” i materiallistan kan du öva på dem från alla material på en gång (Reprise Premium)
 
 ## Bra att veta

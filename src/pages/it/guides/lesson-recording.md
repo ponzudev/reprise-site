@@ -29,7 +29,7 @@ Una volta importata, la registrazione viene trascritta direttamente sull'iPhone 
 
 1. Ascolta tutto dall'inizio alla fine e contrassegna le espressioni che vuoi usare. Per le espressioni dell'insegnante o i punti in cui non sei riuscito a dire qualcosa, scorri la frase verso destra
 2. Riascolta una frase alla volta. Tocca una frase per riprodurla dall'inizio
-3. Parla ad alta voce. Con “Pausa dopo ogni frase” viene inserita una pausa dopo ogni frase. Prova a ripetere le frasi dell'insegnante imitandole ([repeating](/it/guides/repeating))
+3. Parla ad alta voce. Con “Tutto di seguito” e la “Durata della pausa” su “Come il segmento” viene inserita una pausa dopo ogni frase. Prova a ripetere le frasi dell'insegnante imitandole ([repeating](/it/guides/repeating))
 4. Ripassa solo le frasi contrassegnate. Con “Ripassa solo le frasi contrassegnate” nella schermata dei materiali, puoi esercitarti su quelle di tutti i materiali insieme (Reprise Premium)
 
 ## Da sapere

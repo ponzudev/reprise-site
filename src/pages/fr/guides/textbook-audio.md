@@ -41,7 +41,7 @@ Seuls les morceaux téléchargés sur l'iPhone et sans DRM (protection contre la
 ## Comment s'entraîner
 
 - Écoutez d'abord avec le texte masqué. Pour les phrases que vous n'avez pas comprises, maintenez le doigt sur le bouton en forme d'œil pour vérifier le texte
-- Parlez à voix haute. Avec « Pause après chaque phrase », une pause adaptée à la durée de chaque phrase est insérée après celle-ci. Répétez jusqu'à pouvoir la dire sans regarder le livre ([répétition](/fr/guides/repeating))
+- Parlez à voix haute. Avec « Lecture continue » et la « Durée de la pause » réglée sur « Durée du segment », une pause adaptée à la durée de chaque phrase est insérée après celle-ci. Répétez jusqu'à pouvoir la dire sans regarder le livre ([répétition](/fr/guides/repeating))
 - Une fois à l'aise, suivez l'audio sans pause ([shadowing](/fr/guides/shadowing))
 - Ajoutez un signet aux phrases difficiles à dire. Balayez une phrase vers la droite pour la marquer et la réviser plus tard avec les autres
 - Pour un audio rapide, commencez vers 0,8×. La hauteur de la voix ne change pas

@@ -26,7 +26,7 @@ Repeating means pausing after every sentence, pressing play when you finish spea
 
 Reprise splits audio into sentences automatically, so you don't have to decide where to stop.
 
-1. Set the playback style to “Pause After Each Sentence”
+1. Set the playback style to “Play Through” and “Pause Length” to “Same as Phrase”
 2. When a sentence ends, a cue tone plays and a pause matched to the length of that sentence follows. Say the sentence during the pause
 3. When the pause ends, it moves on to the next sentence automatically. To keep practicing the same sentence, switch to “Loop 1 Sentence”
 

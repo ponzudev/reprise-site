@@ -30,7 +30,7 @@ Nu tik je gewoon op een zin om hem vanaf het begin opnieuw te horen.
 
 - Luister eerst alles door. Verberg de tekst en luister alsof je de zinnen markeert die je niet verstaat. Veeg naar rechts over een zin die je opvalt om er een bladwijzer aan toe te voegen
 - Controleer de zinnen die je niet verstond. Houd de knop met het oog ingedrukt om de tekst te zien. Herhaal de zin met “Herhaal 1 zin” tot je hem verstaat
-- Spreek hardop. Met “Pauze na elke zin” volgt er na elke zin een pauze. Zo kun je [nazeggen](/nl/guides/repeating) of [shadowing](/nl/guides/shadowing) oefenen
+- Spreek hardop. Bij “Speel door” bepaal je met de “Pauzelengte” de stilte na elke zin: met een pauze kun je [nazeggen](/nl/guides/repeating), met “Geen” [shadowing](/nl/guides/shadowing) oefenen
 - Pas de snelheid aan. Begin bij snelle programma's rond 0,8 keer. De toonhoogte verandert niet
 
 Je hoeft niet een hele lange aflevering te oefenen. Alleen de eerste 1 à 2 minuten steeds herhalen is ook een manier om het vol te houden.

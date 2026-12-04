@@ -30,7 +30,7 @@ Ora basta toccare una frase per riascoltarla dall'inizio.
 
 - Prima ascolta tutto dall'inizio alla fine. Nascondi il testo e ascolta come se dovessi segnare le frasi che non capisci. Scorri verso destra le frasi che ti interessano per contrassegnarle
 - Controlla le frasi che non hai capito. Tieni premuto il pulsante con l'occhio per vedere il testo. Con “Ripeti 1 frase”, ripetile finché non le capisci
-- Parla ad alta voce. Con “Pausa dopo ogni frase” viene inserita una pausa dopo ogni frase. Puoi usarla per il [repeating](/it/guides/repeating) o lo [shadowing](/it/guides/shadowing)
+- Parla ad alta voce. Con “Tutto di seguito”, la “Durata della pausa” regola il silenzio dopo ogni frase: con una pausa per il [repeating](/it/guides/repeating), su “Nessuna” per lo [shadowing](/it/guides/shadowing)
 - Regola la velocità. Per i programmi veloci, parti da circa 0,8×. L'intonazione non cambia
 
 Non serve esercitarsi su tutto un episodio lungo. Anche ripetere solo i primi 1–2 minuti è un modo facile per essere costanti.

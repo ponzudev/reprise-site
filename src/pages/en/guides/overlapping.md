@@ -27,7 +27,7 @@ Overlapping needs audio and its text. Audio that comes without a text can't be u
 Reprise transcribes the audio you import on your iPhone, and you can use that transcript as your script.
 
 1. Import audio. It is split into sentences, with text for each
-2. Set the playback style to “Play Through.” The sentence currently playing is highlighted, so follow it with your eyes as you speak along
+2. Set the playback style to “Play Through” and “Pause Length” to “None.” The sentence currently playing is highlighted, so follow it with your eyes as you speak along
 3. Tap a sentence where you got out of sync to hear it again from the start, or repeat it with “Loop 1 Sentence”
 4. You can adjust the speed between 0.5× and 2.0× without changing the pitch
 

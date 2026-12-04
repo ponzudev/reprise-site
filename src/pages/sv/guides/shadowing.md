@@ -36,7 +36,7 @@ Studiematerial för shadowing har manus och uppdelningar som är lätta att öva
 Reprise är en språkspelare som transkriberar importerat ljud på din iPhone och automatiskt delar upp det i meningar. Du kan gå igenom stegen ovan på en enda skärm.
 
 1. Importera ljud. Med ”+” väljer du bland podcaster, filer, inspelning och inklistrad text. När ljudet har importerats delas det automatiskt upp i meningar
-2. Ställ uppspelningsläget på ”Spela oavbrutet” och lyssna igenom. Med ögonknappen längst till vänster i kontrollpanelen kan du dölja texten
+2. Ställ uppspelningsläget på ”Spela i följd” och ”Pauslängd” på ”Ingen”, och lyssna igenom. Med ögonknappen längst till vänster i kontrollpanelen kan du dölja texten
 3. Kontrollera med texten. Texten visas bara medan du håller ned ögonknappen. Tryck på en mening du inte uppfattade för att lyssna på den igen från början
 4. Följ ljudet. Ställ in hastigheten mellan 0,5 och 2,0 gånger (tonhöjden ändras inte). Börja gärna kring 0,8 gånger
 5. Upprepa meningarna där du fastnade. Med uppspelningsläget ”Loopa 1 mening” upprepas bara den meningen. Om du sveper åt höger på en mening får den ett bokmärke, så att du kan repetera alla senare (repetitionen ingår i Reprise Premium)

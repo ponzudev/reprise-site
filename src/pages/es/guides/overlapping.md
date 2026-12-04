@@ -27,7 +27,7 @@ Para el overlapping necesitas el audio y su texto. Con un audio que no tiene tex
 Reprise transcribe el audio importado en el propio iPhone. Puedes usar esa transcripción como guion.
 
 1. Importa el audio. Se divide en frases y se le añade el texto
-2. Pon el modo de reproducción en «Todo seguido». La frase que está sonando se ilumina, así que puedes seguirla con la vista mientras superpones tu voz
+2. Pon el modo de reproducción en «Todo seguido» y la «Duración de la pausa» en «Ninguna». La frase que está sonando se ilumina, así que puedes seguirla con la vista mientras superpones tu voz
 3. Si te desfasas en una frase, tócala para volver a escucharla desde el principio, o repítela con «Repetir 1 frase»
 4. Puedes ajustar la velocidad entre 0.5× y 2.0× sin que cambie el tono
 

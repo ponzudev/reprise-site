@@ -26,7 +26,7 @@ Bij nazeggen moet je steeds na elke zin pauzeren, weer op afspelen drukken als j
 
 Reprise deelt audio automatisch in zinnen op, dus je hoeft zelf niet te bepalen waar je stopt.
 
-1. Zet de afspeelstijl op “Pauze na elke zin”
+1. Zet de afspeelstijl op “Speel door” en de “Pauzelengte” op “Zo lang als zinsdeel”
 2. Als een zin is afgelopen, klinkt er een signaaltoon en volgt er een pauze die past bij de lengte van de zin die je hoorde. Zeg de zin in die pauze hardop
 3. Na de pauze gaat de app automatisch door naar de volgende zin. Wil je dezelfde zin blijven oefenen, kies dan “Herhaal 1 zin”
 

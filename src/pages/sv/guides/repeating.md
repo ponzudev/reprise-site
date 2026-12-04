@@ -26,7 +26,7 @@ Vid repeating måste du varje gång pausa efter en mening, starta igen när du h
 
 Reprise delar automatiskt upp ljudet i meningar, så du behöver inte själv bestämma var det ska stoppa.
 
-1. Ställ uppspelningsläget på ”Paus efter varje mening”
+1. Ställ uppspelningsläget på ”Spela i följd” och ”Pauslängd” på ”Som frasen”
 2. När en mening är slut hörs en signalton, och sedan kommer en paus som är lika lång som meningen du hörde. Säg meningen högt under pausen
 3. När pausen är slut går appen automatiskt vidare till nästa mening. Vill du fortsätta med samma mening väljer du ”Loopa 1 mening”
 

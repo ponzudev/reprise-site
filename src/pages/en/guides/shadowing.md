@@ -36,7 +36,7 @@ Shadowing materials come with a script and breaks that make practice easy. The p
 Reprise is a language-learning player that transcribes the audio you import on your iPhone and automatically splits it into sentences. You can go through the steps above on a single screen.
 
 1. Import audio. Tap “+” and choose a podcast, a file, a recording or pasted text. Once imported, it is split into sentences automatically
-2. Set the playback style to “Play Through” and listen all the way through. The eye button at the left end of the control panel hides the text
+2. Set the playback style to “Play Through” and “Pause Length” to “None,” then listen all the way through. The eye button at the left end of the control panel hides the text
 3. Check the text. The text appears only while you touch and hold the eye button. Tap a sentence you couldn't catch to hear it again from the start
 4. Follow the audio. Adjust the speed between 0.5× and 2.0× (the pitch doesn't change). Try around 0.8× to begin with
 5. Repeat the sentences you stumbled on. Set the playback style to “Loop 1 Sentence” to repeat just that sentence. Swipe a sentence to the right to bookmark it, and you can review your bookmarks together later (review requires Reprise Premium)

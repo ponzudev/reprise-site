@@ -27,7 +27,7 @@ Pour l'overlapping, il faut l'audio et son texte. Avec un audio sans texte, impo
 Reprise transcrit l'audio importé directement sur l'iPhone. Cette transcription peut vous servir de script.
 
 1. Importez l'audio. Il est découpé en phrases et accompagné de son texte
-2. Réglez le style de lecture sur « Lecture continue ». La phrase en cours de lecture s'affiche en surbrillance : suivez-la des yeux en superposant votre voix
+2. Réglez le style de lecture sur « Lecture continue » et la « Durée de la pause » sur « Aucune ». La phrase en cours de lecture s'affiche en surbrillance : suivez-la des yeux en superposant votre voix
 3. Touchez une phrase où vous avez décroché pour la réécouter depuis son début, ou répétez-la avec « Boucler 1 phrase »
 4. Vous pouvez régler la vitesse entre 0,5× et 2,0×, sans changer la hauteur de la voix
 

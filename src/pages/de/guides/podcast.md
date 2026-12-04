@@ -30,7 +30,7 @@ Jetzt reicht ein Tippen auf einen Satz, um ihn von seinem Anfang an noch einmal 
 
 - Hör zuerst einmal ganz durch. Blende den Text aus und hör so zu, als würdest du die Sätze markieren, die du nicht verstehst. Auf Sätzen, die dir auffallen, wischst du nach rechts, um ein Lesezeichen zu setzen
 - Prüf die Sätze, die du nicht verstanden hast. Halte die Augentaste gedrückt, um den Text zu sehen. Mit „1 Satz in Schleife“ wiederholst du einen Satz, bis du ihn verstehst
-- Sprich laut. Mit „Pause nach jedem Satz“ folgt auf jeden Satz eine Pause. So eignet es sich zum [Nachsprechen](/de/guides/repeating) oder zum [Shadowing](/de/guides/shadowing)
+- Sprich laut. Bei „Durchgehend abspielen“ legst du mit der „Pausenlänge“ die Stille nach jedem Satz fest: mit Pause zum [Nachsprechen](/de/guides/repeating), mit „Keine“ zum [Shadowing](/de/guides/shadowing)
 - Pass das Tempo an. Bei schnellen Sendungen fang etwa mit 0,8-fach an. Die Tonhöhe bleibt gleich
 
 Du musst nicht eine ganze lange Episode üben. Auch nur die ersten 1–2 Minuten zu wiederholen ist eine Methode, bei der du leicht dranbleibst.

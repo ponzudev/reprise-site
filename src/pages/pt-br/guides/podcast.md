@@ -30,7 +30,7 @@ Pronto: basta tocar em uma frase para ouvi-la de novo desde o início.
 
 - Primeiro, ouça o episódio inteiro. Com o texto oculto, ouça como quem vai marcar as frases que não entendeu. Deslize para a direita as frases que chamarem sua atenção para marcá-las
 - Confira as frases que você não entendeu. Mantenha o botão de olho pressionado para ver o texto. Com “Repetir 1 frase”, repita até conseguir entender
-- Fale em voz alta. Em “Pausa após cada frase”, entra uma pausa depois de cada frase. Serve para a [repetição](/pt-br/guides/repeating) e para o [shadowing](/pt-br/guides/shadowing)
+- Fale em voz alta. Em “Tudo seguido”, a “Duração da pausa” define o silêncio depois de cada frase: com pausa, serve para a [repetição](/pt-br/guides/repeating); em “Nenhuma”, para o [shadowing](/pt-br/guides/shadowing)
 - Ajuste a velocidade. Para programas rápidos, comece por volta de 0,8×. O tom não muda
 
 Não é preciso praticar o episódio inteiro. Repetir só os primeiros 1 ou 2 minutos também é uma forma fácil de manter o hábito.

@@ -29,7 +29,7 @@ Ao importar, o áudio é transcrito no iPhone e dividido em frases.
 
 1. Ouça do princípio ao fim e marque as expressões que quer usar. Nas formulações do professor ou nas partes que não conseguiu dizer, deslize a frase para a direita
 2. Volte a ouvir frase a frase. Toque numa frase para a reproduzir desde o início
-3. Fale em voz alta. Com “Pausa após cada frase”, é inserida uma pausa depois de cada frase. Experimente imitar as frases do professor ([repetição](/pt-pt/guides/repeating))
+3. Fale em voz alta. Com “Tudo seguido” e a “Duração da pausa” em “Igual ao fragmento”, é inserida uma pausa depois de cada frase. Experimente imitar as frases do professor ([repetição](/pt-pt/guides/repeating))
 4. Reveja só as frases marcadas. Em “Rever só as frases marcadas”, na lista de materiais, pode praticar juntas as frases marcadas de todos os materiais (Reprise Premium)
 
 ## O que deve saber

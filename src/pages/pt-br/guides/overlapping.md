@@ -27,7 +27,7 @@ Para o overlapping, você precisa do áudio e do texto dele. Com um áudio sem t
 O Reprise transcreve no próprio iPhone o áudio importado. Você pode usar essa transcrição como roteiro.
 
 1. Importe o áudio. Ele é dividido em frases e ganha um texto
-2. Escolha o modo de reprodução “Tudo seguido”. A frase que está tocando fica em destaque, então acompanhe com os olhos enquanto fala junto
+2. Escolha o modo de reprodução “Tudo seguido” e deixe a “Duração da pausa” em “Nenhuma”. A frase que está tocando fica em destaque, então acompanhe com os olhos enquanto fala junto
 3. Toque em uma frase em que você se perdeu para ouvi-la de novo desde o início, ou repita com “Repetir 1 frase”
 4. A velocidade pode ser ajustada entre 0,5× e 2,0×, sem mudar o tom
 

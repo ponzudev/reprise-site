@@ -26,7 +26,7 @@ Nel repeating, ogni volta devi mettere in pausa dopo ogni frase, riprendere la r
 
 Reprise divide automaticamente l'audio in frasi, quindi non devi decidere tu dove fermarti.
 
-1. Imposta la modalità di riproduzione su “Pausa dopo ogni frase”
+1. Imposta la modalità di riproduzione su “Tutto di seguito” e la “Durata della pausa” su “Come il segmento”
 2. Quando una frase finisce, suona un segnale acustico e viene inserita una pausa lunga quanto la frase ascoltata. Usa questa pausa per parlare
 3. Al termine della pausa si passa automaticamente alla frase successiva. Se vuoi continuare con la stessa frase, scegli “Ripeti 1 frase”
 

@@ -27,7 +27,7 @@ Voor overlapping heb je audio nodig en de tekst die erbij hoort. Met audio zonde
 Reprise transcribeert geïmporteerde audio op je iPhone. Die transcriptie kun je als tekst gebruiken.
 
 1. Importeer audio. De audio wordt in zinnen opgedeeld en krijgt een tekst
-2. Zet de afspeelstijl op “Speel door”. De zin die op dat moment klinkt, wordt opgelicht, zodat je met je ogen kunt meelezen terwijl je meespreekt
+2. Zet de afspeelstijl op “Speel door” en de “Pauzelengte” op “Geen”. De zin die op dat moment klinkt, wordt opgelicht, zodat je met je ogen kunt meelezen terwijl je meespreekt
 3. Tik op een zin waar je niet gelijk liep om hem vanaf het begin opnieuw te horen, of herhaal hem met “Herhaal 1 zin”
 4. De snelheid stel je in tussen 0,5 en 2,0 keer, zonder dat de toonhoogte verandert
 

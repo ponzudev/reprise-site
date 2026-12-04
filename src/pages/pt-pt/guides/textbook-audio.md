@@ -41,7 +41,7 @@ Só é possível importar músicas sem DRM (proteção contra cópia) que esteja
 ## Como praticar
 
 - Comece por ouvir com o texto oculto. Nas frases que não percebeu, mantenha premido o botão do olho para confirmar o texto
-- Fale em voz alta. Com “Pausa após cada frase”, é inserida depois de cada frase uma pausa com a duração dessa frase. Repita até conseguir dizer a frase sem olhar para o livro ([repetição](/pt-pt/guides/repeating))
+- Fale em voz alta. Com “Tudo seguido” e a “Duração da pausa” em “Igual ao fragmento”, é inserida depois de cada frase uma pausa com a duração dessa frase. Repita até conseguir dizer a frase sem olhar para o livro ([repetição](/pt-pt/guides/repeating))
 - Quando já tiver prática, siga o áudio sem pausas ([shadowing](/pt-pt/guides/shadowing))
 - Marque as frases difíceis de dizer. Ao deslizar uma frase para a direita, ela fica marcada e pode revê-la mais tarde com as outras
 - Nos áudios rápidos, comece por volta de 0,8x. O tom não muda

@@ -41,7 +41,7 @@ Si possono importare i brani scaricati sull'iPhone e senza DRM (protezione dalla
 ## Come esercitarsi
 
 - Prima ascolta con il testo nascosto. Per le frasi che non hai capito, tieni premuto il pulsante con l'occhio per controllare il testo
-- Parla ad alta voce. Con “Pausa dopo ogni frase”, dopo ogni frase viene inserita una pausa lunga quanto la frase. Ripeti finché non riesci a dirla senza guardare il libro ([repeating](/it/guides/repeating))
+- Parla ad alta voce. Con “Tutto di seguito” e la “Durata della pausa” su “Come il segmento”, dopo ogni frase viene inserita una pausa lunga quanto la frase. Ripeti finché non riesci a dirla senza guardare il libro ([repeating](/it/guides/repeating))
 - Quando ci hai preso la mano, segui l'audio senza pause ([shadowing](/it/guides/shadowing))
 - Contrassegna le frasi difficili da dire. Scorrendo una frase verso destra la contrassegni e puoi ripassarla più tardi insieme alle altre
 - Per gli audio veloci, parti da circa 0,8×. L'intonazione non cambia

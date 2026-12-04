@@ -30,7 +30,7 @@ Il vous suffit ensuite de toucher une phrase pour la réécouter depuis son déb
 
 - Écoutez d'abord l'épisode en entier. Masquez le texte et écoutez en repérant les phrases que vous ne comprenez pas. Balayez vers la droite les phrases qui vous intéressent pour leur ajouter un signet
 - Vérifiez les phrases que vous n'avez pas comprises. Maintenez le doigt sur le bouton en forme d'œil pour voir le texte. Avec « Boucler 1 phrase », répétez la phrase jusqu'à la comprendre
-- Parlez à voix haute. Avec « Pause après chaque phrase », une pause est insérée après chaque phrase. Idéal pour la [répétition](/fr/guides/repeating) ou le [shadowing](/fr/guides/shadowing)
+- Parlez à voix haute. Avec « Lecture continue », la « Durée de la pause » règle le silence après chaque phrase : avec une pause pour la [répétition](/fr/guides/repeating), sur « Aucune » pour le [shadowing](/fr/guides/shadowing)
 - Adaptez la vitesse. Pour une émission rapide, commencez vers 0,8×. La hauteur de la voix ne change pas
 
 Inutile de travailler un long épisode en entier. Répéter seulement les une ou deux premières minutes est aussi une façon de tenir sur la durée.

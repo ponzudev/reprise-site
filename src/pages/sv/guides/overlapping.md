@@ -27,7 +27,7 @@ För overlapping behöver du ljudet och texten till det. Ljud som saknar text ka
 Reprise transkriberar importerat ljud på din iPhone. Transkriptionen kan du använda som manus.
 
 1. Importera ljud. Det delas upp i meningar och får en text
-2. Ställ uppspelningsläget på ”Spela oavbrutet”. Meningen som spelas just nu visas markerad, så att du kan följa den med blicken medan du läser samtidigt
+2. Ställ uppspelningsläget på ”Spela i följd” och ”Pauslängd” på ”Ingen”. Meningen som spelas just nu visas markerad, så att du kan följa den med blicken medan du läser samtidigt
 3. Tryck på en mening där du kom ur takt för att lyssna igen från dess början, eller upprepa den med ”Loopa 1 mening”
 4. Hastigheten kan ställas in mellan 0,5 och 2,0 gånger utan att tonhöjden ändras
 

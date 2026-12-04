@@ -32,7 +32,7 @@ Om du rapporterar ett fel hjälper följande uppgifter oss att svara snabbare:
 
 Det är en guide som läggs till första gången du öppnar appen. Tre spår (sammanlagt cirka 4 minuter) presenterar funktionerna med röst, och du kan prova samma steg medan du lyssnar. Rösten är syntetisk.
 
-- **Lyssna mening för mening och upprepa** – att trycka på en mening, tystnaden (pausen) efter varje mening och ”Pauslängd”, uppspelningslägena (Spela oavbrutet / Paus efter varje mening / Loopa 1 mening), hastighet, att dölja texten och bokmärken
+- **Lyssna mening för mening och upprepa** – att trycka på en mening, tystnaden (pausen) efter varje mening och ”Pauslängd”, uppspelningslägena (Spela i följd / Loopa 1 mening), hastighet, att dölja texten och bokmärken
 - **Rätta uppdelning och text** – att slå ihop en mening som klippts av mitt i och ångra det, att dela upp i fraser eller ordgrupper, ”Justera den här meningen” och att dela upp hela spåret igen. En mening är avsiktligt avklippt mitt i, så att du kan prova att slå ihop
 - **Tala högt och fortsätt** – shadowing och repeating, Tydlighetskoll, repetition av bokmärkta meningar, studieloggen och att lägga till material
 

@@ -26,7 +26,7 @@ Beim Nachsprechen musst du jedes Mal nach einem Satz anhalten, nach dem Sprechen
 
 Reprise teilt Audio automatisch in Sätze, du musst also nicht selbst entscheiden, wo angehalten wird.
 
-1. Stell die Wiedergabeart auf „Pause nach jedem Satz“
+1. Stell die Wiedergabeart auf „Durchgehend abspielen“ und die „Pausenlänge“ auf „Wie die Phrase“
 2. Nach jedem Satz ertönt ein Signalton, und es folgt eine Pause, die so lang ist wie der gehörte Satz. Sprich in dieser Pause
 3. Nach der Pause geht es automatisch zum nächsten Satz. Willst du beim selben Satz bleiben, wähle „1 Satz in Schleife“
 

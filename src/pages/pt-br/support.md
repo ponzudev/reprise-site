@@ -32,7 +32,7 @@ Ao relatar um problema, estas informações nos ajudam a responder mais rápido:
 
 É um tutorial adicionado na primeira vez que você abre o app. Três faixas (cerca de 4 minutos no total) apresentam os recursos por voz, e você pode testar cada passo enquanto ouve. A voz é sintetizada.
 
-- **Ouça frase por frase e repita** — tocar em uma frase, o silêncio (pausa) depois de cada frase e a “Duração da pausa”, os modos de reprodução (Tudo seguido / Pausa após cada frase / Repetir 1 frase), a velocidade, ocultar o texto e os marcadores
+- **Ouça frase por frase e repita** — tocar em uma frase, o silêncio (pausa) depois de cada frase e a “Duração da pausa”, os modos de reprodução (Tudo seguido / Repetir 1 frase), a velocidade, ocultar o texto e os marcadores
 - **Corrija as divisões e o texto** — unir uma frase que foi cortada no meio e desfazer a união, dividir em trechos ou blocos, “Ajustar esta frase” e dividir a faixa inteira de novo. Uma frase foi cortada no meio de propósito para você testar a união
 - **Fale em voz alta e continue** — shadowing e repetição, Teste de clareza, revisão das frases marcadas, registro de estudo e como adicionar materiais
 

@@ -41,7 +41,7 @@ Je kunt nummers zonder DRM (kopieerbeveiliging) importeren die op je iPhone zijn
 ## Zo pak je het oefenen aan
 
 - Verberg eerst de tekst en luister. Houd bij zinnen die je niet verstond de knop met het oog ingedrukt om de tekst te controleren
-- Spreek hardop. Met “Pauze na elke zin” volgt er na elke zin een pauze die past bij de lengte van die zin. Herhaal tot je de zin kunt zeggen zonder in het boek te kijken ([nazeggen](/nl/guides/repeating))
+- Spreek hardop. Met “Speel door” en de “Pauzelengte” op “Zo lang als zinsdeel” volgt er na elke zin een pauze die past bij de lengte van die zin. Herhaal tot je de zin kunt zeggen zonder in het boek te kijken ([nazeggen](/nl/guides/repeating))
 - Gaat dat goed, volg de audio dan zonder pauzes ([shadowing](/nl/guides/shadowing))
 - Geef zinnen die lastig te zeggen zijn een bladwijzer. Veeg naar rechts over een zin om hem te markeren, dan kun je die zinnen later samen herhalen
 - Begin bij snelle audio rond 0,8 keer. De toonhoogte verandert niet
