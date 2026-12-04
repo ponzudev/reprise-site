@@ -36,7 +36,7 @@ Les supports conçus pour le shadowing sont fournis avec une transcription et de
 Reprise est un lecteur pour apprendre les langues qui transcrit l'audio importé directement sur l'iPhone et le découpe automatiquement en phrases. Vous pouvez suivre les étapes ci-dessus sur un seul écran.
 
 1. Importez l'audio. Depuis « + », choisissez un podcast, un fichier, un enregistrement ou un texte collé. À l'importation, l'audio est automatiquement découpé en phrases
-2. Réglez le style de lecture sur « Lecture continue » et écoutez l'audio en entier. Le bouton en forme d'œil, tout à gauche du panneau de commandes, masque le texte
+2. Réglez le style de lecture sur « Lecture continue » et la « Durée de la pause » sur « Aucune », puis écoutez l'audio en entier. Le bouton en forme d'œil, tout à gauche du panneau de commandes, masque le texte
 3. Vérifiez avec le texte. Le texte s'affiche tant que vous maintenez le doigt sur le bouton en forme d'œil. Touchez une phrase que vous n'avez pas comprise pour la réécouter depuis son début
 4. Suivez l'audio. Réglez la vitesse entre 0,5× et 2,0× (la hauteur de la voix ne change pas). Commencez vers 0,8×
 5. Répétez les phrases qui ont accroché. Avec le style de lecture « Boucler 1 phrase », seule cette phrase est répétée. Balayez une phrase vers la droite pour lui ajouter un signet et la réviser plus tard avec les autres (la révision est réservée à Reprise Premium)

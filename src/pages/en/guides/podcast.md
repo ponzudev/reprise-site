@@ -30,7 +30,7 @@ Now you can tap any sentence to hear it again from the start.
 
 - First, listen all the way through. Hide the text and listen as if you were marking the sentences you can't catch. Swipe a sentence that catches your attention to the right to bookmark it
 - Check the sentences you missed. Touch and hold the eye button to see the text. Use “Loop 1 Sentence” to repeat a sentence until you can catch it
-- Speak out loud. With “Pause After Each Sentence,” a pause follows each sentence, which you can use for [repeating](/en/guides/repeating) or [shadowing](/en/guides/shadowing)
+- Speak out loud. With “Play Through,” “Pause Length” sets the pause after each sentence: add a pause for [repeating](/en/guides/repeating), or choose “None” for [shadowing](/en/guides/shadowing)
 - Match the speed. For fast shows, start around 0.8×. The pitch doesn't change
 
 You don't need to practice an entire long episode. Repeating just the first 1–2 minutes is an easy way to keep going.

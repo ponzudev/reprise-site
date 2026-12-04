@@ -32,7 +32,7 @@ If you are reporting a problem, these details help us answer faster:
 
 It is a tutorial added the first time you open the app. Three tracks (about 4 minutes in total) walk you through the features by voice, in your display language, and you can try each step as you listen. The voice is synthetic.
 
-- **Listen and Repeat, Sentence by Sentence** — tapping a sentence, the silence (pause) after each sentence and “Pause Length,” the playback styles (Play Through / Pause After Each Sentence / Loop 1 Sentence), speed, hiding the text, and bookmarks
+- **Listen and Repeat, Sentence by Sentence** — tapping a sentence, the silence (pause) after each sentence and “Pause Length,” the playback styles (Play Through / Loop 1 Sentence), speed, hiding the text, and bookmarks
 - **Fixing splits and text** — merging a sentence that was cut in the middle and undoing it, splitting into phrases or chunks, “Adjust This Sentence,” and splitting the whole track again. One sentence is cut in the middle on purpose so you can try merging
 - **Speaking practice** — shadowing and repeating, Clarity Check, reviewing bookmarked sentences, the Study Log, and adding materials
 

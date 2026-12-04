@@ -26,7 +26,7 @@ Na repetição, você precisa pausar depois de cada frase, dar play quando termi
 
 O Reprise divide o áudio em frases automaticamente, então você não precisa decidir onde parar.
 
-1. Escolha o modo de reprodução “Pausa após cada frase”
+1. Escolha o modo de reprodução “Tudo seguido” e deixe a “Duração da pausa” em “Igual ao trecho”
 2. Quando uma frase termina, toca um sinal sonoro e entra uma pausa do tamanho da frase que você ouviu. Fale durante essa pausa
 3. Quando a pausa acaba, o app passa sozinho para a próxima frase. Para continuar na mesma frase, use “Repetir 1 frase”
 

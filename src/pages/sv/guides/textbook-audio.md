@@ -41,7 +41,7 @@ Du kan importera låtar som är hämtade till din iPhone och saknar DRM (kopieri
 ## Så lägger du upp övningen
 
 - Lyssna först med texten dold. Kontrollera meningar du inte uppfattade genom att hålla ned ögonknappen och läsa texten
-- Säg meningarna högt. Med ”Paus efter varje mening” kommer det efter varje mening en paus som är lika lång som meningen. Upprepa tills du kan säga den utan att titta i boken ([repeating](/sv/guides/repeating))
+- Säg meningarna högt. Med ”Spela i följd” och ”Pauslängd” på ”Som frasen” kommer det efter varje mening en paus som är lika lång som meningen. Upprepa tills du kan säga den utan att titta i boken ([repeating](/sv/guides/repeating))
 - När du har vant dig följer du ljudet utan pauser ([shadowing](/sv/guides/shadowing))
 - Bokmärk meningar som är svåra att säga. Svep åt höger på en mening, så får den ett bokmärke, och du kan repetera alla senare
 - Snabbt ljud kan du börja lyssna på kring 0,8 gånger. Tonhöjden ändras inte

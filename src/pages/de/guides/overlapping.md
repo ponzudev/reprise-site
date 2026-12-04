@@ -27,7 +27,7 @@ Für Overlapping brauchst du das Audio und den zugehörigen Text. Mit Audio ohne
 Reprise transkribiert importiertes Audio auf dem iPhone. Diese Transkription kannst du als Textvorlage verwenden.
 
 1. Importiere Audio. Es wird in Sätze geteilt und bekommt einen Text
-2. Stell die Wiedergabeart auf „Durchgehend abspielen“. Der gerade laufende Satz wird hervorgehoben, sodass du ihm mit den Augen folgen und mitsprechen kannst
+2. Stell die Wiedergabeart auf „Durchgehend abspielen“ und die „Pausenlänge“ auf „Keine“. Der gerade laufende Satz wird hervorgehoben, sodass du ihm mit den Augen folgen und mitsprechen kannst
 3. Einen Satz, bei dem du aus dem Takt gekommen bist, tippst du an, um ihn von seinem Anfang an noch einmal zu hören, oder du wiederholst ihn mit „1 Satz in Schleife“
 4. Das Tempo stellst du zwischen 0,5- und 2,0-fach ein, ohne dass sich die Tonhöhe ändert
 

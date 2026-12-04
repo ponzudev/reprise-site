@@ -41,7 +41,7 @@ Só é possível importar músicas baixadas no iPhone e sem DRM (proteção cont
 ## Como praticar
 
 - Primeiro, ouça com o texto oculto. Para as frases que não entendeu, mantenha o botão de olho pressionado e confira o texto
-- Fale em voz alta. Em “Pausa após cada frase”, entra depois de cada frase uma pausa do tamanho dela. Repita até conseguir dizer a frase sem olhar o livro ([repetição](/pt-br/guides/repeating))
+- Fale em voz alta. Com “Tudo seguido” e a “Duração da pausa” em “Igual ao trecho”, entra depois de cada frase uma pausa do tamanho dela. Repita até conseguir dizer a frase sem olhar o livro ([repetição](/pt-br/guides/repeating))
 - Quando pegar o jeito, siga o áudio sem pausas ([shadowing](/pt-br/guides/shadowing))
 - Marque as frases difíceis de dizer. Ao deslizar uma frase para a direita, ela fica marcada e depois você pode revisar todas juntas
 - Para áudios rápidos, comece por volta de 0,8×. O tom não muda

@@ -29,7 +29,7 @@ Nach dem Import wird die Aufnahme auf dem iPhone transkribiert und in Sätze get
 
 1. Hör einmal ganz durch und setze Lesezeichen bei Ausdrücken, die du verwenden möchtest. Wische nach rechts auf Formulierungen deiner Lehrkraft oder Stellen, an denen du nicht weiterwusstest
 2. Hör Satz für Satz nach. Tippst du auf einen Satz, wird er von seinem Anfang an abgespielt
-3. Sprich laut. Mit „Pause nach jedem Satz“ folgt auf jeden Satz eine Pause. Sprich die Sätze deiner Lehrkraft nach ([Nachsprechen](/de/guides/repeating))
+3. Sprich laut. Mit „Durchgehend abspielen“ und der „Pausenlänge“ „Wie die Phrase“ folgt auf jeden Satz eine Pause. Sprich die Sätze deiner Lehrkraft nach ([Nachsprechen](/de/guides/repeating))
 4. Wiederhole nur die Sätze mit Lesezeichen. Mit „Nur Sätze mit Lesezeichen wiederholen“ in der Materialübersicht übst du sie gesammelt aus allen Materialien (Reprise Premium)
 
 ## Gut zu wissen

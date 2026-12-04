@@ -17,7 +17,7 @@
         "title": "Playback made for language practice",
         "items": [
           "0.5x to 2.0x speed without changing pitch",
-          "Pause After Each Sentence, Loop 1 Sentence or Play Through",
+          "Play Through or Loop 1 Sentence, each with its own pause length after the sentence",
           "Pauses between repeats as long as the phrase you just heard, with a cue tone, so you can say it back",
           "Skip back or forward 3 seconds (adjustable), jump to the previous or next sentence",
           "Hide Text button: touch and hold to peek, so checking your answer is quick",
@@ -125,7 +125,7 @@
         "title": "어학 연습을 위한 재생",
         "items": [
           "0.5~2.0배속(음정은 그대로)",
-          "문장마다 멈추기 / 1문장 반복 / 연속 재생",
+          "연속 재생 / 1문장 반복 (문장 뒤 포즈 길이는 각각 따로 설정)",
           "반복 사이 포즈: 방금 들은 구와 같은 길이의 무음을 신호음과 함께 넣어 주니, 그대로 따라 말해 보세요",
           "3초 뒤로·앞으로(초 수 변경 가능), 이전·다음 문장으로 이동",
           "본문 가리기 버튼: 길게 누르는 동안만 보여서 정답을 바로 확인할 수 있어요",
@@ -233,7 +233,7 @@
         "title": "为语言练习而设计的播放",
         "items": [
           "0.5 至 2.0 倍速，音调保持不变",
-          "逐句停顿、单句循环、连续播放",
+          "连续播放、单句循环（句后的停顿长度可分别设置）",
           "重复之间的停顿：插入与刚听到的短语等长的静音，并以提示音提醒，方便你开口复述",
           "后退或前进 3 秒（秒数可调），跳到上一句或下一句",
           "“隐藏文本”按钮：按住时才显示，核对答案又快又方便",
@@ -341,7 +341,7 @@
         "title": "為語言練習設計的播放",
         "items": [
           "0.5 至 2.0 倍速，音調維持不變",
-          "逐句停頓、單句循環、連續播放",
+          "連續播放、單句循環（句後的停頓長度可分別設定）",
           "重複之間的停頓：插入與剛聽到的片語等長的靜音，並以提示音提醒，方便你開口複述",
           "倒轉或快轉 3 秒（秒數可調整），跳到上一句或下一句",
           "「隱藏文字」按鈕：按住時才會顯示，對答案快速又方便",
@@ -449,7 +449,7 @@
         "title": "Reproducción pensada para practicar idiomas",
         "items": [
           "Velocidad de 0,5x a 2,0x sin cambiar el tono",
-          "«Pausa tras cada frase», «Repetir 1 frase» o «Todo seguido»",
+          "«Todo seguido» o «Repetir 1 frase»",
           "Entre repeticiones, una pausa tan larga como la frase que acabas de oír, con un aviso sonoro, para que la repitas",
           "Retrocede o avanza 3 segundos (ajustable) y salta a la frase anterior o siguiente",
           "Botón «Ocultar texto»: mantén pulsado para verlo y comprobar tu respuesta al momento",
@@ -557,7 +557,7 @@
         "title": "Reprodução feita para praticar idiomas",
         "items": [
           "Velocidade de 0,5x a 2,0x sem alterar o tom",
-          "“Pausa após cada frase”, “Repetir 1 frase” ou “Tudo seguido”",
+          "“Tudo seguido” ou “Repetir 1 frase”, cada um com sua própria duração da pausa após a frase",
           "Entre as repetições, uma pausa do mesmo tamanho da frase que você acabou de ouvir, com sinal sonoro, para você repetir",
           "Volte ou avance 3 segundos (ajustável) e pule para a frase anterior ou seguinte",
           "Botão “Ocultar texto”: toque e segure para espiar e conferir sua resposta na hora",
@@ -665,7 +665,7 @@
         "title": "Reprodução pensada para praticar línguas",
         "items": [
           "Velocidade de 0,5x a 2,0x sem alterar o tom",
-          "“Pausa após cada frase”, “Repetir 1 frase” ou “Tudo seguido”",
+          "“Tudo seguido” ou “Repetir 1 frase”",
           "Entre repetições, uma pausa com a duração da frase que acabou de ouvir, com sinal sonoro, para a repetir",
           "Recue ou avance 3 segundos (ajustável) e salte para a frase anterior ou seguinte",
           "Botão “Ocultar texto”: mantenha premido para espreitar e confirmar a resposta",
@@ -712,7 +712,7 @@
     "premium": {
       "title": "Reprise Premium (subscrição com renovação automática)",
       "items": [
-        "Mensal ou anual. Os preços são indicados na app antes da compra e variam consoante o país ou a região",
+        "Mensal ou anual. Os preços são indicados na app antes da compra e variam por país ou região",
         "Os novos subscritores têm um período experimental gratuito de 7 dias. Se cancelar durante esse período, não será cobrado"
       ]
     },
@@ -773,7 +773,7 @@
         "title": "Une lecture faite pour s’entraîner",
         "items": [
           "Vitesse de 0,5x à 2,0x sans modifier la hauteur du son",
-          "Pause après chaque phrase, Boucler 1 phrase ou Lecture continue",
+          "Lecture continue ou Boucler 1 phrase",
           "Entre les répétitions, une pause de la durée de la phrase entendue, avec signal sonore, pour la répéter",
           "Recul ou avance de 3 s (réglable), phrase précédente ou suivante",
           "Bouton Masquer le texte : touchez-le longuement pour jeter un œil et vérifier votre réponse",
@@ -881,7 +881,7 @@
         "title": "Wiedergabe fürs Sprachtraining",
         "items": [
           "0,5- bis 2,0-faches Tempo ohne Änderung der Tonhöhe",
-          "Pause nach jedem Satz, 1 Satz in Schleife oder Durchgehend abspielen",
+          "Durchgehend abspielen oder 1 Satz in Schleife, jeweils mit eigener Pausenlänge nach dem Satz",
           "Zwischen Wiederholungen eine Pause so lang wie die gehörte Phrase, mit Signalton, zum Nachsprechen",
           "3 Sekunden zurück oder vor (einstellbar), zum vorherigen oder nächsten Satz springen",
           "Taste „Text ausblenden“: gedrückt halten zum Spicken, um deine Antwort schnell zu prüfen",
@@ -989,7 +989,7 @@
         "title": "Riproduzione pensata per esercitarti",
         "items": [
           "Velocità da 0,5x a 2,0x senza alterare il tono",
-          "Pausa dopo ogni frase, Ripeti 1 frase o Tutto di seguito",
+          "Tutto di seguito o Ripeti 1 frase, ognuno con la propria durata della pausa dopo la frase",
           "Tra le ripetizioni, una pausa lunga quanto la frase ascoltata, con segnale acustico, per ripeterla a tua volta",
           "Indietro o avanti di 3 secondi (regolabile), salto alla frase precedente o successiva",
           "Pulsante Nascondi testo: tienilo premuto per sbirciare e verificare subito la risposta",
@@ -1097,7 +1097,7 @@
         "title": "Afspelen gemaakt voor taaloefening",
         "items": [
           "Snelheid van 0,5x tot 2,0x zonder dat de toonhoogte verandert",
-          "Pauze na elke zin, Herhaal 1 zin of Speel door",
+          "Speel door of Herhaal 1 zin, elk met een eigen pauzelengte na de zin",
           "Tussen herhalingen een pauze zo lang als de zin die je net hoorde, met een signaaltoon, zodat je hem kunt nazeggen",
           "3 seconden terug of vooruit (instelbaar), naar de vorige of volgende zin springen",
           "Knop Verberg tekst: houd ingedrukt om even te kijken, zo controleer je je antwoord snel",
@@ -1205,7 +1205,7 @@
         "title": "Uppspelning gjord för språkträning",
         "items": [
           "Hastighet från 0,5x till 2,0x utan att tonhöjden ändras",
-          "Paus efter varje mening, Loopa 1 mening eller Spela oavbrutet",
+          "Spela i följd eller Loopa 1 mening, var och en med egen pauslängd efter meningen",
           "Pauser mellan upprepningarna lika långa som frasen du just hörde, med en signalton, så att du kan säga den efter",
           "Hoppa 3 sekunder bakåt eller framåt (justerbart), gå till föregående eller nästa mening",
           "Knappen Dölj text: håll ned för att kika, så kontrollerar du ditt svar snabbt",
@@ -1313,7 +1313,7 @@
         "title": "Воспроизведение для языковой практики",
         "items": [
           "Скорость от 0,5x до 2,0x без изменения высоты тона",
-          "Пауза после предложений, Повтор 1 предложения или Без остановок",
+          "Подряд или Повтор 1 предложения — у каждого режима своя длина паузы после предложения",
           "Между повторами — пауза длиной с только что услышанную фразу и сигнал, чтобы вы успели её повторить",
           "Перемотка на 3 секунды назад или вперёд (настраивается), переход к предыдущему или следующему предложению",
           "Кнопка «Скрыть текст»: удерживайте, чтобы подсмотреть, — проверять себя быстро",

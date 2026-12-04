@@ -26,7 +26,7 @@ Para practicar la repetición tienes que pausar después de cada frase, darle a 
 
 Reprise divide el audio en frases automáticamente, así que no tienes que decidir tú dónde parar.
 
-1. Pon el modo de reproducción en «Pausa tras cada frase»
+1. Pon el modo de reproducción en «Todo seguido» y la «Duración de la pausa» en «Igual que el fragmento»
 2. Al terminar cada frase suena un aviso y se añade una pausa tan larga como la frase que oíste. Habla en voz alta durante esa pausa
 3. Cuando termina la pausa, pasa automáticamente a la siguiente frase. Si quieres seguir con la misma frase, usa «Repetir 1 frase»
 

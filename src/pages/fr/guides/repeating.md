@@ -26,7 +26,7 @@ Pour la répétition, il faut à chaque phrase mettre en pause, relancer la lect
 
 Reprise découpe automatiquement l'audio en phrases : vous n'avez pas à décider vous-même où arrêter la lecture.
 
-1. Réglez le style de lecture sur « Pause après chaque phrase »
+1. Réglez le style de lecture sur « Lecture continue » et la « Durée de la pause » sur « Durée du segment »
 2. À la fin de chaque phrase, un signal sonore retentit, suivi d'une pause adaptée à la durée de la phrase entendue. Parlez pendant cette pause
 3. À la fin de la pause, la lecture passe automatiquement à la phrase suivante. Pour rester sur la même phrase, choisissez « Boucler 1 phrase »
 

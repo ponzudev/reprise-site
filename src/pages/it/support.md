@@ -32,7 +32,7 @@ Se segnali un problema, queste informazioni ci aiutano a rispondere più in fret
 
 È un tutorial che viene aggiunto la prima volta che apri l'app. Tre tracce (circa 4 minuti in tutto) ti guidano a voce tra le funzioni, e puoi provare subito ogni passaggio mentre ascolti. La voce è sintetica.
 
-- **Ascolta e ripeti frase per frase** — toccare una frase, il silenzio (pausa) dopo ogni frase e la “Durata della pausa”, le modalità di riproduzione (Tutto di seguito / Pausa dopo ogni frase / Ripeti 1 frase), la velocità, nascondere il testo e i contrassegni
+- **Ascolta e ripeti frase per frase** — toccare una frase, il silenzio (pausa) dopo ogni frase e la “Durata della pausa”, le modalità di riproduzione (Tutto di seguito / Ripeti 1 frase), la velocità, nascondere il testo e i contrassegni
 - **Correggi divisioni e testo** — unire una frase tagliata a metà e annullare l'unione, dividere in segmenti o blocchi, “Regola questa frase” e dividere di nuovo l'intera traccia. Una frase è tagliata a metà apposta, così puoi provare a unirla
 - **Parla ad alta voce e continua** — shadowing e repeating, il Test di chiarezza, il ripasso delle frasi contrassegnate, il registro di studio e l'aggiunta di materiali
 

@@ -30,7 +30,7 @@ A partir de ahí, basta con tocar una frase para volver a escucharla desde el pr
 
 - Primero, escucha el episodio entero. Con el texto oculto, escucha como si fueras señalando las frases que no entiendes. Desliza a la derecha las frases que te interesen para marcarlas
 - Comprueba las frases que no entendiste. Mantén pulsado el botón del ojo para ver el texto. Con «Repetir 1 frase», repítelas hasta que las entiendas
-- Habla en voz alta. Con «Pausa tras cada frase», se añade una pausa después de cada frase. Te sirve para la [repetición](/es/guides/repeating) o el [shadowing](/es/guides/shadowing)
+- Habla en voz alta. Con «Todo seguido», la «Duración de la pausa» decide el silencio después de cada frase: con pausa te sirve para la [repetición](/es/guides/repeating) y, con «Ninguna», para el [shadowing](/es/guides/shadowing)
 - Ajusta la velocidad. Para programas rápidos, empieza con unos 0.8×. El tono no cambia
 
 No hace falta practicar los episodios largos enteros. Repetir solo los primeros 1 o 2 minutos también es una buena forma de ser constante.

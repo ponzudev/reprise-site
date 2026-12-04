@@ -41,7 +41,7 @@ Importieren lassen sich Songs ohne DRM (Kopierschutz), die auf das iPhone gelade
 ## So gehst du beim Üben vor
 
 - Hör zuerst mit ausgeblendetem Text. Bei Sätzen, die du nicht verstanden hast, halte die Augentaste gedrückt und prüfe den Text
-- Sprich laut. Mit „Pause nach jedem Satz“ folgt auf jeden Satz eine Pause, die so lang ist wie der Satz. Wiederhole, bis du ihn sagen kannst, ohne ins Buch zu schauen ([Nachsprechen](/de/guides/repeating))
+- Sprich laut. Mit „Durchgehend abspielen“ und der „Pausenlänge“ „Wie die Phrase“ folgt auf jeden Satz eine Pause, die so lang ist wie der Satz. Wiederhole, bis du ihn sagen kannst, ohne ins Buch zu schauen ([Nachsprechen](/de/guides/repeating))
 - Wenn du sicherer bist, folge dem Audio ohne Pause ([Shadowing](/de/guides/shadowing))
 - Setze bei Sätzen, die dir schwerfallen, ein Lesezeichen. Wischst du auf einem Satz nach rechts, wird er markiert, und du kannst ihn später gesammelt wiederholen
 - Fang bei schnellem Audio etwa mit 0,8-fach an. Die Tonhöhe bleibt gleich

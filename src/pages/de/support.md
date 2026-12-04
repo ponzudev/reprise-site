@@ -32,7 +32,7 @@ Wenn du einen Fehler meldest, helfen uns diese Angaben, schneller zu antworten:
 
 Das ist ein Tutorial, das beim ersten Öffnen der App hinzugefügt wird. Drei Tracks (zusammen etwa 4 Minuten) führen dich per Sprachansage durch die Funktionen. Du kannst dabei jeden Schritt direkt ausprobieren. Die Stimme ist eine synthetische Stimme.
 
-- **Satz für Satz hören und wiederholen** — auf einen Satz tippen, die Stille (Pause) nach jedem Satz und „Pausenlänge“, die Wiedergabearten („Durchgehend abspielen“ / „Pause nach jedem Satz“ / „1 Satz in Schleife“), das Wiedergabetempo, Text ausblenden und Lesezeichen
+- **Satz für Satz hören und wiederholen** — auf einen Satz tippen, die Stille (Pause) nach jedem Satz und „Pausenlänge“, die Wiedergabearten („Durchgehend abspielen“ / „1 Satz in Schleife“), das Wiedergabetempo, Text ausblenden und Lesezeichen
 - **Teilung und Text korrigieren** — einen mittendrin abgeschnittenen Satz verbinden und das Verbinden widerrufen, in Phrasen oder Chunks teilen, „Diesen Satz anpassen“ und den ganzen Track erneut teilen. Ein Satz ist absichtlich mittendrin abgeschnitten, damit du das Verbinden ausprobieren kannst
 - **Laut sprechen und dranbleiben** — Shadowing und Nachsprechen, Klarheits-Check, Wiederholen der Sätze mit Lesezeichen, Lernprotokoll und Hinzufügen von Material
 

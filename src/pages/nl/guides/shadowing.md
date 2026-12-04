@@ -36,7 +36,7 @@ Lesmateriaal voor shadowing heeft een transcript en is opgedeeld in stukken die 
 Reprise is een taalspeler die geïmporteerde audio op je iPhone transcribeert en automatisch in zinnen opdeelt. Je doorloopt de stappen hierboven allemaal op één scherm.
 
 1. Importeer audio. Kies via “+” uit Podcasts, Bestanden, een opname of geplakte tekst. Na het importeren wordt de audio automatisch in zinnen opgedeeld
-2. Zet de afspeelstijl op “Speel door” en luister alles door. De tekst verberg je met de knop met het oog, links in het bedieningspaneel
+2. Zet de afspeelstijl op “Speel door” en de “Pauzelengte” op “Geen”, en luister alles door. De tekst verberg je met de knop met het oog, links in het bedieningspaneel
 3. Controleer het met de tekst. Zolang je de knop met het oog ingedrukt houdt, zie je de tekst. Tik op een zin die je niet verstond om hem vanaf het begin opnieuw te horen
 4. Volg de audio. Stel de snelheid in tussen 0,5 en 2,0 keer (de toonhoogte verandert niet). Begin bijvoorbeeld rond 0,8 keer
 5. Herhaal de zinnen waar je bleef haken. Met de afspeelstijl “Herhaal 1 zin” hoor je alleen die zin steeds opnieuw. Veeg naar rechts over een zin om er een bladwijzer aan toe te voegen; later kun je die zinnen samen herhalen (herhalen met Reprise Premium)

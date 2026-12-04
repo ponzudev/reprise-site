@@ -32,7 +32,7 @@ Si vous signalez un problème, ces informations nous aident à répondre plus vi
 
 C'est un tutoriel ajouté la première fois que vous ouvrez l'app. Trois pistes (environ 4 minutes au total) vous présentent les fonctions à voix haute, et vous pouvez essayer chaque manipulation au fur et à mesure de l'écoute. La voix est une voix de synthèse.
 
-- **Écouter et répéter phrase par phrase** — toucher une phrase, le silence (pause) après chaque phrase et la « Durée de la pause », les styles de lecture (Lecture continue / Pause après chaque phrase / Boucler 1 phrase), la vitesse, le masquage du texte et les signets
+- **Écouter et répéter phrase par phrase** — toucher une phrase, le silence (pause) après chaque phrase et la « Durée de la pause », les styles de lecture (Lecture continue / Boucler 1 phrase), la vitesse, le masquage du texte et les signets
 - **Corriger le découpage et le texte** — fusionner une phrase coupée en plein milieu et annuler la fusion, découper en segments ou en blocs, « Ajuster cette phrase », et redécouper toute la piste. Une phrase y est volontairement coupée en plein milieu pour que vous puissiez essayer la fusion
 - **Parler et persévérer** — le shadowing et la répétition, le Test de clarté, la révision des phrases avec signet, le journal d'étude et l'ajout de supports
 

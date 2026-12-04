@@ -36,7 +36,7 @@ Shadowing-Lernmaterial hat ein Skript und Abschnitte, die sich gut zum Üben eig
 Reprise ist ein Sprachen-Player, der importiertes Audio auf dem iPhone transkribiert und automatisch in Sätze teilt. Die Schritte oben erledigst du so auf einem einzigen Bildschirm.
 
 1. Importiere Audio. Wähle über „+“ Podcasts, Dateien, eine Aufnahme oder eingefügten Text. Beim Import wird das Audio automatisch in Sätze geteilt
-2. Stell die Wiedergabeart auf „Durchgehend abspielen“ und hör das Audio ganz. Mit der Augentaste ganz links im Bedienfeld blendest du den Text aus
+2. Stell die Wiedergabeart auf „Durchgehend abspielen“ und die „Pausenlänge“ auf „Keine“, dann hör das Audio ganz. Mit der Augentaste ganz links im Bedienfeld blendest du den Text aus
 3. Prüfe mit dem Text. Nur solange du die Augentaste gedrückt hältst, wird der Text angezeigt. Einen Satz, den du nicht verstanden hast, hörst du per Tippen noch einmal von seinem Anfang an
 4. Folge dem Audio. Stell das Tempo zwischen 0,5- und 2,0-fach ein (die Tonhöhe bleibt gleich). Fang etwa mit 0,8-fach an
 5. Wiederhole die Sätze, bei denen du hängen geblieben bist. Mit der Wiedergabeart „1 Satz in Schleife“ wird nur dieser Satz wiederholt. Wischst du auf einem Satz nach rechts, setzt du ein Lesezeichen und kannst ihn später gesammelt wiederholen (Wiederholen mit Reprise Premium)

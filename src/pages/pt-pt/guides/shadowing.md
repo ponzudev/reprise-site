@@ -36,7 +36,7 @@ Os materiais próprios para shadowing trazem um guião e divisões que facilitam
 O Reprise é um leitor de áudio para aprender línguas que transcreve no iPhone o áudio importado e o divide automaticamente em frases. Pode seguir os passos acima num único ecrã.
 
 1. Importe o áudio. Em “+”, escolha Podcasts, Ficheiros, uma gravação ou texto colado. Ao importar, o áudio é dividido automaticamente em frases
-2. Escolha o modo de reprodução “Tudo seguido” e ouça do princípio ao fim. Pode ocultar o texto com o botão do olho, no extremo esquerdo do painel de controlo
+2. Escolha o modo de reprodução “Tudo seguido”, defina a “Duração da pausa” como “Nenhuma” e ouça do princípio ao fim. Pode ocultar o texto com o botão do olho, no extremo esquerdo do painel de controlo
 3. Confirme com o texto. O texto aparece enquanto mantiver premido o botão do olho. Toque numa frase que não percebeu para a voltar a ouvir desde o início
 4. Siga o áudio. Ajuste a velocidade entre 0,5x e 2,0x (o tom não muda). Comece por volta de 0,8x
 5. Repita as frases em que se engasgou. Com o modo de reprodução “Repetir 1 frase”, só essa frase se repete. Se deslizar uma frase para a direita para a marcar, pode revê-la mais tarde com as outras (a revisão requer o Reprise Premium)

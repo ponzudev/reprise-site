@@ -30,7 +30,7 @@ Nu räcker det att trycka på en mening för att lyssna på den igen från börj
 
 - Lyssna först igenom avsnittet. Dölj texten och lyssna som om du markerade de meningar du inte uppfattar. Svep åt höger på meningar du vill komma tillbaka till, så får de ett bokmärke
 - Kontrollera meningarna du inte uppfattade. Håll ned ögonknappen för att se texten. Med ”Loopa 1 mening” upprepar du meningen tills du uppfattar den
-- Säg meningarna högt. Med ”Paus efter varje mening” kommer en paus efter varje mening. Det kan du använda för [repeating](/sv/guides/repeating) eller [shadowing](/sv/guides/shadowing)
+- Säg meningarna högt. Med ”Spela i följd” bestämmer ”Pauslängd” tystnaden efter varje mening: med paus för [repeating](/sv/guides/repeating), med ”Ingen” för [shadowing](/sv/guides/shadowing)
 - Anpassa hastigheten. Snabba program kan du börja lyssna på kring 0,8 gånger. Tonhöjden ändras inte
 
 Du behöver inte öva på hela långa avsnitt. Att upprepa bara de första 1–2 minuterna är också ett sätt som är lätt att hålla fast vid.

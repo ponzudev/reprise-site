@@ -32,7 +32,7 @@ Meld je een probleem? Met deze gegevens kunnen we je sneller helpen:
 
 Dat is een tutorial die wordt toegevoegd als je de app voor het eerst opent. Drie tracks (samen ongeveer 4 minuten) leiden je met een stem door de functies. Terwijl je luistert, kun je elke stap meteen zelf proberen. De stem is een synthetische (computer)stem.
 
-- **Luister per zin en herhaal** — op een zin tikken, de stilte (pauze) na elke zin en “Pauzelengte”, de afspeelstijlen (Speel door / Pauze na elke zin / Herhaal 1 zin), de afspeelsnelheid, de tekst verbergen en bladwijzers
+- **Luister per zin en herhaal** — op een zin tikken, de stilte (pauze) na elke zin en “Pauzelengte”, de afspeelstijlen (Speel door / Herhaal 1 zin), de afspeelsnelheid, de tekst verbergen en bladwijzers
 - **Opdeling en tekst corrigeren** — een zin die halverwege is afgebroken samenvoegen en dat weer ongedaan maken, opdelen in zinsdelen of woordgroepen, “Pas deze zin aan” en de hele track opnieuw opdelen. Eén zin is met opzet halverwege afgebroken, zodat je het samenvoegen echt kunt uitproberen
 - **Hardop oefenen en volhouden** — shadowing en nazeggen (repeating), de Helderheidscheck, zinnen met een bladwijzer herhalen, het leerlogboek en materiaal toevoegen
 

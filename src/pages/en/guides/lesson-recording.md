@@ -29,7 +29,7 @@ Once imported, it is transcribed on your iPhone and split into sentences.
 
 1. Listen all the way through and bookmark the expressions you want to use. Swipe a sentence to the right at your teacher's phrasing or at the places where you couldn't say something
 2. Replay one sentence at a time. Tap a sentence to play from its start
-3. Speak out loud. With “Pause After Each Sentence,” a pause follows each sentence. Try saying your teacher's sentences after them ([repeating](/en/guides/repeating))
+3. Speak out loud. With “Play Through” and “Pause Length” set to “Same as Phrase,” a pause follows each sentence. Try saying your teacher's sentences after them ([repeating](/en/guides/repeating))
 4. Review only the sentences you bookmarked. With “Review Bookmarked Sentences” on the Materials screen, you can practice them together from all your materials (Reprise Premium)
 
 ## Good to know

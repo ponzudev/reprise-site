@@ -41,7 +41,7 @@ Solo se pueden importar canciones descargadas en el iPhone y sin DRM (protecció
 ## Cómo practicar
 
 - Primero, escucha con el texto oculto. Si no entiendes una frase, mantén pulsado el botón del ojo para comprobar el texto
-- Habla en voz alta. Con «Pausa tras cada frase», después de cada frase se añade una pausa tan larga como esa frase. Repite hasta que te salga sin mirar el libro ([repetición](/es/guides/repeating))
+- Habla en voz alta. Con «Todo seguido» y la «Duración de la pausa» en «Igual que el fragmento», después de cada frase se añade una pausa tan larga como esa frase. Repite hasta que te salga sin mirar el libro ([repetición](/es/guides/repeating))
 - Cuando te sientas cómodo, sigue el audio sin pausas ([shadowing](/es/guides/shadowing))
 - Marca las frases que te cuesta decir. Si deslizas una frase a la derecha, queda marcada y luego puedes repasarlas todas juntas
 - Si el audio es rápido, empieza con unos 0.8×. El tono no cambia

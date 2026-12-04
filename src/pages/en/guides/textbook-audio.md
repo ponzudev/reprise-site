@@ -41,7 +41,7 @@ You can import songs that are downloaded to your iPhone and have no DRM (copy pr
 ## How to practice
 
 - First, listen with the text hidden. For sentences you couldn't catch, touch and hold the eye button to check the text
-- Speak out loud. With “Pause After Each Sentence,” each sentence is followed by a pause matched to its length. Repeat until you can say it without looking at the book ([repeating](/en/guides/repeating))
+- Speak out loud. With “Play Through” and “Pause Length” set to “Same as Phrase,” each sentence is followed by a pause matched to its length. Repeat until you can say it without looking at the book ([repeating](/en/guides/repeating))
 - Once you're used to it, follow the audio without pauses ([shadowing](/en/guides/shadowing))
 - Bookmark the sentences that are hard to say. Swipe a sentence to the right to mark it, and you can review them together later
 - For fast audio, start around 0.8×. The pitch doesn't change
