@@ -95,7 +95,7 @@ Une fois l'enregistrement terminé, votre voix est transcrite par la reconnaissa
 
 ### S'abonner à Reprise Premium, résilier et restaurer ses achats
 
-- **S'abonner** : dans Réglages → « Découvrir Reprise Premium », choisissez la formule mensuelle ou annuelle. Les prix sont affichés dans l'app avant l'achat. Pour un premier abonnement, les deux formules incluent un essai gratuit de 7 jours (une fois par compte Apple) ; si vous résiliez pendant l'essai, rien ne vous est facturé
+- **S'abonner** : dans Réglages → « Découvrir Reprise Premium », choisissez la formule mensuelle ou annuelle. Les prix sont affichés dans l'app avant l'achat
 - **Résilier** : dans l'app, Réglages → « Gérer l'abonnement », ou dans l'app Réglages de l'iPhone → votre nom → Abonnements. Vous pouvez continuer à utiliser Premium jusqu'à la fin de la période en cours
 - **Restaurer** : après un changement d'iPhone ou une réinstallation, touchez Réglages → « Restaurer les achats » (ou « Restaurer les achats » sur l'écran d'achat)
 - Sans abonnement, vous pouvez utiliser 5 supports (hors tutoriel ; le nombre actuel s'affiche dans l'en-tête de l'écran Supports ; jusqu'à 100 pistes par support), le journal d'étude des 7 derniers jours et « Créer depuis un texte » jusqu'à 3 fois par mois. Si votre abonnement prend fin, tous les supports que vous avez créés restent lisibles

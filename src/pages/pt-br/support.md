@@ -95,7 +95,7 @@ Ao terminar de gravar, sua voz é transcrita pelo reconhecimento de fala do disp
 
 ### Assinar, cancelar e restaurar o Reprise Premium
 
-- **Assinar**: em “Ajustes” → “Ver o Reprise Premium”, escolha o plano mensal ou anual. Os preços aparecem no app antes da compra e variam conforme o país ou a região. Quem assina pela primeira vez tem 7 dias de teste grátis em qualquer um dos planos (uma vez por Conta Apple); se cancelar durante o teste, não há cobrança
+- **Assinar**: em “Ajustes” → “Ver o Reprise Premium”, escolha o plano mensal ou anual. Os preços aparecem no app antes da compra e variam conforme o país ou a região
 - **Cancelar**: cancele em “Ajustes” → “Gerenciar assinatura”, no app, ou no app Ajustes do iPhone → seu nome → “Assinaturas”. Você pode continuar usando até o fim do período atual
 - **Restaurar**: depois de trocar de iPhone ou reinstalar o app, toque em “Ajustes” → “Restaurar compras” (ou em “Restaurar compras” na tela de compra)
 - Sem assinar, você pode usar 5 materiais (sem contar o tutorial; o número atual aparece no título da lista de materiais; até 100 faixas por material), os últimos 7 dias do registro de estudo e “Criar a partir de texto” até 3 vezes por mês. Se a assinatura terminar, todos os materiais que você criou continuam podendo ser reproduzidos

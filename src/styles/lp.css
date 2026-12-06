@@ -901,12 +901,6 @@ img {
   padding: 4px 14px;
   border-radius: 5px;
 }
-.trial-note {
-  font-size: 10px;
-  text-align: center;
-  color: #e8f2ff;
-  margin: 11px 0 0;
-}
 .pricing-note {
   font-size: 10px;
   text-align: center;
@@ -1649,7 +1643,6 @@ img {
   font-size: 13px;
 }
 .premium-tag,
-.trial-note,
 .pricing-note {
   font-size: 12px;
 }
@@ -2242,7 +2235,7 @@ img {
 .free-plan { border: 2px solid #0863d1; box-shadow: 0 12px 40px #164f9514; }
 .price-card.premium { background: #fff; color: var(--ink); box-shadow: none; border: 1px solid #c7d8eb; }
 .price-card.premium .plan-name, .price-card.premium .price, .price-card.premium li { color: var(--ink); }
-.price-card.premium .price-sub, .price-card.premium .plan-name > span, .price-card.premium .trial-note { color: #52647a; }
+.price-card.premium .price-sub, .price-card.premium .plan-name > span { color: #52647a; }
 .price-card.premium .button { background: #e6f1ff; color: #0759c6; }
 .price-card.premium li::before { color: #0759c6; }
 .price-card.premium ul { border-color: #dce7f5; }

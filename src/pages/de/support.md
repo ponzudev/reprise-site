@@ -95,7 +95,7 @@ Nach der Aufnahme wird deine Stimme von der Spracherkennung auf dem Gerät trans
 
 ### Reprise Premium abonnieren, kündigen und wiederherstellen
 
-- **Abonnieren**: Wähle unter „Einstellungen“ → „Reprise Premium ansehen“ ein Monats- oder Jahresabo. Die Preise siehst du vor dem Kauf in der App. Neue Abonnenten können beide Abos 7 Tage kostenlos testen (einmal pro Apple Account). Kündigst du in dieser Zeit, fallen keine Kosten an
+- **Abonnieren**: Wähle unter „Einstellungen“ → „Reprise Premium ansehen“ ein Monats- oder Jahresabo. Die Preise siehst du vor dem Kauf in der App
 - **Kündigen**: unter „Einstellungen“ → „Abo verwalten“ in der App oder in der iPhone-App „Einstellungen“ → dein Name → „Abonnements“. Bis zum Ende des Zeitraums kannst du Premium weiter nutzen
 - **Wiederherstellen**: Tippe nach einem Gerätewechsel oder einer Neuinstallation auf „Einstellungen“ → „Käufe wiederherstellen“ (oder „Käufe wiederherstellen“ auf dem Kaufbildschirm)
 - Auch kostenlos kannst du 5 Materialien (ohne Tutorial; die aktuelle Anzahl steht in der Überschrift der Materialübersicht; bis zu 100 Tracks pro Material) behalten, das Lernprotokoll der letzten 7 Tage sehen und „Aus Text erstellen“ 3-mal im Monat nutzen. Endet dein Abo, kannst du alle erstellten Materialien weiter abspielen

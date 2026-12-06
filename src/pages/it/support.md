@@ -95,7 +95,7 @@ Dopo la registrazione, la tua voce viene trascritta dal riconoscimento vocale su
 
 ### Abbonarsi, disdire e ripristinare Reprise Premium
 
-- **Abbonarsi**: vai in Impostazioni → “Scopri Reprise Premium” e scegli l'abbonamento mensile o annuale. I prezzi sono indicati nell'app prima dell'acquisto e variano in base al paese o alla regione. Chi si abbona per la prima volta ha una prova gratuita di 7 giorni con entrambi i piani (una volta per account Apple); se disdici durante la prova non paghi nulla
+- **Abbonarsi**: vai in Impostazioni → “Scopri Reprise Premium” e scegli l'abbonamento mensile o annuale. I prezzi sono indicati nell'app prima dell'acquisto e variano in base al paese o alla regione
 - **Disdire**: vai in Impostazioni → “Gestisci abbonamento” nell'app, oppure nell'app Impostazioni dell'iPhone → il tuo nome → Abbonamenti. Puoi usare Premium fino alla fine del periodo in corso
 - **Ripristinare**: dopo aver cambiato iPhone o reinstallato l'app, tocca Impostazioni → “Ripristina acquisti” (oppure “Ripristina acquisti” nella schermata di acquisto)
 - Anche senza abbonamento puoi tenere 5 materiali (il tutorial escluso; il numero attuale è indicato nell'intestazione della schermata dei materiali; fino a 100 tracce per materiale), vedere gli ultimi 7 giorni del registro di studio e usare “Crea da testo” fino a 3 volte al mese. Se l'abbonamento scade, tutti i materiali che hai creato restano riproducibili

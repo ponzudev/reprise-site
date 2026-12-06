@@ -95,7 +95,7 @@ När du har spelat in transkriberas din röst med taligenkänningen på enheten,
 
 ### Prenumerera på, säga upp och återställa Reprise Premium
 
-- **Prenumerera**: välj ”Inställningar” → ”Visa Reprise Premium” och välj månads- eller årsabonnemang. Priserna visas i appen innan du köper och varierar mellan länder och regioner. Nya prenumeranter får 7 dagars kostnadsfri provperiod på båda (en gång per Apple‑konto), och säger du upp under provperioden debiteras du ingenting
+- **Prenumerera**: välj ”Inställningar” → ”Visa Reprise Premium” och välj månads- eller årsabonnemang. Priserna visas i appen innan du köper och varierar mellan länder och regioner
 - **Säga upp**: säg upp via ”Inställningar” → ”Hantera prenumeration” i appen, eller i iPhonens app Inställningar → ditt namn → Prenumerationer. Du kan använda Premium till slutet av den aktuella perioden
 - **Återställa**: efter byte av iPhone eller ominstallation trycker du på ”Inställningar” → ”Återställ köp” (eller ”Återställ köp” på köpskärmen)
 - Även utan prenumeration kan du använda 5 material (guiden räknas inte; det aktuella antalet visas i rubriken i materiallistan; upp till 100 spår per material), studieloggen för de senaste 7 dagarna och ”Skapa från text” upp till 3 gånger i månaden. Om prenumerationen upphör kan du fortfarande spela upp alla material du har skapat
