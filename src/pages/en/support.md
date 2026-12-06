@@ -105,7 +105,7 @@ Only your latest recording of each sentence is kept on the device; the transcrip
 
 ### Subscribing to, canceling and restoring Reprise Premium
 
-- **Subscribe**: go to Settings → “See Reprise Premium” and choose monthly or yearly. Prices are shown in the app before you buy and vary by country or region. New subscribers get a 7-day free trial on either plan (once per Apple Account); cancel during the trial and you won't be charged
+- **Subscribe**: go to Settings → “See Reprise Premium” and choose monthly or yearly. Prices are shown in the app before you buy and vary by country or region
 - **Cancel**: go to Settings → “Manage Subscription” in the app, or the iPhone's Settings app → your name → Subscriptions. You can keep using Premium until the end of the current period
 - **Restore**: after changing iPhones or reinstalling, tap Settings → “Restore Purchases” (or “Restore Purchases” on the purchase screen)
 - Without subscribing, you can keep 5 materials (the tutorial doesn't count; the current number is shown in the heading of the Materials screen) with up to 100 tracks each, see the last 7 days of your Study Log, and use “Create from Text” 3 times a month. If your subscription ends, every material you made can still be played

@@ -95,7 +95,7 @@ Na de opname wordt je stem met de spraakherkenning op je apparaat getranscribeer
 
 ### Reprise Premium afsluiten, opzeggen en herstellen
 
-- **Afsluiten**: kies in “Instellingen” → “Bekijk Reprise Premium” een maand- of jaarabonnement. De prijzen zie je in de app voordat je koopt; ze verschillen per land of regio. Nieuwe abonnees krijgen bij beide abonnementen een gratis proefperiode van 7 dagen (één keer per Apple Account). Zeg je in die periode op, dan betaal je niets
+- **Afsluiten**: kies in “Instellingen” → “Bekijk Reprise Premium” een maand- of jaarabonnement. De prijzen zie je in de app voordat je koopt; ze verschillen per land of regio
 - **Opzeggen**: zeg op via “Instellingen” → “Beheer abonnement” in de app, of via de Instellingen-app van je iPhone → je naam → Abonnementen. Je kunt Premium blijven gebruiken tot het einde van de lopende periode
 - **Herstellen**: tik na het wisselen van iPhone of het opnieuw installeren op “Instellingen” → “Herstel aankopen” (of op “Herstel aankopen” in het aankoopscherm)
 - Ook zonder abonnement kun je 5 materialen bewaren (de tutorial telt niet mee; het huidige aantal staat in de kop van de lijst met materialen; maximaal 100 tracks per materiaal), het leerlogboek van de afgelopen 7 dagen bekijken en “Maak van tekst” 3 keer per maand gebruiken. Loopt je abonnement af, dan kun je alle materialen die je hebt gemaakt nog steeds afspelen

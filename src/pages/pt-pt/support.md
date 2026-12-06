@@ -95,7 +95,7 @@ Depois de gravar, a sua voz é transcrita pelo reconhecimento de voz do disposit
 
 ### Subscrever, cancelar e restaurar o Reprise Premium
 
-- **Subscrever**: em “Definições” → “Ver o Reprise Premium”, escolha o plano mensal ou anual. Os preços são apresentados na app antes da compra e variam consoante o país ou região. Quem subscreve pela primeira vez tem 7 dias de avaliação gratuita em qualquer dos planos (uma vez por Conta Apple); se cancelar durante esse período, não é cobrado
+- **Subscrever**: em “Definições” → “Ver o Reprise Premium”, escolha o plano mensal ou anual. Os preços são apresentados na app antes da compra e variam consoante o país ou região
 - **Cancelar**: em “Definições” → “Gerir subscrição” na app, ou na app Definições do iPhone → o seu nome → “Subscrições”. Pode continuar a usar o Premium até ao fim do período em curso
 - **Restaurar**: depois de mudar de iPhone ou reinstalar a app, toque em “Definições” → “Restaurar compras” (ou em “Restaurar compras” no ecrã de compra)
 - Sem subscrição, pode ter 5 materiais (sem contar o tutorial; o número atual aparece no título da lista de materiais; até 100 faixas por material), ver os últimos 7 dias do registo de estudo e usar “Criar a partir de texto” até 3 vezes por mês. Se a subscrição terminar, continua a poder reproduzir todos os materiais que criou

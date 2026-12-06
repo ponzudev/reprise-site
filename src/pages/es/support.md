@@ -95,7 +95,7 @@ Al terminar de grabar, tu voz se transcribe con el reconocimiento de voz del dis
 
 ### Suscribirse, cancelar y restaurar Reprise Premium
 
-- **Suscribirse**: en Ajustes → «Ver Reprise Premium», elige el plan mensual o el anual. Los precios se muestran en la app antes de comprar y varían según el país o la región. Si es tu primera suscripción, ambos planes incluyen 7 días de prueba gratuita (una vez por Cuenta de Apple); si cancelas durante ese periodo, no se te cobrará nada
+- **Suscribirse**: en Ajustes → «Ver Reprise Premium», elige el plan mensual o el anual. Los precios se muestran en la app antes de comprar y varían según el país o la región
 - **Cancelar**: en Ajustes → «Gestionar suscripción» dentro de la app, o en la app Ajustes del iPhone → tu nombre → Suscripciones. Podrás seguir usándolo hasta el final del periodo en curso
 - **Restaurar**: después de cambiar de iPhone o reinstalar la app, toca Ajustes → «Restaurar compras» (o «Restaurar compras» en la pantalla de compra)
 - Sin suscripción puedes tener 5 materiales (sin contar el tutorial; el número actual aparece en el encabezado de la lista de materiales; hasta 100 pistas por material), ver el registro de estudio de los últimos 7 días y usar «Crear desde texto» hasta 3 veces al mes. Si tu suscripción termina, puedes seguir reproduciendo todos los materiales que hayas creado
