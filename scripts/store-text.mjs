@@ -3,8 +3,9 @@
 //
 //   node scripts/store-text.mjs <ShadowPlayer の store フォルダ>
 //
-// ストアの文面（store/metadata/<ロケール>/）とスクリーンショットの見出し（store/screenshots/captions.json）を
-// そのまま使うので、ストアの文面を変えたらこれを流し直す。訳はここでは作らない。
+// ストアの文面（store/metadata/<ロケール>/）をそのまま使うので、ストアの文面を変えたらこれを流し直す。訳はここでは作らない。
+// スクリーンショットの見出し（スライドの題と説明）は、アプリ側の 7 枚の型（store/screenshots/captions.json）が
+// 4 枚の型に替わって無くなったので、サイトの src/data/slides.json に持つ（ここでは取り込まない）。
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -14,58 +15,76 @@ if (!store) {
   process.exit(1);
 }
 
-// サイトの言語 → ストアの文面のロケールと、スクリーンショットの見出しのキー。
+// サイトの言語 → ストアの文面のロケール。
 const languages = {
-  en: { metadata: 'en-US', captions: 'en' },
-  ko: { metadata: 'ko', captions: 'ko' },
-  'zh-hans': { metadata: 'zh-Hans', captions: 'zh-Hans' },
-  'zh-hant': { metadata: 'zh-Hant', captions: 'zh-Hant' },
+  en: 'en-US',
+  ko: 'ko',
+  'zh-hans': 'zh-Hans',
+  'zh-hant': 'zh-Hant',
   // スペイン語はスペインの文面を使う（メキシコ向けとの違いは言い回しが 3 か所だけ）。
-  es: { metadata: 'es-ES', captions: 'es' },
-  'pt-br': { metadata: 'pt-BR', captions: 'pt-BR' },
-  'pt-pt': { metadata: 'pt-PT', captions: 'pt-PT' },
-  fr: { metadata: 'fr-FR', captions: 'fr' },
-  de: { metadata: 'de-DE', captions: 'de' },
-  it: { metadata: 'it', captions: 'it' },
-  nl: { metadata: 'nl-NL', captions: 'nl' },
-  sv: { metadata: 'sv', captions: 'sv' },
-  ru: { metadata: 'ru', captions: 'ru' },
+  es: 'es-ES',
+  'pt-br': 'pt-BR',
+  'pt-pt': 'pt-PT',
+  fr: 'fr-FR',
+  de: 'de-DE',
+  it: 'it',
+  nl: 'nl-NL',
+  sv: 'sv',
+  ru: 'ru',
 };
 
 const read = (...parts) => readFileSync(join(store, ...parts), 'utf8').trim();
-const captions = JSON.parse(read('screenshots', 'captions.json'));
 
-/** 説明文を、前書きの段落と「■ 見出し」ごとの箇条書きに分ける。 */
+/**
+ * 説明文を、前書きの段落と「■ 見出し」ごとの項目に分ける。
+ * 見出しの下は、箇条書き（・）でも段落でも 1 項目とする。利用規約・プライバシーポリシーの URL の行は、
+ * ページ側でリンクにするので取り込まない。
+ */
 function parseDescription(text) {
-  const intro = [];
+  const preamble = [];
   const sections = [];
   for (const line of text.split('\n').map((l) => l.trim()).filter(Boolean)) {
     if (line.startsWith('■')) sections.push({ title: line.slice(1).trim(), items: [] });
-    else if (sections.length === 0) intro.push(line);
-    else if (line.startsWith('・')) sections.at(-1).items.push(line.slice(1).trim());
-    // 箇条書きでない行（利用規約・プライバシーポリシーの URL）は、ページ側でリンクにするので取り込まない
+    else if (sections.length === 0) preamble.push(line);
+    else if (!/https?:\/\//.test(line)) sections.at(-1).items.push(line.replace(/^・/, '').trim());
   }
-  return { intro, sections };
+  return { preamble, sections };
+}
+
+/**
+ * 説明文の形（2026-12 時点、ロケールによって見出しの数が違う）:
+ *   前書き: ひとこと・アプリの説明・◆ の凡例 の段落
+ *   見出し: 機能の見出しがいくつか → （無料の範囲）→ Reprise Premium（購読の条件）→ 動作環境
+ * 機能の見出しは数を決めず、Premium と動作環境のほかをすべて機能として扱う。
+ */
+function toPage(lang, { preamble, sections }) {
+  const legend = preamble.find((p) => p.includes('◆'));
+  const intro = preamble.filter((p) => p !== legend).join(lang.startsWith('zh') ? '' : ' ');
+  const premiumIndex = sections.findLastIndex((s) => s.title.includes('Reprise Premium'));
+  const requirement = sections.at(-1);
+  if (!legend || !intro || premiumIndex < 0 || premiumIndex === sections.length - 1 || sections.length < 5) {
+    throw new Error(`${lang}: 説明文の形が変わっています（前書き ${preamble.length} 段落・見出し ${sections.length} 個・Premium の見出し ${premiumIndex}）。ページ側の並びも見直してください`);
+  }
+  // Premium の欄には、購読の条件（支払いは Apple のアカウントに…）より前の項目（価格の案内など）だけを出す
+  const premium = sections[premiumIndex];
+  const billing = premium.items.findIndex((item) => item.includes('Apple'));
+  const premiumItems = premium.items.slice(0, billing > 0 ? billing : 1);
+  return {
+    intro,
+    premiumLegend: legend,
+    features: sections.filter((_, i) => i !== premiumIndex && i !== sections.length - 1),
+    premium: { title: premium.title, items: premiumItems },
+    requirement: requirement.items[0],
+  };
 }
 
 const out = {};
-for (const [lang, source] of Object.entries(languages)) {
-  const { intro, sections } = parseDescription(read('metadata', source.metadata, 'description.txt'));
-  if (intro.length !== 2 || sections.length !== 8) {
-    throw new Error(`${lang}: 説明文の形が変わっています（前書き ${intro.length} 段落・見出し ${sections.length} 個）。ページ側の並びも見直してください`);
-  }
-  const caption = captions[source.captions];
+for (const [lang, locale] of Object.entries(languages)) {
+  const page = toPage(lang, parseDescription(read('metadata', locale, 'description.txt')));
   out[lang] = {
-    subtitle: read('metadata', source.metadata, 'subtitle.txt'),
-    promotionalText: read('metadata', source.metadata, 'promotional_text.txt'),
-    intro: intro[0],
-    premiumLegend: intro[1],
-    // 見出しの改行は、中国語では詰め、ほかは空白にする。
-    // 見出しの並びはどの言語も同じ: 分割・再生・学習記録・言語・プライバシー・取り込み・Premium・動作環境
-    features: sections.slice(0, 6),
-    premium: { title: sections[6].title, items: sections[6].items.slice(0, 2) },
-    requirement: sections[7].items[0],
-    slides: captions.slides.map((id) => ({ id, title: caption[id][0].replace(/\n/g, lang.startsWith('zh') ? '' : ' '), text: caption[id][1] })),
+    subtitle: read('metadata', locale, 'subtitle.txt'),
+    promotionalText: read('metadata', locale, 'promotional_text.txt'),
+    ...page,
   };
 }
 

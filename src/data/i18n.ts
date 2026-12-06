@@ -1,7 +1,14 @@
 // 日本語以外のトップページ（src/pages/[lang].astro）と、言語の切り替えに使う定数。
 // アプリの紹介文そのものは App Store の文面を取り込んだ src/data/store-text.json を使い、
 // ここにはページの枠（見出し・ボタン・案内）の言葉だけを置く。
-import storeText from './store-text.json';
+// スクリーンショットの題と説明は src/data/slides.json（App Store の文面からは取り込まない）。
+import storeTextOnly from './store-text.json';
+import slides from './slides.json';
+
+/** 言語ごとの紹介文に、スクリーンショットの題と説明（slides）を足したもの。 */
+const storeText = Object.fromEntries(
+  Object.entries(storeTextOnly).map(([lang, text]) => [lang, { ...text, slides: slides[lang as keyof typeof slides] }]),
+) as { [L in keyof typeof storeTextOnly]: (typeof storeTextOnly)[L] & { slides: (typeof slides)[L] } };
 
 export type Lang = 'en' | 'ko' | 'zh-hans' | 'zh-hant' | 'es' | 'pt-br' | 'pt-pt' | 'fr' | 'de' | 'it' | 'nl' | 'sv' | 'ru';
 
