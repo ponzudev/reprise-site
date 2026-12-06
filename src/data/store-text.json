@@ -1,63 +1,48 @@
 {
   "en": {
-    "subtitle": "Shadowing Sentence by Sentence",
+    "subtitle": "Listen & Repeat Each Sentence",
     "promotionalText": "Tap to replay the sentence you missed. Reprise splits audio into sentences on your device, with speed control, loops and pauses for shadowing. No account needed.",
-    "intro": "Reprise is an audio player for shadowing and repeating. It uses on-device speech recognition to split foreign-language audio into sentences, so you can tap the one you missed and replay just that sentence, as often as you like.",
+    "intro": "Missed a sentence? Hear it again. Then say it yourself. Reprise is a language-learning player for repeating and shadowing with the audio courses and podcasts you already use. It splits imported audio into sentences automatically, so even in the middle of a long conversation you just tap the sentence you want and replay that one, as many times as you like. No scrubbing.",
     "premiumLegend": "Features marked ◆ require Reprise Premium (subscription, see below). Everything else is free.",
     "features": [
       {
-        "title": "Automatic sentence splitting",
+        "title": "Listen, then say it yourself",
         "items": [
-          "Splits audio into sentences, phrases or chunks",
-          "Analyzes the waveform so words aren't clipped at the start or end",
-          "If a split is off, touch and hold a sentence to merge it or split it again"
+          "Repeating: after each model sentence, Reprise leaves a pause as long as the sentence itself. When the cue tone sounds, say the phrase out loud",
+          "Shadowing: keep the audio playing and follow just behind the speaker. Too fast to keep up? Slow down just that sentence. Speed goes from 0.5x to 2.0x without changing pitch",
+          "Dictation: hide the text to test your listening. Touch and hold to peek, so you can check a word you missed right away",
+          "◆Review Bookmarked Sentences: practice the sentences you bookmarked, across all your materials"
         ]
       },
       {
-        "title": "Playback made for language practice",
+        "title": "Check how your pronunciation comes across",
         "items": [
-          "0.5x to 2.0x speed without changing pitch",
-          "Play Through or Loop 1 Sentence, each with its own pause length after the sentence",
-          "Pauses between repeats as long as the phrase you just heard, with a cue tone, so you can say it back",
-          "Skip back or forward 3 seconds (adjustable), jump to the previous or next sentence",
-          "Hide Text button: touch and hold to peek, so checking your answer is quick",
-          "◆Review Bookmarked Sentences, collected from all your materials",
-          "◆Clarity Check: record your voice and see, in color, whether on-device speech analysis hears the sentence as written. Recording stops when you finish speaking. Free users can use it on any 3 sentences per track"
+          "Read a model sentence aloud with Clarity Check and see, in color, which words were recognized as written. Recording stops automatically when you finish speaking, so you can focus on the tricky words and try again. Free on any 3 sentences per track, ◆on every sentence with Reprise Premium."
+        ]
+      },
+      {
+        "title": "Practice with the materials you already have",
+        "items": [
+          "Import the audio or video that comes with your textbook or course from the Files app. Add voice memos and email attachments from the share sheet, and DRM-free songs from your music library",
+          "Podcasts: search by show name, or pick episodes from an Apple Podcasts share link or a public RSS feed. Episodes from the same show are kept together in one material. ◆Import new episodes automatically, per show (on Wi-Fi)",
+          "Record your teacher's model reading on the spot and turn it into a material. Have a text you want to practice? Paste it into Create from Text to get a read-aloud material with the transcript",
+          "Free: up to 5 materials (the tutorial doesn't count), 100 tracks per material and 3 Create from Text per month. ◆Import more materials and use Create from Text without limits"
+        ]
+      },
+      {
+        "title": "Sentence splitting and languages",
+        "items": [
+          "On-device speech recognition transcribes the audio and splits it along natural phrase boundaries. Want to join two sentences or break up a long one? Just touch and hold.",
+          "Speech recognition supports 7 languages: English, Chinese, Korean, French, German, Spanish and Japanese. For English, choose US, UK or Australian. The app comes in 14 display languages, including regional variants, and the audio tutorial plays in the language you choose."
         ]
       },
       {
         "title": "Study log",
         "items": [
-          "Daily study time and number of sentences played",
-          "Daily goal, streak, a 7-day chart, time per material and your all-time totals",
-          "Share your study as one image or save it to Photos (Post 4:5 / Story 9:16). ◆More themes: Dark, Forest, Sunset and Mono",
-          "◆Look back over 14 days, 1 month, 3 months, 6 months, 1 year or all time"
-        ]
-      },
-      {
-        "title": "Available in 14 languages",
-        "items": [
-          "Use the app in English, Japanese, Korean, Chinese (Simplified and Traditional), Spanish, Portuguese (Brazil and Portugal), French, German, Italian, Dutch, Swedish or Russian",
-          "The built-in tutorial walks you through the features with audio in your display language"
-        ]
-      },
-      {
-        "title": "Everything stays on your device",
-        "items": [
-          "Audio, transcripts and study records are stored only on your device and never sent to a server. No account required"
-        ]
-      },
-      {
-        "title": "Importing",
-        "items": [
-          "Free: up to 5 materials (the tutorial doesn't count) and 100 tracks per material. ◆More with Reprise Premium",
-          "From the Files app (audio, or the audio track of a video) or your music library (DRM-free songs only)",
-          "Share voice memos, email attachments and more straight to Reprise from the share sheet",
-          "Create from Text: paste text and have an on-device voice read it, already split into sentences. 3 per month for free, ◆unlimited with Reprise Premium",
-          "Record on the spot, such as a teacher's model reading",
-          "From Podcasts: search by show name, or paste an RSS feed or Apple Podcasts link, then pick episodes. Each show becomes one material, and new episodes are shown when you open it",
-          "◆Import new episodes automatically (per material, on Wi‑Fi only)",
-          "Shows without a public RSS feed (such as subscriber-only shows) can't be imported"
+          "Reprise records your practice time and the number of sentences played every day. Look back at a 7-day chart, time per material and your streak. Pick what to include and save or share your log as a single image.",
+          "◆Look back over 14 days, 1 month, 3 months, 6 months, 1 year or all time",
+          "◆Choose a color theme for your shared image",
+          "Audio analysis and study records stay on your device. No account required."
         ]
       }
     ],
@@ -67,425 +52,225 @@
         "Monthly or yearly. Prices are shown in the app before you buy and vary by country or region"
       ]
     },
-    "requirement": "iOS 26 or later",
-    "slides": [
-      {
-        "id": "split",
-        "title": "Every sentence, split automatically",
-        "text": "Tap the one you missed to hear it again"
-      },
-      {
-        "id": "speed",
-        "title": "One sentence, as often as you like",
-        "text": "0.5x–2.0x speed, loops and pauses to repeat"
-      },
-      {
-        "id": "check",
-        "title": "Check if you said it right",
-        "text": "On-device speech recognition shows it in color"
-      },
-      {
-        "id": "podcast",
-        "title": "Podcasts become practice material",
-        "text": "Search a show and pick the episodes"
-      },
-      {
-        "id": "log",
-        "title": "Track your study every day",
-        "text": "Streaks, a calendar and all-time totals"
-      },
-      {
-        "id": "languages",
-        "title": "Available in 14 languages",
-        "text": "The app and its tutorial, in your language"
-      },
-      {
-        "id": "privacy",
-        "title": "No account. All on your device",
-        "text": "Audio and study logs never go to a server"
-      }
-    ]
+    "requirement": "iOS 26 or later"
   },
   "ko": {
-    "subtitle": "쉐도잉·리피팅 문장 반복 플레이어",
+    "subtitle": "외국어 음성을 한 문장씩 집중 반복 연습",
     "promotionalText": "놓친 문장도 탭 한 번이면 다시 들을 수 있어요. 기기 안에서 음성을 문장 단위로 자동 분할하고, 속도 조절·반복·쉐도잉용 포즈까지 어학 연습에 필요한 기능을 모두 갖췄어요. 계정 등록도 필요 없어요.",
-    "intro": "Reprise는 쉐도잉과 리피팅을 위한 오디오 플레이어예요. 기기 내 음성 인식으로 외국어 음성을 문장 단위로 나눠 주기 때문에, 놓친 문장을 탭하면 그 문장만 원하는 만큼 다시 들을 수 있어요.",
-    "premiumLegend": "◆ 표시가 있는 기능은 Reprise Premium(구독, 아래 참고)에서 사용할 수 있어요. 그 밖의 기능은 모두 무료예요.",
+    "intro": "놓친 한 문장을 다시 한번. 이번에는 내 목소리로. Reprise(리프라이즈)는 갖고 있는 어학 교재나 팟캐스트로 리피팅과 쉐도잉을 할 수 있는 어학 플레이어예요. 가져온 음성을 문장 단위로 자동으로 나눠 주기 때문에, 긴 대화 중간이라도 연습하고 싶은 문장을 탭하면 그 부분만 몇 번이고 다시 들을 수 있어요.",
+    "premiumLegend": "◆ 표시가 있는 기능은 Reprise Premium(자동 갱신 구독, 아래 참고)에서 사용할 수 있어요. 그 밖의 기능은 모두 무료예요.",
     "features": [
       {
-        "title": "문장 자동 분할",
+        "title": "듣고, 직접 말해 보기",
         "items": [
-          "음성을 문장, 구, 청크 단위로 나눠요",
-          "파형을 분석해 단어의 처음이나 끝이 잘리지 않는 위치에서 나눠요",
-          "분할이 맞지 않으면 문장을 길게 눌러 합치거나 다시 나눌 수 있어요"
+          "리피팅에서는 모범 음성 뒤에 그 문장과 같은 길이의 포즈를 둘 수 있어요. 신호음이 울리면 방금 들은 구를 소리 내어 말해 보세요.",
+          "쉐도잉에서는 음성을 틀어 둔 채 조금 늦게 따라 말해요. 빨라서 입이 따라가지 않는 곳은 그 문장만 천천히 재생하세요. 음정은 그대로 두고 속도를 0.5~2.0배로 조절할 수 있어요.",
+          "듣기 실력을 확인하고 싶을 때는 본문을 가리고 받아쓰기. 길게 누르는 동안만 글자가 보여서, 놓친 단어를 그 자리에서 확인할 수 있어요."
         ]
       },
       {
-        "title": "어학 연습을 위한 재생",
+        "title": "내 발음이 어떻게 들리는지 확인",
         "items": [
-          "0.5~2.0배속(음정은 그대로)",
-          "연속 재생 / 1문장 반복 (문장 뒤 포즈 길이는 각각 따로 설정)",
-          "반복 사이 포즈: 방금 들은 구와 같은 길이의 무음을 신호음과 함께 넣어 주니, 그대로 따라 말해 보세요",
-          "3초 뒤로·앞으로(초 수 변경 가능), 이전·다음 문장으로 이동",
-          "본문 가리기 버튼: 길게 누르는 동안만 보여서 정답을 바로 확인할 수 있어요",
-          "◆북마크한 문장만 복습: 모든 교재에서 북마크한 문장을 모아 이어서 복습",
-          "◆전달력 체크: 내 목소리를 녹음하면 기기 내 음성 분석이 문장을 쓰인 그대로 알아듣는지 색으로 보여 줘요. 말을 마치면 녹음이 자동으로 멈춰요. 무료로도 트랙마다 원하는 문장 3개까지 사용할 수 있어요"
+          "◆'전달력 체크'에서 모범 문장을 소리 내어 읽으면, 어떤 단어가 본문대로 인식되었는지 색으로 확인할 수 있어요. 말을 마치면 녹음이 자동으로 멈추니, 신경 쓰이는 단어를 의식하며 다시 연습해 보세요. 무료로도 트랙마다 원하는 문장 3개까지 사용할 수 있어요.",
+          "◆'북마크한 문장만 복습'으로 여러 교재에서 북마크한 문장을 모아 한 번에 복습할 수도 있어요."
+        ]
+      },
+      {
+        "title": "늘 쓰는 교재로 연습",
+        "items": [
+          "교재에 딸린 음성이나 동영상을 파일 앱에서 가져올 수 있어요. 음성 메모나 이메일 첨부 파일은 공유 시트에서, DRM이 없는 곡은 음악 보관함에서 추가해요.",
+          "팟캐스트는 프로그램 이름으로 검색하거나, Apple Podcasts 공유 링크나 공개 RSS 피드에서 에피소드를 고를 수 있어요. 같은 프로그램의 에피소드는 하나의 교재로 묶여요. ◆프로그램마다 새 에피소드 자동 가져오기(Wi‑Fi 연결 시)도 설정할 수 있어요.",
+          "수업에서 선생님이 읽어 준 모범 낭독을 그 자리에서 녹음해 교재로 만들 수 있어요. 연습하고 싶은 글이 있다면 붙여 넣기만 하면 본문이 있는 낭독 교재가 완성돼요('텍스트로 만들기'. 무료는 한 달에 3개까지, ◆Reprise Premium은 무제한).",
+          "교재는 무료로 5개(튜토리얼 제외), 교재 1개에 트랙 100개까지 가져올 수 있어요. ◆그 이상은 Reprise Premium에서."
+        ]
+      },
+      {
+        "title": "문장 구분과 지원 언어",
+        "items": [
+          "기기 내 음성 인식으로 받아쓰고, 말의 덩어리에 맞춰 음성을 나눠요. 앞뒤 문장을 합치거나 긴 문장을 짧게 나누고 싶을 때는 길게 눌러 조정할 수 있어요.",
+          "음성 인식은 영어・중국어・한국어・프랑스어・독일어・스페인어・일본어 7개 언어를 지원해요. 영어는 미국・영국・호주 중에서 고를 수 있어요. 화면 표시 언어는 지역별 설정을 포함해 14가지. 음성 튜토리얼도 고른 언어로 들을 수 있어요."
         ]
       },
       {
         "title": "학습 기록",
         "items": [
-          "하루 학습 시간과 재생한 문장 수를 기록",
-          "하루 목표, 연속 학습일, 최근 7일 그래프, 교재별 학습 시간, 지금까지의 누적 기록",
-          "학습 기록을 한 장의 이미지로 공유하거나 사진에 저장(게시물 4:5 / 스토리 9:16). ◆다크, 포레스트, 선셋, 모노 테마도 선택 가능",
-          "◆14일, 1개월, 3개월, 6개월, 1년, 전체 기간의 학습 시간 돌아보기"
-        ]
-      },
-      {
-        "title": "14개 언어 지원",
-        "items": [
-          "한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 포르투갈어(브라질·포르투갈), 프랑스어, 독일어, 이탈리아어, 네덜란드어, 스웨덴어, 러시아어 중에서 표시 언어를 고를 수 있어요",
-          "내장 튜토리얼도 표시 언어의 음성으로 기능을 안내해요"
-        ]
-      },
-      {
-        "title": "모든 데이터는 기기 안에",
-        "items": [
-          "음성, 받아쓴 텍스트, 학습 기록은 기기에만 저장되고 서버로 보내지 않아요. 계정도 필요 없어요"
-        ]
-      },
-      {
-        "title": "가져오기",
-        "items": [
-          "교재는 무료로 5개(튜토리얼 제외), 교재 1개의 트랙은 100개까지. ◆그 이상은 Reprise Premium",
-          "파일 앱(음성 파일, 또는 동영상의 음성만)이나 음악 보관함(DRM이 없는 곡만)에서 가져오기",
-          "음성 메모나 이메일 첨부 파일 등을 공유 시트에서 바로 Reprise로 가져오기",
-          "텍스트로 만들기: 글을 붙여 넣으면 기기 내 음성이 읽어 주는 교재를 문장 단위로 나눈 상태로 만들어요. 무료는 한 달에 3개까지, ◆Reprise Premium은 무제한",
-          "선생님의 모범 낭독 등을 그 자리에서 녹음해 교재로",
-          "팟캐스트에서: 프로그램 이름으로 검색하거나 RSS 피드, Apple Podcasts 링크를 붙여 넣은 뒤 에피소드를 골라 가져와요. 프로그램마다 하나의 교재로 묶이고, 교재를 열면 새 에피소드를 알려 줘요",
-          "◆새 에피소드 자동 가져오기(교재별, Wi‑Fi 연결 시에만)",
-          "공개 RSS 피드가 없는 프로그램(구독자 전용 등)은 가져올 수 없어요"
+          "연습한 시간과 재생한 문장 수를 매일 기록해요. 최근 7일 그래프, 교재별 학습 시간, 연속 학습일을 돌아볼 수 있어요. 기록은 원하는 항목을 골라 한 장의 이미지로 저장・공유할 수 있어요.",
+          "◆학습 시간을 14일, 1개월, 3개월, 6개월, 1년, 전체 기간으로 돌아볼 수 있고, 공유할 이미지의 색상 테마도 고를 수 있어요.",
+          "음성 분석도 학습 기록 저장도 모두 기기 안에서 끝나요. 계정 등록은 필요 없어요."
         ]
       }
     ],
     "premium": {
       "title": "Reprise Premium(자동 갱신 구독)",
       "items": [
+        "◆ 표시가 있는 기능을 모두 사용할 수 있고, 무료 한도를 넘어 교재를 가져올 수 있어요",
         "월간 또는 연간. 가격은 구매 전에 앱에서 표시되며, 국가 또는 지역에 따라 달라요"
       ]
     },
-    "requirement": "iOS 26 이상",
-    "slides": [
-      {
-        "id": "split",
-        "title": "외국어 음성을 문장별로 자동 분할",
-        "text": "놓친 문장은 탭 한 번으로 다시 듣기"
-      },
-      {
-        "id": "speed",
-        "title": "한 문장만, 몇 번이든",
-        "text": "0.5~2.0배속 · 반복 · 따라 말하기용 멈춤"
-      },
-      {
-        "id": "check",
-        "title": "제대로 말했는지 음성 인식으로 체크",
-        "text": "모범 음성대로 말했는지 색으로 표시"
-      },
-      {
-        "id": "podcast",
-        "title": "팟캐스트를 그대로 학습 자료로",
-        "text": "프로그램을 검색해 원하는 에피소드를 가져오기"
-      },
-      {
-        "id": "log",
-        "title": "매일의 학습 시간을 기록",
-        "text": "연속 학습일 · 캘린더 · 누적 기록"
-      },
-      {
-        "id": "languages",
-        "title": "14개 언어로 사용 가능",
-        "text": "화면도 튜토리얼도 내 언어로"
-      },
-      {
-        "id": "privacy",
-        "title": "계정 없이, 기기 안에서 완결",
-        "text": "음성도 기록도 서버로 보내지 않습니다"
-      }
-    ]
+    "requirement": "iOS 26 이상"
   },
   "zh-hans": {
-    "subtitle": "影子跟读·复述练习逐句播放器",
+    "subtitle": "外语音频逐句精听，反复练到听懂为止",
     "promotionalText": "没听清的句子，轻点一下就能重听。Reprise 在设备上将音频自动切分成句子和短语，倍速、循环、影子跟读用的停顿一应俱全。无需注册账户。",
-    "intro": "Reprise 是一款专为影子跟读和复述练习打造的音频播放器。它通过设备端语音识别把外语音频切分成一句一句，没听清哪句，轻点即可只重播那一句，想听几遍就听几遍。",
-    "premiumLegend": "带 ◆ 的功能需要 Reprise Premium（订阅，详见下文），其他功能全部免费。",
+    "intro": "没听清的那一句，再来一遍。这一次，用你自己的声音。Reprise 是一款语言学习播放器，用你手头的教材音频或播客就能做复述和影子跟读练习。导入的音频会自动按句切分，即使在长对话中间，只要轻点想练的那一句，就能只把这一句反复重听。",
+    "premiumLegend": "带 ◆ 的功能需要 Reprise Premium（自动续期订阅，详见下文），其他功能全部免费。",
     "features": [
       {
-        "title": "自动分句",
+        "title": "先听，再自己说出来",
         "items": [
-          "可按句子、短语或意群切分音频",
-          "分析波形，避免句首或句尾的单词被截断",
-          "切分不准时，长按句子即可合并或重新分句"
+          "复述练习时，可在示范音频之后插入与这句等长的停顿。提示音一响，就把刚听到的短语说出来。",
+          "影子跟读时，让音频持续播放，稍晚半拍跟着说。语速太快跟不上的地方，可以只把这一句放慢。音调保持不变，速度可在 0.5 至 2.0 倍之间调节。",
+          "想检验听力时，隐藏文本做听写。只有按住时才显示文字，没听出来的词当场就能核对。"
         ]
       },
       {
-        "title": "为语言练习而设计的播放",
+        "title": "确认自己的发音能否被听懂",
         "items": [
-          "0.5 至 2.0 倍速，音调保持不变",
-          "连续播放、单句循环（句后的停顿长度可分别设置）",
-          "重复之间的停顿：插入与刚听到的短语等长的静音，并以提示音提醒，方便你开口复述",
-          "后退或前进 3 秒（秒数可调），跳到上一句或下一句",
-          "“隐藏文本”按钮：按住时才显示，核对答案又快又方便",
-          "◆仅复习书签句子：汇集所有教材中加了书签的句子，连续复习",
-          "◆清晰度检测：录下自己的声音，用颜色显示设备端语音分析能否按原文听懂这句话。说完后自动停止录音。免费用户每条音轨可任选 3 句使用"
+          "◆在“清晰度检测”中朗读示范句，就能用颜色看出哪些词按原文被识别出来。说完后会自动停止录音，你可以留意没读准的词，再练一遍。免费用户每条音轨可任选 3 句使用。",
+          "◆“仅复习书签句子”可以把各个教材中加了书签的句子集中起来一起复习。"
+        ]
+      },
+      {
+        "title": "用你常用的教材练习",
+        "items": [
+          "教材附带的音频或视频，可以从“文件”App 导入。语音备忘录和邮件附件可通过共享菜单导入，无 DRM 的歌曲可从音乐资料库添加。",
+          "播客可按节目名称搜索，也可以通过 Apple Podcasts 分享链接或公开的 RSS 订阅源选择单集。同一节目的单集会合并为一个教材。◆还可以按节目设置自动导入新单集（连接 Wi‑Fi 时）。",
+          "课堂上老师的示范朗读，可以当场录音做成教材。有想练的文章时，只要粘贴进来，就能生成带原文的朗读教材（“从文本创建”：免费每月 3 个，◆Reprise Premium 不限数量）。",
+          "免费最多可导入 5 个教材（教程不计入），每个教材最多 100 条音轨。◆更多需 Reprise Premium。"
+        ]
+      },
+      {
+        "title": "断句与支持的语言",
+        "items": [
+          "通过设备端语音识别转写文字，并按意群切分音频。想把前后两句合并，或把长句拆短时，长按即可调整。",
+          "语音识别支持英语、中文（普通话，以简体字转写）、韩语、法语、德语、西班牙语、日语共 7 种语言，英语可选美国、英国、澳大利亚。界面语言含地区设置共 14 种，语音教程也能用所选语言收听。"
         ]
       },
       {
         "title": "学习记录",
         "items": [
-          "记录每天的学习时长和播放的句子数",
-          "每日目标、连续天数、近 7 天图表、各教材的学习时长以及累计记录",
-          "将学习记录生成一张图片分享或存储到照片（帖子 4:5／快拍 9:16）。◆还可选择深色、森林、日落、黑白配色",
-          "◆回顾 14 天、1 个月、3 个月、6 个月、1 年或全部时间的学习时长"
-        ]
-      },
-      {
-        "title": "支持 14 种语言",
-        "items": [
-          "界面可选简体中文、繁体中文、英语、日语、韩语、西班牙语、葡萄牙语（巴西、葡萄牙）、法语、德语、意大利语、荷兰语、瑞典语、俄语",
-          "内置教程也会用你所选显示语言的语音介绍各项功能"
-        ]
-      },
-      {
-        "title": "数据只保存在设备上",
-        "items": [
-          "音频、转写文本和学习记录只保存在你的设备上，绝不发送到服务器。无需注册账户"
-        ]
-      },
-      {
-        "title": "导入",
-        "items": [
-          "免费最多 5 个教材（教程不计入），每个教材最多 100 条音轨。◆更多需 Reprise Premium",
-          "从“文件”App（音频，或视频中的音轨）或音乐资料库（仅限无 DRM 的歌曲）导入",
-          "语音备忘录、邮件附件等可通过共享菜单直接导入 Reprise",
-          "从文本创建：粘贴文字，由设备端语音朗读，并且已分好句子。免费每月 3 个，◆Reprise Premium 无限制",
-          "当场录音制作教材，例如老师的示范朗读",
-          "从播客：按节目名称搜索，或粘贴 RSS 订阅源、Apple Podcasts 链接，再选择单集导入。每个节目合为一个教材，打开教材时会提示新单集",
-          "◆自动导入新单集（按教材设置，仅限 Wi‑Fi）",
-          "没有公开 RSS 订阅源的节目（如订阅者专享节目）无法导入"
+          "每天记录练习时长和播放的句子数。可以回顾近 7 天图表、各教材的学习时长和连续学习天数。还能挑选想展示的项目，把记录生成一张图片保存或分享。",
+          "◆可按 14 天、1 个月、3 个月、6 个月、1 年或全部时间回顾学习时长，分享图片时也可选择配色。",
+          "音频分析和学习记录都只在设备上完成和保存，无需注册账户。"
         ]
       }
     ],
     "premium": {
       "title": "Reprise Premium（自动续期订阅）",
       "items": [
+        "可使用所有带 ◆ 的功能，并可超出免费额度导入教材",
         "按月或按年订阅。价格会在购买前于 App 内显示，并因国家或地区而异"
       ]
     },
-    "requirement": "iOS 26 或更高版本",
-    "slides": [
-      {
-        "id": "split",
-        "title": "外语音频自动逐句切分",
-        "text": "没听清的那句，点一下就能重听"
-      },
-      {
-        "id": "speed",
-        "title": "一句话，想听几遍就几遍",
-        "text": "0.5–2.0 倍速 · 单句循环 · 跟读停顿"
-      },
-      {
-        "id": "check",
-        "title": "说得对不对，语音识别来检查",
-        "text": "用颜色显示是否说得和示范一样"
-      },
-      {
-        "id": "podcast",
-        "title": "播客直接变成学习材料",
-        "text": "搜索节目，挑选想要的单集导入"
-      },
-      {
-        "id": "log",
-        "title": "记录每天的学习时间",
-        "text": "连续天数 · 日历 · 累计数据"
-      },
-      {
-        "id": "languages",
-        "title": "支持14 种语言",
-        "text": "界面和教程都用你的语言"
-      },
-      {
-        "id": "privacy",
-        "title": "无需账号，全部在设备上完成",
-        "text": "音频和学习记录都不会上传到服务器"
-      }
-    ]
+    "requirement": "iOS 26 或更高版本"
   },
   "zh-hant": {
-    "subtitle": "影子跟讀・複述練習逐句播放器",
+    "subtitle": "外語音訊逐句精聽，反覆練到聽懂為止",
     "promotionalText": "沒聽清楚的句子，點一下就能重聽。Reprise 在裝置上將音訊自動切分成句子和片語，倍速、循環、影子跟讀用的停頓一應俱全。不需註冊帳號。",
-    "intro": "Reprise 是一款專為影子跟讀與複述練習打造的音訊播放器。透過裝置上的語音辨識，將外語音訊切分成一句一句；哪句沒聽清楚，點一下就能只重播那一句，想聽幾次都可以。",
-    "premiumLegend": "標有 ◆ 的功能需要 Reprise Premium（訂閱，詳見下方），其他功能皆可免費使用。",
+    "intro": "沒聽清楚的那一句，再來一次。這一次，用你自己的聲音。Reprise 是一款語言學習播放器，用手邊的教材音訊或 Podcast 就能做複述和影子跟讀練習。匯入的音訊會自動逐句切分，即使在長篇對話中間，只要點一下想練的那一句，就能只把這一句反覆重聽。",
+    "premiumLegend": "標有 ◆ 的功能需要 Reprise Premium（自動續訂訂閱，詳見下方），其他功能皆可免費使用。",
     "features": [
       {
-        "title": "自動分句",
+        "title": "先聽，再自己說出口",
         "items": [
-          "可依句子、片語或意群切分音訊",
-          "分析波形，避免句首或句尾的單字被切掉",
-          "切分不準時，按住句子即可合併或重新分句"
+          "複述練習時，可以在示範音訊之後插入與這句等長的停頓。提示音一響，就把剛聽到的片語說出來。",
+          "影子跟讀時，讓音訊持續播放，慢半拍跟著說。太快跟不上的地方，可以只把這一句放慢。音調維持不變，速度可在 0.5 至 2.0 倍之間調整。",
+          "想測試聽力時，隱藏文字來做聽寫。只有按住時才會顯示文字，沒聽出來的字詞當場就能確認。"
         ]
       },
       {
-        "title": "為語言練習設計的播放",
+        "title": "確認自己的發音能不能被聽懂",
         "items": [
-          "0.5 至 2.0 倍速，音調維持不變",
-          "連續播放、單句循環（句後的停頓長度可分別設定）",
-          "重複之間的停頓：插入與剛聽到的片語等長的靜音，並以提示音提醒，方便你開口複述",
-          "倒轉或快轉 3 秒（秒數可調整），跳到上一句或下一句",
-          "「隱藏文字」按鈕：按住時才會顯示，對答案快速又方便",
-          "◆只複習書籤句子：集合所有教材中加上書籤的句子，連續複習",
-          "◆清晰度檢測：錄下自己的聲音，以顏色顯示裝置上的語音分析能否照原文聽懂這句話。說完後會自動停止錄音。免費使用者每個音軌可任選 3 句使用"
+          "◆在「清晰度檢測」中朗讀示範句，就能用顏色看出哪些字詞照原文被辨識出來。說完後會自動停止錄音，你可以留意沒唸好的字詞，再練一次。免費使用者每個音軌可任選 3 句使用。",
+          "◆「只複習書籤句子」可以把各個教材中加了書籤的句子集合起來一起複習。"
+        ]
+      },
+      {
+        "title": "用你習慣的教材練習",
+        "items": [
+          "教材附的音訊或影片，可以從「檔案」App 匯入。語音備忘錄和郵件附件可透過分享選單匯入，無 DRM 的歌曲可從音樂資料庫加入。",
+          "Podcast 可依節目名稱搜尋，也可以透過 Apple Podcasts 分享連結或公開的 RSS 訂閱源選擇單集。同一節目的單集會整合為一個教材。◆還可以依節目設定自動匯入新單集（連上 Wi‑Fi 時）。",
+          "課堂上老師的示範朗讀，可以當場錄音做成教材。有想練的文章時，只要貼上，就能建立附原文的朗讀教材（「從文字建立」：免費每月 3 個，◆Reprise Premium 不限數量）。",
+          "免費最多可匯入 5 個教材（不含教學），每個教材最多 100 個音軌。◆更多需要 Reprise Premium。"
+        ]
+      },
+      {
+        "title": "斷句與支援的語言",
+        "items": [
+          "透過裝置上的語音辨識轉錄文字，並依意群切分音訊。想把前後兩句合併，或把長句拆短時，長按即可調整。",
+          "語音辨識支援英文、中文（普通話，以簡體字轉錄）、韓文、法文、德文、西班牙文、日文共 7 種語言，英文可選美國、英國、澳洲。介面語言含地區設定共 14 種，語音教學也能用所選語言收聽。"
         ]
       },
       {
         "title": "學習紀錄",
         "items": [
-          "記錄每天的學習時間與播放的句子數",
-          "每日目標、連續天數、近 7 天圖表、各教材的學習時間，以及累計紀錄",
-          "將學習紀錄製成一張圖片分享或儲存到照片（貼文 4:5／限動 9:16）。◆還可選擇深色、森林、日落、黑白配色",
-          "◆回顧 14 天、1 個月、3 個月、6 個月、1 年或全部期間的學習時間"
-        ]
-      },
-      {
-        "title": "支援 14 種語言",
-        "items": [
-          "介面可選擇繁體中文、簡體中文、英文、日文、韓文、西班牙文、葡萄牙文（巴西、葡萄牙）、法文、德文、義大利文、荷蘭文、瑞典文、俄文",
-          "內建教學也會以你選擇的顯示語言語音介紹各項功能"
-        ]
-      },
-      {
-        "title": "資料只保存在裝置上",
-        "items": [
-          "音訊、轉錄文字與學習紀錄只會儲存在你的裝置上，絕不會傳送到伺服器。不需註冊帳號"
-        ]
-      },
-      {
-        "title": "匯入",
-        "items": [
-          "免費最多 5 個教材（不含教學），每個教材最多 100 個音軌。◆更多需要 Reprise Premium",
-          "從「檔案」App（音訊，或影片中的音軌）或音樂資料庫（僅限無 DRM 的歌曲）匯入",
-          "語音備忘錄、郵件附件等可透過分享選單直接匯入 Reprise",
-          "從文字建立：貼上文字，由裝置上的語音朗讀，而且已經分好句子。免費每月 3 個，◆Reprise Premium 不限數量",
-          "當場錄音製作教材，例如老師的示範朗讀",
-          "從 Podcast：依節目名稱搜尋，或貼上 RSS 訂閱源、Apple Podcasts 連結，再選擇單集匯入。每個節目整合為一個教材，打開教材時會提示新單集",
-          "◆自動匯入新單集（依教材設定，僅限 Wi‑Fi）",
-          "沒有公開 RSS 訂閱源的節目（例如訂閱者限定節目）無法匯入"
+          "每天記錄練習時間和播放的句子數。可以回顧近 7 天圖表、各教材的學習時間和連續學習天數。還能挑選想放上的項目，把紀錄製成一張圖片儲存或分享。",
+          "◆可依 14 天、1 個月、3 個月、6 個月、1 年或全部期間回顧學習時間，分享圖片時也能選擇配色。",
+          "音訊分析和學習紀錄都只在裝置上完成與儲存，不需註冊帳號。"
         ]
       }
     ],
     "premium": {
       "title": "Reprise Premium（自動續訂訂閱）",
       "items": [
+        "可使用所有標有 ◆ 的功能，並可超出免費額度匯入教材",
         "按月或按年訂閱。價格會在購買前於 App 內顯示，並依國家或地區而有所不同"
       ]
     },
-    "requirement": "iOS 26 或以上版本",
-    "slides": [
-      {
-        "id": "split",
-        "title": "外語音訊自動逐句切分",
-        "text": "沒聽清楚的那句，點一下就能重聽"
-      },
-      {
-        "id": "speed",
-        "title": "一句話，想聽幾遍就幾遍",
-        "text": "0.5–2.0 倍速 · 單句循環 · 跟讀停頓"
-      },
-      {
-        "id": "check",
-        "title": "說得對不對，語音辨識來檢查",
-        "text": "用顏色顯示是否說得和示範一樣"
-      },
-      {
-        "id": "podcast",
-        "title": "Podcast直接變成學習教材",
-        "text": "搜尋節目，挑選想要的單集匯入"
-      },
-      {
-        "id": "log",
-        "title": "記錄每天的學習時間",
-        "text": "連續天數 · 日曆 · 累計數據"
-      },
-      {
-        "id": "languages",
-        "title": "支援14 種語言",
-        "text": "介面和教學都用你的語言"
-      },
-      {
-        "id": "privacy",
-        "title": "不需帳號，全部在裝置上完成",
-        "text": "音訊和學習紀錄都不會上傳到伺服器"
-      }
-    ]
+    "requirement": "iOS 26 或以上版本"
   },
   "es": {
-    "subtitle": "Escucha y repite: shadowing",
+    "subtitle": "Idiomas: repite frase a frase",
     "promotionalText": "Toca para volver a escuchar la frase que se te escapó. Reprise divide el audio en frases en tu dispositivo, con velocidad, bucles y pausas para shadowing. Sin cuenta.",
-    "intro": "Reprise es un reproductor de audio para shadowing y repetición. Con el reconocimiento de voz de tu dispositivo, divide el audio en otro idioma en frases: toca la que no entendiste y repítela cuantas veces quieras.",
+    "intro": "¿Esa frase que no has entendido? Escúchala otra vez. Y ahora, dila tú. Reprise es un reproductor de repetición y shadowing para tus propios materiales de idiomas y podcasts. Divide el audio en frases automáticamente: aunque estés en mitad de una conversación larga, toca la frase que quieras practicar y escúchala las veces que quieras, sin arrastrar la barra.",
     "premiumLegend": "Las funciones marcadas con ◆ requieren Reprise Premium (suscripción, ver más abajo). Todo lo demás es gratis.",
     "features": [
       {
-        "title": "División automática en frases",
+        "title": "Escucha y dilo tú",
         "items": [
-          "Divide el audio en frases, fragmentos o bloques",
-          "Analiza la forma de onda para no cortar el principio ni el final de las palabras",
-          "Si una división no encaja, mantén pulsado una frase para unirla o volver a dividirla"
+          "En la repetición, tras el modelo queda una pausa tan larga como la frase. Cuando suene el aviso, di en voz alta lo que has oído.",
+          "En el shadowing, sigues el audio mientras suena, un poco por detrás. ¿Una frase va demasiado rápido? Ponla más despacio: de 0,5x a 2,0x sin cambiar el tono.",
+          "Para poner a prueba tu oído, usa «Ocultar texto» y haz dictado: el texto solo se ve mientras lo mantienes pulsado, para comprobar al momento lo que se te ha escapado."
         ]
       },
       {
-        "title": "Reproducción pensada para practicar idiomas",
+        "title": "Comprueba cómo se entiende tu pronunciación",
         "items": [
-          "Velocidad de 0,5x a 2,0x sin cambiar el tono",
-          "«Todo seguido» o «Repetir 1 frase»",
-          "Entre repeticiones, una pausa tan larga como la frase que acabas de oír, con un aviso sonoro, para que la repitas",
-          "Retrocede o avanza 3 segundos (ajustable) y salta a la frase anterior o siguiente",
-          "Botón «Ocultar texto»: mantén pulsado para verlo y comprobar tu respuesta al momento",
-          "◆«Repasar frases marcadas»: reúne las frases marcadas de todos tus materiales",
-          "◆«Prueba de claridad»: graba tu voz y comprueba, con colores, si el análisis de voz del dispositivo entiende la frase tal como está escrita. La grabación se detiene sola cuando terminas de hablar. Gratis en 3 frases a tu elección por pista"
+          "Lee la frase en voz alta con la «Prueba de claridad» y verás con colores qué palabras se han reconocido tal como están escritas. La grabación se detiene sola al terminar de hablar, para que repitas fijándote en las palabras que fallan. Gratis en 3 frases a tu elección por pista."
+        ]
+      },
+      {
+        "title": "Practica con tus materiales de siempre",
+        "items": [
+          "Importa el audio o el vídeo de tus cursos desde la app Archivos, notas de voz o adjuntos de correo desde el menú Compartir, o canciones sin DRM de tu biblioteca musical.",
+          "«Desde Podcasts»: busca el programa por nombre o pega un enlace de Apple Podcasts o un feed RSS público y elige episodios. Cada programa se agrupa en un solo material.",
+          "Graba la lectura modelo de tu profesor en el momento. ¿Quieres practicar un texto? Pégalo en «Crear desde texto» y una voz del dispositivo lo leerá, con el texto incluido."
+        ]
+      },
+      {
+        "title": "División en frases e idiomas",
+        "items": [
+          "El reconocimiento de voz del dispositivo transcribe el audio y lo divide por grupos de palabras. Para unir dos frases o partir una larga, mantenla pulsada.",
+          "Reconoce 7 idiomas: inglés (Estados Unidos, Reino Unido o Australia), chino, coreano, francés, alemán, español y japonés. La app está en 14 idiomas, con variantes regionales, y el tutorial con audio se escucha en el idioma que elijas."
         ]
       },
       {
         "title": "Registro de estudio",
         "items": [
-          "Tiempo de estudio diario y número de frases reproducidas",
-          "Objetivo diario, racha, gráfico de 7 días, tiempo por material y tus totales acumulados",
-          "Comparte tu estudio en una sola imagen o guárdala en Fotos («Post 4:5» / «Historia 9:16»). ◆Más temas: Oscuro, Bosque, Atardecer y Mono",
-          "◆Repasa tus últimos 14 días, 1 mes, 3 meses, 6 meses, 1 año o todo el historial"
+          "Cada día se registran tu tiempo de práctica y las frases reproducidas. Consulta el gráfico de 7 días, el tiempo por material y tu racha, y comparte tu registro en una imagen con los datos que elijas.",
+          "El análisis del audio y el registro se quedan en tu dispositivo. No necesitas cuenta."
         ]
       },
       {
-        "title": "Disponible en 14 idiomas",
+        "title": "Gratis y con Reprise Premium",
         "items": [
-          "Usa la app en inglés, japonés, coreano, chino (simplificado y tradicional), español, portugués (Brasil y Portugal), francés, alemán, italiano, neerlandés, sueco o ruso",
-          "El tutorial integrado te presenta las funciones con audio en el idioma de la app"
-        ]
-      },
-      {
-        "title": "Todo se queda en tu dispositivo",
-        "items": [
-          "El audio, las transcripciones y los registros de estudio se guardan solo en tu dispositivo y nunca se envían a un servidor. No necesitas cuenta"
-        ]
-      },
-      {
-        "title": "Importación",
-        "items": [
-          "Gratis: hasta 5 materiales (el tutorial no cuenta) y 100 pistas por material. ◆Más, con Reprise Premium",
-          "Desde la app Archivos (audio o la pista de audio de un vídeo) o desde tu biblioteca musical (solo canciones sin DRM)",
-          "Envía notas de voz, adjuntos de correo y más directamente a Reprise desde el menú Compartir",
-          "«Crear desde texto»: pega un texto y una voz del dispositivo lo lee, ya dividido en frases. 3 al mes gratis, ◆ilimitado con Reprise Premium",
-          "Graba en el momento, por ejemplo la lectura modelo de tu profesor",
-          "«Desde Podcasts»: busca por nombre del programa o pega un feed RSS o un enlace de Apple Podcasts y elige episodios. Cada programa se convierte en un material y, al abrirlo, verás los episodios nuevos",
-          "◆Importa los episodios nuevos automáticamente (por material, solo con Wi‑Fi)",
-          "No se pueden importar programas sin feed RSS público (como los exclusivos para suscriptores)"
+          "Gratis: hasta 5 materiales (el tutorial no cuenta), 100 pistas por material y 3 materiales al mes con «Crear desde texto».",
+          "◆«Repasar frases marcadas»: repasa juntas las frases marcadas de todos tus materiales",
+          "◆«Prueba de claridad» en todas las frases",
+          "◆Más materiales y «Crear desde texto» sin límite",
+          "◆Importación automática de episodios nuevos de podcasts (solo con Wi‑Fi)",
+          "◆Tiempo de estudio de 14 días, 1 mes, 3 meses, 6 meses, 1 año o todo el historial",
+          "◆Más colores para la imagen de tu registro"
         ]
       }
     ],
@@ -495,104 +280,60 @@
         "Mensual o anual. Los precios se muestran en la app antes de comprar y varían según el país o la región"
       ]
     },
-    "requirement": "iOS 26 o posterior",
-    "slides": [
-      {
-        "id": "split",
-        "title": "El audio, dividido en frases",
-        "text": "Toca la frase que se te escapó y escúchala otra vez"
-      },
-      {
-        "id": "speed",
-        "title": "Una frase, las veces que quieras",
-        "text": "Velocidad de 0,5x a 2,0x, bucles y pausas para repetir"
-      },
-      {
-        "id": "check",
-        "title": "Comprueba si lo dijiste bien",
-        "text": "El reconocimiento de voz del dispositivo lo marca en color"
-      },
-      {
-        "id": "podcast",
-        "title": "Tus podcasts, material de estudio",
-        "text": "Busca un programa y elige los episodios"
-      },
-      {
-        "id": "log",
-        "title": "Registra tu estudio cada día",
-        "text": "Racha, calendario y totales acumulados"
-      },
-      {
-        "id": "languages",
-        "title": "Disponible en 14 idiomas",
-        "text": "La app y el tutorial, en tu idioma"
-      },
-      {
-        "id": "privacy",
-        "title": "Sin cuenta. Todo en tu dispositivo",
-        "text": "El audio y tu registro nunca van a un servidor"
-      }
-    ]
+    "requirement": "iOS 26 o posterior"
   },
   "pt-br": {
-    "subtitle": "Shadowing: ouça e repita",
+    "subtitle": "Idiomas: repita frase a frase",
     "promotionalText": "Toque para ouvir de novo a frase que você perdeu. O Reprise divide o áudio em frases no seu aparelho, com velocidade, loop e pausas para shadowing. Sem precisar de conta.",
-    "intro": "O Reprise é um player de áudio para shadowing e repetição. Com o reconhecimento de fala do próprio aparelho, ele divide o áudio em outro idioma em frases: toque na que você não entendeu e repita só essa frase quantas vezes quiser.",
+    "intro": "Aquela frase que você não entendeu? Ouça de novo. E agora, fale você. O Reprise é um player de repetição e shadowing para os seus próprios materiais de idiomas e podcasts. Ele divide o áudio em frases automaticamente: mesmo no meio de uma conversa longa, toque na frase que quer praticar e ouça quantas vezes quiser, sem arrastar a barra.",
     "premiumLegend": "Os recursos marcados com ◆ exigem o Reprise Premium (assinatura, veja abaixo). Todo o resto é grátis.",
     "features": [
       {
-        "title": "Divisão automática em frases",
+        "title": "Ouça e fale você mesmo",
         "items": [
-          "Divide o áudio em frases, trechos ou blocos",
-          "Analisa a forma de onda para não cortar o início nem o fim das palavras",
-          "Se uma divisão não ficar boa, toque e segure a frase para juntá-la ou dividi-la novamente"
+          "Na repetição, depois do modelo vem uma pausa do tamanho da frase. Quando tocar o sinal sonoro, diga em voz alta o que ouviu.",
+          "No shadowing, você acompanha o áudio enquanto ele toca, logo atrás. Alguma frase rápida demais? Deixe mais lenta: de 0,5x a 2,0x sem alterar o tom.",
+          "Para testar o seu ouvido, use “Ocultar texto” e faça um ditado: o texto só aparece enquanto você o mantém pressionado, para conferir na hora o que escapou."
         ]
       },
       {
-        "title": "Reprodução feita para praticar idiomas",
+        "title": "Veja como a sua pronúncia é entendida",
         "items": [
-          "Velocidade de 0,5x a 2,0x sem alterar o tom",
-          "“Tudo seguido” ou “Repetir 1 frase”, cada um com sua própria duração da pausa após a frase",
-          "Entre as repetições, uma pausa do mesmo tamanho da frase que você acabou de ouvir, com sinal sonoro, para você repetir",
-          "Volte ou avance 3 segundos (ajustável) e pule para a frase anterior ou seguinte",
-          "Botão “Ocultar texto”: toque e segure para espiar e conferir sua resposta na hora",
-          "◆“Revisar frases marcadas”: reúne as frases marcadas de todos os seus materiais",
-          "◆“Teste de clareza”: grave sua voz e veja, em cores, se a análise de fala do aparelho entende a frase como está escrita. A gravação para sozinha quando você termina de falar. Grátis em até 3 frases à sua escolha por faixa"
+          "Leia a frase em voz alta no “Teste de clareza” e veja, em cores, quais palavras foram reconhecidas como estão escritas. A gravação para sozinha quando você termina de falar, para você repetir prestando atenção nas palavras que falharam. Grátis em até 3 frases à sua escolha por faixa."
+        ]
+      },
+      {
+        "title": "Pratique com os materiais que você já usa",
+        "items": [
+          "Importe o áudio ou o vídeo dos seus cursos pelo app Arquivos, gravações do Gravador ou anexos de e-mail pelo menu Compartilhar, ou músicas sem DRM da sua biblioteca de música.",
+          "“De Podcasts”: busque o programa pelo nome ou cole um link do Apple Podcasts ou um feed RSS público e escolha os episódios. Cada programa vira um único material.",
+          "Grave na hora a leitura modelo do seu professor. Quer praticar um texto? Cole em “Criar a partir de texto” e uma voz do aparelho faz a leitura, já com o texto."
+        ]
+      },
+      {
+        "title": "Divisão em frases e idiomas",
+        "items": [
+          "O reconhecimento de fala do aparelho transcreve o áudio e o divide em blocos de sentido. Para juntar duas frases ou dividir uma frase longa, toque e segure.",
+          "Reconhece 7 idiomas: inglês (Estados Unidos, Reino Unido ou Austrália), chinês, coreano, francês, alemão, espanhol e japonês. O app está em 14 idiomas, com variantes regionais, e o tutorial em áudio é narrado no idioma que você escolher."
         ]
       },
       {
         "title": "Registro de estudo",
         "items": [
-          "Tempo de estudo diário e número de frases reproduzidas",
-          "Meta diária, sequência, gráfico de 7 dias, tempo por material e seus totais acumulados",
-          "Compartilhe seu estudo em uma única imagem ou salve em Fotos (“Post 4:5” / “Story 9:16”). ◆Mais temas: Escuro, Floresta, Pôr do sol e Mono",
-          "◆Veja seu histórico de 14 dias, 1 mês, 3 meses, 6 meses, 1 ano ou de todo o período"
+          "Todo dia, o app registra seu tempo de prática e as frases reproduzidas. Veja o gráfico de 7 dias, o tempo por material e sua sequência, e compartilhe seu registro em uma imagem com os dados que escolher.",
+          "A análise do áudio e o registro ficam no seu aparelho. Não precisa de conta."
         ]
       },
       {
-        "title": "Disponível em 14 idiomas",
+        "title": "Grátis e com o Reprise Premium",
         "items": [
-          "Use o app em inglês, japonês, coreano, chinês (simplificado e tradicional), espanhol, português (Brasil e Portugal), francês, alemão, italiano, holandês, sueco ou russo",
-          "O tutorial integrado apresenta os recursos com áudio no idioma do app"
-        ]
-      },
-      {
-        "title": "Tudo fica no seu aparelho",
-        "items": [
-          "Áudios, transcrições e registros de estudo ficam salvos só no seu aparelho e nunca são enviados a um servidor. Não precisa de conta"
-        ]
-      },
-      {
-        "title": "Importação",
-        "items": [
-          "Grátis: até 5 materiais (o tutorial não conta) e 100 faixas por material. ◆Mais com o Reprise Premium",
-          "Do app Arquivos (áudio ou a faixa de áudio de um vídeo) ou da sua biblioteca de música (só músicas sem DRM)",
-          "Envie gravações do app Gravador, anexos de e-mail e mais direto para o Reprise pelo menu Compartilhar",
-          "“Criar a partir de texto”: cole um texto e uma voz do aparelho faz a leitura, já dividida em frases. 3 por mês grátis, ◆ilimitado com o Reprise Premium",
-          "Grave na hora, como a leitura modelo do seu professor",
-          "“De Podcasts”: busque pelo nome do programa ou cole um feed RSS ou um link do Apple Podcasts e escolha os episódios. Cada programa vira um material, e os episódios novos aparecem quando você o abre",
-          "◆Importe episódios novos automaticamente (por material, só com Wi‑Fi)",
-          "Programas sem feed RSS público (como os exclusivos para assinantes) não podem ser importados"
+          "Grátis: até 5 materiais (o tutorial não conta), 100 faixas por material e 3 materiais por mês com “Criar a partir de texto”.",
+          "◆“Revisar frases marcadas”: revise juntas as frases marcadas de todos os seus materiais",
+          "◆“Teste de clareza” em todas as frases",
+          "◆Mais materiais e “Criar a partir de texto” sem limite",
+          "◆Importação automática de novos episódios de podcasts (só com Wi‑Fi)",
+          "◆Tempo de estudo de 14 dias, 1 mês, 3 meses, 6 meses, 1 ano ou de todo o período",
+          "◆Mais cores para a imagem do seu registro"
         ]
       }
     ],
@@ -602,104 +343,60 @@
         "Mensal ou anual. Os preços aparecem no app antes da compra e variam conforme o país ou a região"
       ]
     },
-    "requirement": "iOS 26 ou posterior",
-    "slides": [
-      {
-        "id": "split",
-        "title": "O áudio dividido em frases",
-        "text": "Toque na frase que você perdeu e ouça de novo"
-      },
-      {
-        "id": "speed",
-        "title": "Uma frase, quantas vezes quiser",
-        "text": "Velocidade de 0,5x a 2,0x, loop e pausas para repetir"
-      },
-      {
-        "id": "check",
-        "title": "Veja se você falou certo",
-        "text": "O reconhecimento de voz no aparelho mostra em cores"
-      },
-      {
-        "id": "podcast",
-        "title": "Seus podcasts viram material de estudo",
-        "text": "Busque um programa e escolha os episódios"
-      },
-      {
-        "id": "log",
-        "title": "Registre seus estudos todos os dias",
-        "text": "Sequência, calendário e totais acumulados"
-      },
-      {
-        "id": "languages",
-        "title": "Disponível em 14 idiomas",
-        "text": "O app e o tutorial no seu idioma"
-      },
-      {
-        "id": "privacy",
-        "title": "Sem conta. Tudo no seu aparelho",
-        "text": "Áudio e registros nunca vão para um servidor"
-      }
-    ]
+    "requirement": "iOS 26 ou posterior"
   },
   "pt-pt": {
-    "subtitle": "Shadowing e repetição de áudio",
+    "subtitle": "Línguas: repita frase a frase",
     "promotionalText": "Toque para voltar a ouvir a frase que não percebeu. O Reprise divide o áudio em frases no seu dispositivo, com velocidade, ciclos e pausas para shadowing. Sem conta.",
-    "intro": "O Reprise é um leitor de áudio para shadowing e repetição. Com o reconhecimento de voz do dispositivo, divide o áudio numa língua estrangeira em frases: toque na que não percebeu e repita só essa frase quantas vezes quiser.",
+    "intro": "Aquela frase que não percebeu? Ouça-a outra vez. E agora, diga-a você. O Reprise é um leitor de repetição e shadowing para os seus próprios materiais de línguas e podcasts. Divide o áudio em frases automaticamente: mesmo a meio de uma conversa longa, toque na frase que quer praticar e ouça-a as vezes que quiser, sem arrastar a barra.",
     "premiumLegend": "As funcionalidades assinaladas com ◆ requerem o Reprise Premium (subscrição, ver abaixo). Tudo o resto é gratuito.",
     "features": [
       {
-        "title": "Divisão automática em frases",
+        "title": "Ouça e diga",
         "items": [
-          "Divide o áudio em frases, fragmentos ou blocos",
-          "Analisa a forma de onda para não cortar o início nem o fim das palavras",
-          "Se uma divisão não estiver certa, mantenha premida a frase para a juntar ou voltar a dividir"
+          "Na repetição, depois do modelo há uma pausa com a duração da frase. Quando ouvir o sinal sonoro, diga em voz alta o que ouviu.",
+          "No shadowing, acompanha o áudio enquanto toca, ligeiramente atrás. Uma frase demasiado rápida? Abrande-a: de 0,5x a 2,0x sem alterar o tom.",
+          "Para pôr o ouvido à prova, use “Ocultar texto” e faça um ditado: o texto só aparece enquanto o mantém premido, para confirmar logo o que lhe escapou."
         ]
       },
       {
-        "title": "Reprodução pensada para praticar línguas",
+        "title": "Veja como a sua pronúncia é entendida",
         "items": [
-          "Velocidade de 0,5x a 2,0x sem alterar o tom",
-          "“Tudo seguido” ou “Repetir 1 frase”",
-          "Entre repetições, uma pausa com a duração da frase que acabou de ouvir, com sinal sonoro, para a repetir",
-          "Recue ou avance 3 segundos (ajustável) e salte para a frase anterior ou seguinte",
-          "Botão “Ocultar texto”: mantenha premido para espreitar e confirmar a resposta",
-          "◆“Rever frases marcadas”: reúne as frases marcadas de todos os seus materiais",
-          "◆“Teste de clareza”: grave a sua voz e veja, por cores, se a análise de voz do dispositivo reconhece a frase tal como está escrita. A gravação para sozinha quando termina de falar. Gratuito em 3 frases à escolha por faixa"
+          "Leia a frase em voz alta no “Teste de clareza” e veja, por cores, que palavras foram reconhecidas tal como estão escritas. A gravação para sozinha quando termina de falar, para repetir com atenção às palavras que falharam. Gratuito em 3 frases à escolha por faixa."
+        ]
+      },
+      {
+        "title": "Pratique com os materiais de sempre",
+        "items": [
+          "Importe o áudio ou o vídeo dos seus cursos a partir da app Ficheiros, memos de voz ou anexos de e-mail a partir do menu Partilhar, ou músicas sem DRM da sua biblioteca de música.",
+          "“De Podcasts”: pesquise o programa pelo nome ou cole uma ligação do Apple Podcasts ou um feed RSS público e escolha os episódios. Cada programa fica num único material.",
+          "Grave no momento a leitura modelo do seu professor. Quer praticar um texto? Cole-o em “Criar a partir de texto” e uma voz do dispositivo lê-o, já com o texto."
+        ]
+      },
+      {
+        "title": "Divisão em frases e línguas",
+        "items": [
+          "O reconhecimento de voz do dispositivo transcreve o áudio e divide-o em blocos de sentido. Para juntar duas frases ou dividir uma frase longa, mantenha-a premida.",
+          "Reconhece 7 línguas: inglês (Estados Unidos, Reino Unido ou Austrália), chinês, coreano, francês, alemão, espanhol e japonês. A app está em 14 línguas, com variantes regionais, e o tutorial em áudio é narrado na língua que escolher."
         ]
       },
       {
         "title": "Registo de estudo",
         "items": [
-          "Tempo de estudo diário e número de frases reproduzidas",
-          "Objetivo diário, sequência, gráfico de 7 dias, tempo por material e os seus totais acumulados",
-          "Partilhe o seu estudo numa única imagem ou guarde-a em Fotografias (“Post 4:5” / “Story 9:16”). ◆Mais temas: Escuro, Floresta, Pôr do sol e Mono",
-          "◆Reveja os últimos 14 dias, 1 mês, 3 meses, 6 meses, 1 ano ou todo o histórico"
+          "Todos os dias, a app regista o seu tempo de prática e as frases reproduzidas. Consulte o gráfico de 7 dias, o tempo por material e a sua sequência, e partilhe o seu registo numa imagem com os dados que escolher.",
+          "A análise do áudio e o registo ficam no seu dispositivo. Não precisa de conta."
         ]
       },
       {
-        "title": "Disponível em 14 línguas",
+        "title": "Gratuito e com o Reprise Premium",
         "items": [
-          "Utilize a app em inglês, japonês, coreano, chinês (simplificado e tradicional), espanhol, português (Brasil e Portugal), francês, alemão, italiano, neerlandês, sueco ou russo",
-          "O tutorial integrado apresenta as funcionalidades com áudio no idioma da app"
-        ]
-      },
-      {
-        "title": "Tudo fica no seu dispositivo",
-        "items": [
-          "O áudio, as transcrições e os registos de estudo são guardados apenas no seu dispositivo e nunca são enviados para um servidor. Não precisa de conta"
-        ]
-      },
-      {
-        "title": "Importação",
-        "items": [
-          "Gratuito: até 5 materiais (o tutorial não conta) e 100 faixas por material. ◆Mais com o Reprise Premium",
-          "Da app Ficheiros (áudio ou a faixa de áudio de um vídeo) ou da sua biblioteca de música (só músicas sem DRM)",
-          "Envie memos de voz, anexos de e-mail e mais diretamente para o Reprise a partir do menu Partilhar",
-          "“Criar a partir de texto”: cole um texto e uma voz do dispositivo lê-o, já dividido em frases. 3 por mês gratuitamente, ◆ilimitado com o Reprise Premium",
-          "Grave no momento, por exemplo a leitura modelo do seu professor",
-          "“De Podcasts”: pesquise pelo nome do programa ou cole um feed RSS ou uma ligação do Apple Podcasts e escolha os episódios. Cada programa torna-se um material e os episódios novos são mostrados quando o abre",
-          "◆Importe episódios novos automaticamente (por material, apenas com Wi‑Fi)",
-          "Não é possível importar programas sem feed RSS público (como os exclusivos para subscritores)"
+          "Gratuito: até 5 materiais (o tutorial não conta), 100 faixas por material e 3 materiais por mês com “Criar a partir de texto”.",
+          "◆“Rever frases marcadas”: reveja em conjunto as frases marcadas de todos os seus materiais",
+          "◆“Teste de clareza” em todas as frases",
+          "◆Mais materiais e “Criar a partir de texto” sem limite",
+          "◆Importação automática de novos episódios de podcasts (apenas com Wi‑Fi)",
+          "◆Tempo de estudo dos últimos 14 dias, 1 mês, 3 meses, 6 meses, 1 ano ou todo o histórico",
+          "◆Mais cores para a imagem do seu registo"
         ]
       }
     ],
@@ -709,104 +406,60 @@
         "Mensal ou anual. Os preços são indicados na app antes da compra e variam por país ou região"
       ]
     },
-    "requirement": "iOS 26 ou posterior",
-    "slides": [
-      {
-        "id": "split",
-        "title": "O áudio dividido em frases",
-        "text": "Toque na frase que não percebeu e volte a ouvi-la"
-      },
-      {
-        "id": "speed",
-        "title": "Uma frase, tantas vezes quantas quiser",
-        "text": "Velocidade de 0,5x a 2,0x, ciclos e pausas para repetir"
-      },
-      {
-        "id": "check",
-        "title": "Verifique se disse bem",
-        "text": "O reconhecimento de voz no dispositivo mostra-o a cores"
-      },
-      {
-        "id": "podcast",
-        "title": "Os seus podcasts como material de estudo",
-        "text": "Pesquise um programa e escolha os episódios"
-      },
-      {
-        "id": "log",
-        "title": "Registe o seu estudo todos os dias",
-        "text": "Sequência, calendário e totais acumulados"
-      },
-      {
-        "id": "languages",
-        "title": "Disponível em 14 idiomas",
-        "text": "A app e o tutorial no seu idioma"
-      },
-      {
-        "id": "privacy",
-        "title": "Sem conta. Tudo no seu dispositivo",
-        "text": "O áudio e os registos nunca vão para um servidor"
-      }
-    ]
+    "requirement": "iOS 26 ou posterior"
   },
   "fr": {
-    "subtitle": "Shadowing et répétition audio",
+    "subtitle": "Audio en VO, phrase par phrase",
     "promotionalText": "Touchez la phrase manquée pour la réécouter. Reprise découpe l’audio en phrases sur votre appareil : vitesse, boucles et pauses pour le shadowing. Sans compte.",
-    "intro": "Reprise est un lecteur audio pour le shadowing et la répétition. Sa reconnaissance vocale sur l’appareil découpe l’audio en langue étrangère en phrases : touchez celle que vous avez manquée et réécoutez-la seule, à volonté.",
+    "intro": "La phrase qui vous a échappé, réécoutez-la. Puis redites-la avec votre propre voix. Reprise est un lecteur pour pratiquer la répétition et le shadowing avec vos manuels et podcasts. L’audio est découpé automatiquement en phrases : même au milieu d’une longue conversation, touchez la phrase à travailler et réécoutez-la à volonté, sans chercher dans la barre de lecture.",
     "premiumLegend": "Les fonctions ◆ nécessitent Reprise Premium (abonnement, voir ci-dessous). Tout le reste est gratuit.",
     "features": [
       {
-        "title": "Découpage automatique en phrases",
+        "title": "Écouter, puis le dire soi-même",
         "items": [
-          "Découpe l’audio en phrases, en segments ou en blocs",
-          "Analyse la forme d’onde pour ne pas couper le début ni la fin des mots",
-          "Découpage imparfait ? Touchez longuement une phrase pour la fusionner ou la redécouper"
+          "Répétition : après le modèle, une pause de la durée de la phrase vous laisse le temps de parler. Au signal sonore, répétez la phrase à voix haute",
+          "Shadowing : laissez l’audio défiler et suivez-le avec un léger décalage. Trop rapide ? Ralentissez seulement cette phrase. Vitesse réglable de 0,5x à 2,0x sans modifier la hauteur du son",
+          "Dictée : masquez le texte pour tester votre écoute. Il réapparaît tant que vous maintenez le doigt, pour vérifier aussitôt les mots manqués",
+          "◆Réviser les signets : les phrases avec signet de tous vos supports, réunies"
         ]
       },
       {
-        "title": "Une lecture faite pour s’entraîner",
+        "title": "Vérifiez comment votre prononciation est comprise",
         "items": [
-          "Vitesse de 0,5x à 2,0x sans modifier la hauteur du son",
-          "Lecture continue ou Boucler 1 phrase",
-          "Entre les répétitions, une pause de la durée de la phrase entendue, avec signal sonore, pour la répéter",
-          "Recul ou avance de 3 s (réglable), phrase précédente ou suivante",
-          "Bouton Masquer le texte : touchez-le longuement pour jeter un œil et vérifier votre réponse",
-          "◆Réviser les signets : phrases avec signet de tous vos supports",
-          "◆Test de clarté : enregistrez-vous et voyez en couleur si l’analyse vocale sur l’appareil reconnaît la phrase telle qu’écrite. L’enregistrement s’arrête quand vous finissez de parler. Gratuit pour 3 phrases au choix par piste"
+          "Avec le Test de clarté, lisez la phrase modèle et voyez en couleur quels mots sont reconnus tels qu’écrits. L’enregistrement s’arrête quand vous finissez de parler : reprenez en ciblant les mots qui coincent",
+          "Gratuit pour 3 phrases au choix par piste, ◆toutes les phrases avec Reprise Premium"
+        ]
+      },
+      {
+        "title": "Entraînez-vous avec vos supports habituels",
+        "items": [
+          "Audio de manuels et vidéos depuis l’app Fichiers, mémos vocaux et pièces jointes via la feuille de partage, morceaux sans DRM de votre bibliothèque musicale",
+          "Podcasts : cherchez une émission par son nom ou collez un lien Apple Podcasts ou un flux RSS public. Les épisodes d’une émission forment un support. ◆Importez automatiquement les nouveaux épisodes (par émission, en Wi‑Fi uniquement)",
+          "Enregistrez en classe la lecture modèle de votre professeur",
+          "Créer depuis un texte : collez un texte pour obtenir un support lu à voix haute, avec le texte. 3 par mois gratuitement, ◆illimité avec Reprise Premium"
+        ]
+      },
+      {
+        "title": "Découpage et langues",
+        "items": [
+          "La reconnaissance vocale sur l’appareil transcrit l’audio et le découpe selon le sens. Touchez longuement une phrase pour la fusionner ou la redécouper",
+          "Reconnaissance en 7 langues : anglais, chinois, coréen, français, allemand, espagnol et japonais. Anglais au choix : États-Unis, Royaume-Uni ou Australie",
+          "14 langues d’affichage, variantes régionales comprises, et tutoriel audio dans votre langue"
         ]
       },
       {
         "title": "Journal d’étude",
         "items": [
-          "Temps d’étude par jour et nombre de phrases écoutées",
-          "Objectif quotidien, série, graphique sur 7 jours, temps par support et totaux cumulés",
-          "Partagez votre étude en une image ou enregistrez-la dans Photos (Post 4:5 / Story 9:16). ◆Thèmes supplémentaires : Sombre, Forêt, Couchant et Mono",
-          "◆Retour sur 14 jours, 1 mois, 3 mois, 6 mois, 1 an ou depuis le début"
+          "Temps d’étude et phrases écoutées chaque jour, graphique sur 7 jours, temps par support et série",
+          "Choisissez les éléments à afficher et enregistrez ou partagez votre journal en une image. ◆Thèmes de couleur supplémentaires pour l’image",
+          "◆Retour sur 14 jours, 1 mois, 3 mois, 6 mois, 1 an ou depuis le début",
+          "L’analyse audio et le journal d’étude restent entièrement sur votre appareil. Aucun compte requis."
         ]
       },
       {
-        "title": "Disponible en 14 langues",
+        "title": "Utilisation gratuite",
         "items": [
-          "Utilisez l’app en anglais, japonais, coréen, chinois (simplifié et traditionnel), espagnol, portugais (Brésil et Portugal), français, allemand, italien, néerlandais, suédois ou russe",
-          "Le tutoriel intégré présente les fonctions, avec audio dans votre langue d’affichage"
-        ]
-      },
-      {
-        "title": "Tout reste sur votre appareil",
-        "items": [
-          "Audio, transcriptions et historique d’étude restent sur votre appareil, jamais envoyés à un serveur. Aucun compte requis"
-        ]
-      },
-      {
-        "title": "Importation",
-        "items": [
-          "Gratuit : 5 supports (hors tutoriel) et 100 pistes par support. ◆Plus avec Reprise Premium",
-          "Depuis l’app Fichiers (audio ou piste audio d’une vidéo) ou votre bibliothèque musicale (sans DRM uniquement)",
-          "Envoyez mémos vocaux, pièces jointes et plus à Reprise depuis la feuille de partage",
-          "Créer depuis un texte : collez un texte, lu par une voix sur l’appareil et déjà découpé en phrases. 3 par mois gratuitement, ◆illimité avec Reprise Premium",
-          "Enregistrez sur le moment, comme la lecture modèle d’un professeur",
-          "Depuis Podcasts : cherchez une émission par son nom ou collez un flux RSS ou un lien Apple Podcasts, puis choisissez des épisodes. Chaque émission devient un support ; ses nouveaux épisodes s’affichent à l’ouverture",
-          "◆Importez automatiquement les nouveaux épisodes (par support, en Wi‑Fi uniquement)",
-          "Impossible d’importer les émissions sans flux RSS public (réservées aux abonnés, par ex.)"
+          "Jusqu’à 5 supports (hors tutoriel) de 100 pistes chacun. ◆Importez davantage avec Reprise Premium"
         ]
       }
     ],
@@ -816,104 +469,60 @@
         "Mensuel ou annuel. Les prix, affichés dans l’app avant l’achat, varient selon le pays ou la région"
       ]
     },
-    "requirement": "iOS 26 ou version ultérieure",
-    "slides": [
-      {
-        "id": "split",
-        "title": "L’audio découpé en phrases",
-        "text": "Touchez la phrase manquée pour la réécouter"
-      },
-      {
-        "id": "speed",
-        "title": "Une phrase, autant de fois que voulu",
-        "text": "Vitesse de 0,5x à 2,0x, boucles et pauses pour répéter"
-      },
-      {
-        "id": "check",
-        "title": "Vérifiez si vous l’avez bien dit",
-        "text": "La reconnaissance vocale de l’appareil l’affiche en couleur"
-      },
-      {
-        "id": "podcast",
-        "title": "Vos podcasts deviennent des leçons",
-        "text": "Cherchez une émission et choisissez les épisodes"
-      },
-      {
-        "id": "log",
-        "title": "Suivez votre étude chaque jour",
-        "text": "Série, calendrier et totaux cumulés"
-      },
-      {
-        "id": "languages",
-        "title": "Disponible en 14 langues",
-        "text": "L’app et le tutoriel dans votre langue"
-      },
-      {
-        "id": "privacy",
-        "title": "Sans compte. Tout reste sur l’appareil",
-        "text": "L’audio et votre suivi ne vont jamais sur un serveur"
-      }
-    ]
+    "requirement": "iOS 26 ou version ultérieure"
   },
   "de": {
-    "subtitle": "Shadowing & Sätze wiederholen",
+    "subtitle": "Fremdsprachen satzweise üben",
     "promotionalText": "Tippe auf den verpassten Satz und hör ihn erneut. Reprise teilt Audio direkt auf dem Gerät in Sätze – mit Tempo, Schleifen und Pausen fürs Shadowing. Ohne Konto.",
-    "intro": "Reprise ist ein Audio-Player fürs Shadowing und Nachsprechen. Per Spracherkennung auf dem Gerät teilt er fremdsprachiges Audio in Sätze. Tippe auf den Satz, den du verpasst hast, und spiel nur diesen ab – so oft du willst.",
+    "intro": "Den Satz, den du nicht verstanden hast, noch einmal hören. Und dann mit deiner eigenen Stimme. Reprise ist ein Player fürs Nachsprechen und Shadowing mit deinen eigenen Lehrbuch-Audios und Podcasts. Er teilt Audio automatisch in Sätze: Tippe auch mitten in einem langen Gespräch auf den Satz, den du üben willst, und hör nur diesen – so oft du willst, ganz ohne Spulen.",
     "premiumLegend": "Mit ◆ markierte Funktionen erfordern Reprise Premium (Abo, siehe unten). Alles andere ist kostenlos.",
     "features": [
       {
-        "title": "Automatische Satzteilung",
+        "title": "Hören und selbst nachsprechen",
         "items": [
-          "Teilt Audio in Sätze, Phrasen oder Chunks",
-          "Analysiert die Wellenform, damit Wortanfänge und -enden nicht abgeschnitten werden",
-          "Passt eine Teilung nicht, halte den Satz gedrückt, um ihn zu verbinden oder erneut zu teilen"
+          "Nachsprechen: Nach dem Vorbild folgt eine Pause, so lang wie der Satz. Ertönt der Signalton, sprich die gehörte Phrase laut nach",
+          "Shadowing: Lass das Audio weiterlaufen und sprich leicht versetzt mit. Ist eine Stelle zu schnell, spiel nur diesen Satz langsamer ab. Das Tempo lässt sich von 0,5- bis 2,0-fach einstellen, ohne dass sich die Tonhöhe ändert",
+          "Diktat: Blende den Text aus und teste dein Hörverständnis. Solange du gedrückt hältst, ist der Text sichtbar – so prüfst du verpasste Wörter sofort",
+          "◆Lesezeichen wiederholen: Sätze mit Lesezeichen aus all deinen Materialien gesammelt üben"
         ]
       },
       {
-        "title": "Wiedergabe fürs Sprachtraining",
+        "title": "Prüfe, wie deine Aussprache verstanden wird",
         "items": [
-          "0,5- bis 2,0-faches Tempo ohne Änderung der Tonhöhe",
-          "Durchgehend abspielen oder 1 Satz in Schleife, jeweils mit eigener Pausenlänge nach dem Satz",
-          "Zwischen Wiederholungen eine Pause so lang wie die gehörte Phrase, mit Signalton, zum Nachsprechen",
-          "3 Sekunden zurück oder vor (einstellbar), zum vorherigen oder nächsten Satz springen",
-          "Taste „Text ausblenden“: gedrückt halten zum Spicken, um deine Antwort schnell zu prüfen",
-          "◆Lesezeichen wiederholen: Sätze mit Lesezeichen aus all deinen Materialien gesammelt",
-          "◆Klarheits-Check: Nimm deine Stimme auf und sieh farbig, ob die Sprachanalyse auf dem Gerät den Satz so erkennt, wie er geschrieben ist. Die Aufnahme stoppt, sobald du fertig gesprochen hast. Kostenlos für 3 beliebige Sätze pro Track"
+          "Lies beim Klarheits-Check den Vorbildsatz vor und sieh farbig, welche Wörter genau wie im Text erkannt wurden. Die Aufnahme stoppt automatisch, sobald du fertig gesprochen hast – so übst du gezielt die Wörter, die noch hängen",
+          "Kostenlos für 3 beliebige Sätze pro Track, ◆mit Reprise Premium für alle Sätze"
+        ]
+      },
+      {
+        "title": "Üben mit deinen eigenen Materialien",
+        "items": [
+          "Lehrbuch-Audio und Videos aus der Dateien-App, Sprachmemos und E-Mail-Anhänge über das Teilen-Menü, Titel ohne DRM aus der Musikmediathek",
+          "Podcasts: Suche nach dem Sendungsnamen oder nutze einen Apple Podcasts-Link oder öffentlichen RSS-Feed. Folgen einer Sendung landen in einem Material. ◆Neue Folgen automatisch importieren (pro Sendung, nur über WLAN)",
+          "Nimm direkt auf, etwa wenn deine Lehrkraft dir im Unterricht etwas vorliest",
+          "Aus Text erstellen: Füge einen Text ein und erhalte ein vorgelesenes Material mit Text. 3 pro Monat kostenlos, ◆unbegrenzt mit Reprise Premium"
+        ]
+      },
+      {
+        "title": "Satzteilung und Sprachen",
+        "items": [
+          "Die Spracherkennung auf dem Gerät transkribiert das Audio und teilt es nach Sinneinheiten. Halte einen Satz gedrückt, um ihn zu verbinden oder kürzer zu teilen",
+          "Erkennung in 7 Sprachen: Englisch, Chinesisch, Koreanisch, Französisch, Deutsch, Spanisch und Japanisch. Englisch wahlweise USA, Großbritannien oder Australien",
+          "14 Anzeigesprachen inklusive regionaler Varianten, das Audio-Tutorial auch in deiner Sprache"
         ]
       },
       {
         "title": "Lernprotokoll",
         "items": [
-          "Tägliche Lernzeit und Anzahl der abgespielten Sätze",
-          "Tagesziel, Serie, 7-Tage-Diagramm, Zeit pro Material und deine Gesamtwerte",
-          "Teile dein Lernen als ein Bild oder sichere es in Fotos (Beitrag 4:5 / Story 9:16). ◆Weitere Designs: Dunkel, Wald, Sonnenuntergang und Mono",
-          "◆Rückblick über 14 Tage, 1 Monat, 3 Monate, 6 Monate, 1 Jahr oder den gesamten Zeitraum"
+          "Tägliche Lernzeit und abgespielte Sätze, 7-Tage-Diagramm, Zeit pro Material und Serie",
+          "Wähle die Angaben aus, die du zeigen willst, und sichere oder teile dein Lernprotokoll als ein Bild. ◆Weitere Farbdesigns für das Bild",
+          "◆Rückblick über 14 Tage, 1 Monat, 3 Monate, 6 Monate, 1 Jahr oder den gesamten Zeitraum",
+          "Audioanalyse und Lernprotokoll bleiben vollständig auf deinem Gerät. Kein Konto nötig."
         ]
       },
       {
-        "title": "In 14 Sprachen verfügbar",
+        "title": "Kostenlos nutzbar",
         "items": [
-          "Nutze die App auf Englisch, Japanisch, Koreanisch, Chinesisch (vereinfacht und traditionell), Spanisch, Portugiesisch (Brasilien und Portugal), Französisch, Deutsch, Italienisch, Niederländisch, Schwedisch oder Russisch",
-          "Das Tutorial führt dich mit Audio in deiner Anzeigesprache durch die Funktionen"
-        ]
-      },
-      {
-        "title": "Alles bleibt auf deinem Gerät",
-        "items": [
-          "Audio, Transkripte und Lerndaten bleiben nur auf deinem Gerät und werden nie an einen Server gesendet. Kein Konto nötig"
-        ]
-      },
-      {
-        "title": "Importieren",
-        "items": [
-          "Kostenlos: bis zu 5 Materialien (ohne Tutorial) und 100 Tracks pro Material. ◆Mehr mit Reprise Premium",
-          "Aus der Dateien-App (Audio oder Tonspur eines Videos) oder deiner Musikmediathek (nur ohne DRM)",
-          "Sprachmemos, E-Mail-Anhänge und mehr über das Teilen-Menü direkt an Reprise senden",
-          "Aus Text erstellen: Füge Text ein und lass ihn von einer Stimme auf dem Gerät vorlesen – bereits in Sätze geteilt. 3 pro Monat kostenlos, ◆unbegrenzt mit Reprise Premium",
-          "Direkt aufnehmen, etwa eine Vorlage deiner Lehrkraft",
-          "Aus Podcasts: Suche nach dem Namen der Sendung oder füge einen RSS-Feed oder Apple Podcasts-Link ein, dann wähle Folgen. Jede Sendung wird ein Material; neue Folgen siehst du beim Öffnen",
-          "◆Neue Folgen automatisch importieren (pro Material, nur über WLAN)",
-          "Sendungen ohne öffentlichen RSS-Feed (etwa nur für Abonnenten) lassen sich nicht importieren"
+          "Bis zu 5 Materialien (ohne Tutorial) mit je bis zu 100 Tracks. ◆Mit Reprise Premium mehr importieren"
         ]
       }
     ],
@@ -923,104 +532,60 @@
         "Monatlich oder jährlich. Die Preise siehst du vor dem Kauf in der App; sie variieren je nach Land oder Region"
       ]
     },
-    "requirement": "iOS 26 oder neuer",
-    "slides": [
-      {
-        "id": "split",
-        "title": "Audio automatisch in Sätze geteilt",
-        "text": "Verpassten Satz antippen und noch einmal hören"
-      },
-      {
-        "id": "speed",
-        "title": "Ein Satz, so oft du willst",
-        "text": "0,5- bis 2,0-faches Tempo, Schleifen und Pausen"
-      },
-      {
-        "id": "check",
-        "title": "Prüfe, ob du es richtig sagst",
-        "text": "Die Spracherkennung auf dem Gerät zeigt es farbig"
-      },
-      {
-        "id": "podcast",
-        "title": "Podcasts werden Lernmaterial",
-        "text": "Sendung suchen und Folgen auswählen"
-      },
-      {
-        "id": "log",
-        "title": "Deine Lernzeit jeden Tag im Blick",
-        "text": "Serie, Kalender und Gesamtwerte"
-      },
-      {
-        "id": "languages",
-        "title": "In 14 Sprachen verfügbar",
-        "text": "App und Tutorial in deiner Sprache"
-      },
-      {
-        "id": "privacy",
-        "title": "Kein Konto. Alles auf dem Gerät",
-        "text": "Audio und Lernprotokoll gehen nie an einen Server"
-      }
-    ]
+    "requirement": "iOS 26 oder neuer"
   },
   "it": {
-    "subtitle": "Shadowing e ripetizione audio",
+    "subtitle": "Lingue straniere frase a frase",
     "promotionalText": "Tocca la frase che ti è sfuggita e riascoltala. Reprise divide l’audio in frasi sul dispositivo, con velocità, loop e pause per lo shadowing. Nessun account richiesto.",
-    "intro": "Reprise è un player audio per lo shadowing e la ripetizione. Con il riconoscimento vocale sul dispositivo divide l’audio in lingua straniera in frasi: tocca quella che ti è sfuggita e riascolta solo quella, tutte le volte che vuoi.",
+    "intro": "La frase che non hai capito, riascoltala. Poi ripetila con la tua voce. Reprise è un player per ripetizione e shadowing con i tuoi libri di testo e podcast. L’audio viene diviso automaticamente in frasi: anche nel mezzo di una lunga conversazione, tocca la frase da allenare e riascolta solo quella, tutte le volte che vuoi, senza usare la barra di avanzamento.",
     "premiumLegend": "Le funzioni contrassegnate con ◆ richiedono Reprise Premium (abbonamento, vedi sotto). Tutto il resto è gratuito.",
     "features": [
       {
-        "title": "Divisione automatica in frasi",
+        "title": "Ascolta e ripeti tu",
         "items": [
-          "Divide l’audio in frasi, segmenti o blocchi",
-          "Analizza la forma d’onda per non troncare l’inizio o la fine delle parole",
-          "Se una divisione non va bene, tieni premuta la frase per unirla o dividerla di nuovo"
+          "Ripetizione: dopo il modello c’è una pausa lunga quanto la frase. Al segnale acustico, ripeti ad alta voce la frase appena ascoltata",
+          "Shadowing: lascia scorrere l’audio e seguilo con un leggero ritardo. Troppo veloce? Rallenta solo quella frase. Velocità da 0,5x a 2,0x senza alterare il tono",
+          "Dettato: nascondi il testo e metti alla prova il tuo ascolto. Finché tieni premuto il testo resta visibile, così controlli subito le parole che ti sono sfuggite",
+          "◆Ripassa frasi contrassegnate: esercitati sulle frasi contrassegnate di tutti i tuoi materiali, raccolte insieme"
         ]
       },
       {
-        "title": "Riproduzione pensata per esercitarti",
+        "title": "Scopri come viene capita la tua pronuncia",
         "items": [
-          "Velocità da 0,5x a 2,0x senza alterare il tono",
-          "Tutto di seguito o Ripeti 1 frase, ognuno con la propria durata della pausa dopo la frase",
-          "Tra le ripetizioni, una pausa lunga quanto la frase ascoltata, con segnale acustico, per ripeterla a tua volta",
-          "Indietro o avanti di 3 secondi (regolabile), salto alla frase precedente o successiva",
-          "Pulsante Nascondi testo: tienilo premuto per sbirciare e verificare subito la risposta",
-          "◆Ripassa frasi contrassegnate, raccolte da tutti i tuoi materiali",
-          "◆Test di chiarezza: registra la tua voce e guarda, a colori, se l’analisi vocale sul dispositivo riconosce la frase così come è scritta. La registrazione si ferma quando finisci di parlare. Gratis su 3 frasi a scelta per traccia"
+          "Con il Test di chiarezza leggi la frase modello e guarda, a colori, quali parole sono state riconosciute così come sono scritte. La registrazione si ferma da sola quando finisci di parlare: riprova concentrandoti sulle parole difficili",
+          "Gratis su 3 frasi a scelta per traccia, ◆su tutte le frasi con Reprise Premium"
+        ]
+      },
+      {
+        "title": "Esercitati con i tuoi materiali",
+        "items": [
+          "Audio dei libri di testo e video dall’app File, memo vocali e allegati email dal menu di condivisione, brani senza DRM dalla libreria musicale",
+          "Podcast: cerca un programma per nome o incolla un link di Apple Podcasts o un feed RSS pubblico. Gli episodi di un programma formano un materiale. ◆Importa automaticamente i nuovi episodi (per programma, solo con Wi‑Fi)",
+          "Registra al momento la lettura modello del tuo insegnante durante la lezione",
+          "Crea da testo: incolla un testo e ottieni un materiale letto ad alta voce, con il testo. 3 al mese gratis, ◆illimitati con Reprise Premium"
+        ]
+      },
+      {
+        "title": "Divisione in frasi e lingue",
+        "items": [
+          "Il riconoscimento vocale sul dispositivo trascrive l’audio e lo divide secondo il senso. Tieni premuta una frase per unirla o dividerla di nuovo",
+          "Riconoscimento in 7 lingue: inglese, cinese, coreano, francese, tedesco, spagnolo e giapponese. Inglese a scelta: Stati Uniti, Regno Unito o Australia",
+          "14 lingue dell’app, varianti regionali incluse, e tutorial audio nella tua lingua"
         ]
       },
       {
         "title": "Registro di studio",
         "items": [
-          "Tempo di studio giornaliero e numero di frasi riprodotte",
-          "Obiettivo giornaliero, serie di giorni, grafico di 7 giorni, tempo per materiale e totali complessivi",
-          "Condividi il tuo studio in un’unica immagine o salvala in Foto (Post 4:5 / Storia 9:16). ◆Altri temi: Scuro, Foresta, Tramonto e Mono",
-          "◆Riepilogo di 14 giorni, 1 mese, 3 mesi, 6 mesi, 1 anno o di sempre"
+          "Tempo di studio e frasi riprodotte ogni giorno, grafico di 7 giorni, tempo per materiale e serie di giorni",
+          "Scegli le voci da mostrare e salva o condividi il tuo registro in un’unica immagine. ◆Altri temi di colore per l’immagine",
+          "◆Riepilogo di 14 giorni, 1 mese, 3 mesi, 6 mesi, 1 anno o di sempre",
+          "L’analisi dell’audio e il registro di studio restano interamente sul tuo dispositivo. Nessun account richiesto."
         ]
       },
       {
-        "title": "Disponibile in 14 lingue",
+        "title": "Cosa è gratis",
         "items": [
-          "Usa l’app in inglese, giapponese, coreano, cinese (semplificato e tradizionale), spagnolo, portoghese (Brasile e Portogallo), francese, tedesco, italiano, olandese, svedese o russo",
-          "Il tutorial integrato ti guida tra le funzioni con audio nella lingua dell’app"
-        ]
-      },
-      {
-        "title": "Tutto resta sul tuo dispositivo",
-        "items": [
-          "Audio, trascrizioni e registri di studio restano solo sul tuo dispositivo e non vengono mai inviati a un server. Nessun account richiesto"
-        ]
-      },
-      {
-        "title": "Importazione",
-        "items": [
-          "Gratis: fino a 5 materiali (tutorial escluso) e 100 tracce per materiale. ◆Di più con Reprise Premium",
-          "Dall’app File (audio o traccia audio di un video) o dalla libreria musicale (solo brani senza DRM)",
-          "Invia memo vocali, allegati email e altro a Reprise dal menu di condivisione",
-          "Crea da testo: incolla un testo e fallo leggere da una voce sul dispositivo, già diviso in frasi. 3 al mese gratis, ◆illimitati con Reprise Premium",
-          "Registra al momento, ad esempio la lettura modello di un insegnante",
-          "Da Podcast: cerca per nome del programma o incolla un feed RSS o un link di Apple Podcasts, poi scegli gli episodi. Ogni programma diventa un materiale e, quando lo apri, vedi i nuovi episodi",
-          "◆Importa automaticamente i nuovi episodi (per materiale, solo con Wi‑Fi)",
-          "I programmi senza feed RSS pubblico (ad es. riservati agli abbonati) non si possono importare"
+          "Fino a 5 materiali (tutorial escluso) con un massimo di 100 tracce ciascuno. ◆Importa di più con Reprise Premium"
         ]
       }
     ],
@@ -1030,104 +595,60 @@
         "Mensile o annuale. I prezzi sono indicati nell’app prima dell’acquisto e variano in base al paese o alla regione"
       ]
     },
-    "requirement": "iOS 26 o versioni successive",
-    "slides": [
-      {
-        "id": "split",
-        "title": "L’audio diviso in frasi",
-        "text": "Tocca la frase che ti è sfuggita e riascoltala"
-      },
-      {
-        "id": "speed",
-        "title": "Una frase, tutte le volte che vuoi",
-        "text": "Velocità da 0,5x a 2,0x, loop e pause per ripetere"
-      },
-      {
-        "id": "check",
-        "title": "Verifica se l’hai detta bene",
-        "text": "Il riconoscimento vocale sul dispositivo lo mostra a colori"
-      },
-      {
-        "id": "podcast",
-        "title": "I podcast diventano materiale di studio",
-        "text": "Cerca un programma e scegli gli episodi"
-      },
-      {
-        "id": "log",
-        "title": "Registra il tuo studio ogni giorno",
-        "text": "Serie, calendario e totali complessivi"
-      },
-      {
-        "id": "languages",
-        "title": "Disponibile in 14 lingue",
-        "text": "L’app e il tutorial nella tua lingua"
-      },
-      {
-        "id": "privacy",
-        "title": "Nessun account. Tutto sul dispositivo",
-        "text": "Audio e registro di studio non vanno mai su un server"
-      }
-    ]
+    "requirement": "iOS 26 o versioni successive"
   },
   "nl": {
-    "subtitle": "Shadowing- en herhaalspeler",
+    "subtitle": "Talen zin voor zin oefenen",
     "promotionalText": "Tik en hoor de zin die je miste opnieuw. Reprise deelt audio op je toestel op in zinnen, met snelheid, loops en pauzes voor shadowing. Geen account nodig.",
-    "intro": "Reprise is een audiospeler voor shadowing en nazeggen. Met spraakherkenning op je toestel deelt de app audio in een vreemde taal op in zinnen. Tik op de zin die je miste en luister alleen die zin opnieuw, zo vaak als je wilt.",
+    "intro": "De zin die je niet verstond, nog een keer. En nu met je eigen stem. Reprise is een speler om te oefenen met nazeggen en shadowing, met je eigen lesmateriaal en podcasts. Geïmporteerde audio wordt automatisch opgedeeld in zinnen. Zelfs midden in een lang gesprek tik je op de zin die je wilt oefenen en luister je alleen die opnieuw, zo vaak als je wilt – zonder te zoeken met de schuifbalk.",
     "premiumLegend": "Functies met een ◆ vereisen Reprise Premium (abonnement, zie hieronder). Al het andere is gratis.",
     "features": [
       {
-        "title": "Automatisch opdelen in zinnen",
+        "title": "Luister en zeg het zelf",
         "items": [
-          "Deelt audio op in zinnen, zinsdelen of woordgroepen",
-          "Analyseert de golfvorm, zodat woorden aan begin of eind niet worden afgekapt",
-          "Klopt een splitsing niet? Houd een zin ingedrukt om hem samen te voegen of opnieuw op te delen"
+          "Nazeggen: na het voorbeeld volgt een pauze die even lang is als de zin. Hoor je de signaaltoon, zeg de zin dan hardop na",
+          "Shadowing: laat de audio doorlopen en spreek met een kleine vertraging mee. Te snel? Speel alleen die zin langzamer af. Snelheid van 0,5x tot 2,0x zonder dat de toonhoogte verandert",
+          "Dictee: verberg de tekst en test je luistervaardigheid. Zolang je ingedrukt houdt, is de tekst zichtbaar, zodat je gemiste woorden meteen controleert",
+          "◆Herhaal bladwijzers: oefen zinnen met een bladwijzer uit al je materialen in één keer"
         ]
       },
       {
-        "title": "Afspelen gemaakt voor taaloefening",
+        "title": "Check hoe je uitspraak wordt verstaan",
         "items": [
-          "Snelheid van 0,5x tot 2,0x zonder dat de toonhoogte verandert",
-          "Speel door of Herhaal 1 zin, elk met een eigen pauzelengte na de zin",
-          "Tussen herhalingen een pauze zo lang als de zin die je net hoorde, met een signaaltoon, zodat je hem kunt nazeggen",
-          "3 seconden terug of vooruit (instelbaar), naar de vorige of volgende zin springen",
-          "Knop Verberg tekst: houd ingedrukt om even te kijken, zo controleer je je antwoord snel",
-          "◆Herhaal bladwijzers: zinnen met een bladwijzer uit al je materialen",
-          "◆Helderheidscheck: neem je stem op en zie in kleur of de spraakanalyse op je toestel de zin herkent zoals hij geschreven staat. De opname stopt als je klaar bent met praten. Gratis te gebruiken op 3 zinnen naar keuze per track"
+          "Lees bij de Helderheidscheck de voorbeeldzin voor en zie in kleur welke woorden zijn herkend zoals ze geschreven staan. De opname stopt vanzelf als je klaar bent met praten, zodat je gericht de lastige woorden opnieuw oefent",
+          "Gratis op 3 zinnen naar keuze per track, ◆op alle zinnen met Reprise Premium"
+        ]
+      },
+      {
+        "title": "Oefen met je eigen materiaal",
+        "items": [
+          "Lesboekaudio en video's uit de Bestanden-app, spraakmemo's en e‑mailbijlagen via het deelmenu, nummers zonder DRM uit je muziekbibliotheek",
+          "Podcasts: zoek een programma op naam of kies afleveringen via een Apple Podcasts-link of een openbare RSS-feed. Afleveringen van hetzelfde programma komen samen in één materiaal. ◆Nieuwe afleveringen automatisch importeren (per programma, alleen via wifi)",
+          "Neem ter plekke op wat je docent tijdens de les voorleest",
+          "“Maak van tekst”: plak tekst en krijg een voorgelezen materiaal mét tekst. Gratis 3 per maand, ◆onbeperkt met Reprise Premium"
+        ]
+      },
+      {
+        "title": "Opdelen in zinnen en talen",
+        "items": [
+          "Spraakherkenning op je toestel zet de audio om in tekst en deelt hem op volgens betekenisgroepen. Wil je zinnen samenvoegen of een lange zin korter maken, houd hem dan ingedrukt",
+          "Spraakherkenning in 7 talen: Engels, Chinees, Koreaans, Frans, Duits, Spaans en Japans. Voor Engels kies je uit de VS, het VK of Australië",
+          "De app is beschikbaar in 14 weergavetalen (inclusief regionale varianten). Ook de audiotutorial hoor je in je eigen taal"
         ]
       },
       {
         "title": "Leerlogboek",
         "items": [
-          "Studietijd en aantal afgespeelde zinnen per dag",
-          "Dagdoel, reeks, een grafiek van 7 dagen, tijd per materiaal en je totalen tot nu toe",
-          "Deel je studie als één afbeelding of bewaar hem in Foto's (Post 4:5 / Story 9:16). ◆Meer thema's: Donker, Bos, Zonsondergang en Mono",
-          "◆Terugkijken over 14 dagen, 1 maand, 3 maanden, 6 maanden, 1 jaar of alles"
+          "Dagelijkse studietijd en afgespeelde zinnen, grafiek van 7 dagen, tijd per materiaal en je reeks",
+          "Kies wat je wilt tonen en bewaar of deel je leerlogboek als één afbeelding. ◆Meer kleurthema's voor de afbeelding",
+          "◆Terugkijken over 14 dagen, 1 maand, 3 maanden, 6 maanden, 1 jaar of alles",
+          "Audioanalyse en leerlogboek blijven volledig op je toestel. Geen account nodig."
         ]
       },
       {
-        "title": "Beschikbaar in 14 talen",
+        "title": "Gratis te gebruiken",
         "items": [
-          "Gebruik de app in het Nederlands, Engels, Japans, Koreaans, Chinees (vereenvoudigd en traditioneel), Spaans, Portugees (Brazilië en Portugal), Frans, Duits, Italiaans, Zweeds of Russisch",
-          "De ingebouwde tutorial laat je de functies zien met audio in je weergavetaal"
-        ]
-      },
-      {
-        "title": "Alles blijft op je toestel",
-        "items": [
-          "Audio, transcripties en studiegegevens worden alleen op je toestel bewaard en nooit naar een server gestuurd. Geen account nodig"
-        ]
-      },
-      {
-        "title": "Importeren",
-        "items": [
-          "Gratis: tot 5 materialen (de tutorial telt niet mee) en 100 tracks per materiaal. ◆Meer met Reprise Premium",
-          "Vanuit de Bestanden-app (audio, of het audiospoor van een video) of je muziekbibliotheek (alleen nummers zonder DRM)",
-          "Deel spraakmemo's, e‑mailbijlagen en meer via het deelmenu direct naar Reprise",
-          "“Maak van tekst”: plak tekst en laat een stem op je toestel hem voorlezen, al opgedeeld in zinnen. Gratis 3 per maand, ◆onbeperkt met Reprise Premium",
-          "Neem ter plekke op, bijvoorbeeld een voorbeeld dat je docent voorleest",
-          "Uit Podcasts: zoek op programmanaam of plak een RSS-feed of Apple Podcasts-link en kies afleveringen. Elk programma wordt één materiaal en nieuwe afleveringen zie je zodra je het opent",
-          "◆Nieuwe afleveringen automatisch importeren (per materiaal, alleen via wifi)",
-          "Programma's zonder openbare RSS-feed (zoals alleen voor abonnees) kunnen niet worden geïmporteerd"
+          "Tot 5 materialen (de tutorial telt niet mee) met elk tot 100 tracks. ◆Meer importeren met Reprise Premium"
         ]
       }
     ],
@@ -1137,104 +658,61 @@
         "Per maand of per jaar. De prijzen zie je in de app voordat je koopt en verschillen per land of regio"
       ]
     },
-    "requirement": "iOS 26 of later",
-    "slides": [
-      {
-        "id": "split",
-        "title": "Audio automatisch in zinnen verdeeld",
-        "text": "Tik op de zin die je miste en luister opnieuw"
-      },
-      {
-        "id": "speed",
-        "title": "Eén zin, zo vaak als je wilt",
-        "text": "Snelheid van 0,5x tot 2,0x, loops en pauzes"
-      },
-      {
-        "id": "check",
-        "title": "Controleer of je het goed zegt",
-        "text": "Spraakherkenning op je toestel toont het in kleur"
-      },
-      {
-        "id": "podcast",
-        "title": "Podcasts worden lesmateriaal",
-        "text": "Zoek een programma en kies afleveringen"
-      },
-      {
-        "id": "log",
-        "title": "Houd je studietijd elke dag bij",
-        "text": "Reeks, kalender en totalen"
-      },
-      {
-        "id": "languages",
-        "title": "Beschikbaar in 14 talen",
-        "text": "App en tutorial in jouw taal"
-      },
-      {
-        "id": "privacy",
-        "title": "Geen account. Alles op je toestel",
-        "text": "Audio en studielogboek gaan nooit naar een server"
-      }
-    ]
+    "requirement": "iOS 26 of later"
   },
   "sv": {
-    "subtitle": "Shadowing & repetera meningar",
+    "subtitle": "Öva språk mening för mening",
     "promotionalText": "Tryck och hör meningen du missade igen. Reprise delar upp ljud i meningar på din enhet, med hastighet, loopar och pauser för shadowing. Inget konto behövs.",
-    "intro": "Reprise är en ljudspelare för shadowing och upprepning. Med taligenkänning på enheten delar appen upp ljud på ett främmande språk i meningar. Tryck på meningen du missade och spela bara den igen, så många gånger du vill.",
+    "intro": "Meningen du inte uppfattade – lyssna en gång till. Och säg den sedan med din egen röst. Reprise är en spelare för att öva upprepning och shadowing med ditt eget kursmaterial och dina poddar. Importerat ljud delas automatiskt upp i meningar. Även mitt i ett långt samtal trycker du bara på meningen du vill öva och lyssnar på just den så många gånger du vill – utan att leta med tidslinjen.",
     "premiumLegend": "Funktioner märkta med ◆ kräver Reprise Premium (prenumeration, se nedan). Allt annat är gratis.",
     "features": [
       {
-        "title": "Automatisk uppdelning i meningar",
+        "title": "Lyssna och säg det själv",
         "items": [
-          "Delar upp ljud i meningar, fraser eller ordgrupper",
-          "Analyserar vågformen så att ord inte klipps av i början eller slutet",
-          "Blev en uppdelning fel? Håll ned en mening för att slå ihop den eller dela upp den igen"
+          "Upprepning: efter förlagan följer en paus lika lång som meningen. När signaltonen hörs säger du frasen högt",
+          "Shadowing: låt ljudet spela och tala med en liten fördröjning. Går det för fort? Spela bara den meningen långsammare. Hastighet från 0,5x till 2,0x utan att tonhöjden ändras",
+          "Diktamen: dölj texten och testa din hörförståelse. Så länge du håller ned syns texten, så du kan kolla missade ord direkt",
+          "◆Repetera bokmärken: öva på meningar du bokmärkt, samlade från allt ditt material"
         ]
       },
       {
-        "title": "Uppspelning gjord för språkträning",
+        "title": "Se hur ditt uttal uppfattas",
         "items": [
-          "Hastighet från 0,5x till 2,0x utan att tonhöjden ändras",
-          "Spela i följd eller Loopa 1 mening, var och en med egen pauslängd efter meningen",
-          "Pauser mellan upprepningarna lika långa som frasen du just hörde, med en signalton, så att du kan säga den efter",
-          "Hoppa 3 sekunder bakåt eller framåt (justerbart), gå till föregående eller nästa mening",
-          "Knappen Dölj text: håll ned för att kika, så kontrollerar du ditt svar snabbt",
-          "◆Repetera bokmärken: meningar du bokmärkt, samlade från allt ditt material",
-          "◆Tydlighetskoll: spela in din röst och se i färg om talanalysen på enheten uppfattar meningen som den är skriven. Inspelningen stoppas när du har pratat klart. Gratisanvändare kan använda den på valfria 3 meningar per spår"
+          "Läs upp förlagan med Tydlighetskoll och se i färg vilka ord som uppfattades precis som de är skrivna. Inspelningen stoppas av sig själv när du har pratat klart, så du kan öva igen på orden som tar emot",
+          "Gratis på valfria 3 meningar per spår, ◆på alla meningar med Reprise Premium"
+        ]
+      },
+      {
+        "title": "Öva med ditt vanliga material",
+        "items": [
+          "Importera ljud till kursboken eller videor från appen Filer. Dela röstmemon och e‑postbilagor via delningsmenyn, eller lägg till låtar utan DRM från ditt musikbibliotek",
+          "Podcaster: sök på programnamn eller välj avsnitt via en Apple Podcasts-länk eller ett offentligt RSS-flöde. Avsnitt från samma podcast samlas i ett material. ◆Importera nya avsnitt automatiskt (per podcast, endast via wifi)",
+          "Spela in på plats när läraren läser en förlaga under lektionen",
+          "”Skapa från text”: klistra in text och få ett uppläst material med texten. 3 per månad gratis, ◆obegränsat med Reprise Premium"
+        ]
+      },
+      {
+        "title": "Uppdelning och språk",
+        "items": [
+          "Taligenkänningen på enheten skriver ut ljudet och delar upp det efter betydelsegrupper. Vill du slå ihop meningar eller korta en lång mening håller du ned den",
+          "Taligenkänning på 7 språk: engelska, kinesiska, koreanska, franska, tyska, spanska och japanska. För engelska väljer du mellan USA, Storbritannien och Australien",
+          "Appen finns på 14 visningsspråk (inklusive regionala varianter). Även ljudguiden hör du på ditt språk"
         ]
       },
       {
         "title": "Studielogg",
         "items": [
-          "Studietid och antal spelade meningar per dag",
-          "Dagsmål, svit, ett diagram över 7 dagar, tid per material och dina totaler hittills",
-          "Dela dina studier som en bild eller spara i Bilder (Inlägg 4:5 / Story 9:16). ◆Fler teman: Mörkt, Skog, Solnedgång och Mono",
-          "◆Se tillbaka på 14 dagar, 1 månad, 3 månader, 6 månader, 1 år eller hela tiden"
+          "Studietid och antal spelade meningar sparas varje dag. Se diagrammet över 7 dagar, tiden per material och din svit",
+          "Välj vad som ska visas och spara eller dela din studielogg som en bild. ◆Fler färgteman för bilden",
+          "◆Se tillbaka på 14 dagar, 1 månad, 3 månader, 6 månader, 1 år eller hela tiden",
+          "Ljudanalysen och studieloggen stannar helt på din enhet. Inget konto behövs."
         ]
       },
       {
-        "title": "Finns på 14 språk",
+        "title": "Gratis att använda",
         "items": [
-          "Använd appen på svenska, engelska, japanska, koreanska, kinesiska (förenklad och traditionell), spanska, portugisiska (Brasilien och Portugal), franska, tyska, italienska, nederländska eller ryska",
-          "Den inbyggda guiden visar funktionerna med ljud på ditt visningsspråk"
-        ]
-      },
-      {
-        "title": "Allt stannar på din enhet",
-        "items": [
-          "Ljud, transkriptioner och studiedata sparas bara på din enhet och skickas aldrig till en server. Inget konto behövs"
-        ]
-      },
-      {
-        "title": "Importera",
-        "items": [
-          "Gratis: upp till 5 material (guiden räknas inte) och 100 spår per material. ◆Fler med Reprise Premium",
-          "Från appen Filer (ljud, eller ljudspåret i en video) eller ditt musikbibliotek (endast låtar utan DRM)",
-          "Dela röstmemon, e‑postbilagor med mera direkt till Reprise från delningsmenyn",
-          "”Skapa från text”: klistra in text och låt en röst på enheten läsa upp den, redan uppdelad i meningar. 3 per månad gratis, ◆obegränsat med Reprise Premium",
-          "Spela in på plats, till exempel när läraren läser en förlaga",
-          "Från Podcaster: sök på programnamn eller klistra in ett RSS-flöde eller en Apple Podcasts-länk och välj avsnitt. Varje podcast blir ett material och nya avsnitt visas när du öppnar det",
-          "◆Importera nya avsnitt automatiskt (per material, endast via wifi)",
-          "Podcaster utan offentligt RSS-flöde (till exempel sådana bara för prenumeranter) kan inte importeras"
+          "Automatisk uppdelning i meningar, upprepning, hastighet och talpauser är gratis",
+          "Upp till 5 material (guiden räknas inte) med upp till 100 spår vardera. ◆Importera fler med Reprise Premium"
         ]
       }
     ],
@@ -1244,150 +722,61 @@
         "Per månad eller per år. Priserna visas i appen innan du köper och varierar mellan länder och regioner"
       ]
     },
-    "requirement": "iOS 26 eller senare",
-    "slides": [
-      {
-        "id": "split",
-        "title": "Ljudet delas upp i meningar",
-        "text": "Tryck på meningen du missade och lyssna igen"
-      },
-      {
-        "id": "speed",
-        "title": "En mening, så många gånger du vill",
-        "text": "Hastighet 0,5x–2,0x, loopar och pauser"
-      },
-      {
-        "id": "check",
-        "title": "Kolla om du sa rätt",
-        "text": "Taligenkänning på enheten visar det i färg"
-      },
-      {
-        "id": "podcast",
-        "title": "Poddar blir studiematerial",
-        "text": "Sök efter en podd och välj avsnitt"
-      },
-      {
-        "id": "log",
-        "title": "Följ din studietid varje dag",
-        "text": "Svit, kalender och totalt"
-      },
-      {
-        "id": "languages",
-        "title": "Finns på 14 språk",
-        "text": "Appen och guiden på ditt språk"
-      },
-      {
-        "id": "privacy",
-        "title": "Inget konto. Allt stannar på enheten",
-        "text": "Ljud och studielogg skickas aldrig till en server"
-      }
-    ]
+    "requirement": "iOS 26 eller senare"
   },
   "ru": {
-    "subtitle": "Шэдоуинг и повтор фраз",
+    "subtitle": "Язык на слух: фраза за фразой",
     "promotionalText": "Коснитесь — и пропущенное предложение прозвучит снова. Reprise делит аудио на предложения прямо на устройстве: скорость, повтор и паузы для шэдоуинга. Без аккаунта.",
-    "intro": "Reprise — аудиоплеер для шэдоуинга и повторения. Распознавание речи на устройстве делит аудио на иностранном языке на предложения: коснитесь пропущенного и слушайте только его — сколько угодно раз.",
-    "premiumLegend": "Функции со значком ◆ доступны в Reprise Premium (подписка, см. ниже). Всё остальное бесплатно.",
+    "intro": "Не расслышали фразу? Послушайте её ещё раз — а потом скажите сами. Reprise — плеер для повторения и шэдоуинга на ваших учебных аудио и подкастах. Аудио автоматически делится на предложения: даже посреди длинного диалога коснитесь нужного — и слушайте только его сколько угодно раз.",
+    "premiumLegend": "Функции со значком ◆ доступны в Reprise Premium (автоматически продлеваемая подписка, см. ниже). Всё остальное бесплатно.",
     "features": [
       {
-        "title": "Автоматическое деление на предложения",
+        "title": "Послушайте — и скажите сами",
         "items": [
-          "Делит аудио на предложения, фразы или блоки",
-          "Анализирует звуковую волну, чтобы не обрезать начало и конец слов",
-          "Если деление неточное, удерживайте предложение, чтобы объединить его или разделить снова"
+          "Для повторения после образца можно добавить паузу длиной с само предложение. Прозвучит сигнал — произнесите услышанную фразу вслух.",
+          "При шэдоуинге аудио звучит без остановки, а вы говорите следом с небольшой задержкой. Слишком быстро — замедлите только это предложение: скорость от 0,5x до 2,0x без изменения высоты тона.",
+          "Проверьте себя диктантом: кнопка «Скрыть текст» показывает текст, только пока вы её удерживаете, — нерасслышанные слова можно сразу сверить."
         ]
       },
       {
-        "title": "Воспроизведение для языковой практики",
+        "title": "Узнайте, как распознаётся ваше произношение",
         "items": [
-          "Скорость от 0,5x до 2,0x без изменения высоты тона",
-          "Подряд или Повтор 1 предложения — у каждого режима своя длина паузы после предложения",
-          "Между повторами — пауза длиной с только что услышанную фразу и сигнал, чтобы вы успели её повторить",
-          "Перемотка на 3 секунды назад или вперёд (настраивается), переход к предыдущему или следующему предложению",
-          "Кнопка «Скрыть текст»: удерживайте, чтобы подсмотреть, — проверять себя быстро",
-          "◆Повтор закладок: предложения с закладками из всех материалов подряд",
-          "◆Ясность речи: запишите свой голос и увидите цветом, распознаёт ли анализ речи на устройстве предложение так, как оно написано. Запись останавливается, когда вы закончите говорить. Бесплатно — на любых 3 предложениях каждого трека"
+          "◆В режиме «Ясность речи» прочитайте предложение-образец вслух, и цветом будет видно, какие слова распознаны так, как написано. Запись останавливается сама, когда вы закончите говорить, — попробуйте ещё раз, следя за трудными словами. Бесплатно — на любых 3 предложениях каждого трека.",
+          "◆«Повтор закладок» собирает предложения с закладками из всех материалов, чтобы повторить их подряд."
+        ]
+      },
+      {
+        "title": "Занимайтесь по своим материалам",
+        "items": [
+          "Аудио и видео к учебникам — из приложения «Файлы», голосовые заметки и вложения из почты — через меню «Поделиться», песни без DRM — из медиатеки.",
+          "Подкасты: найдите шоу по названию или выберите выпуски по ссылке Apple Podcasts или открытой RSS-ленте. Выпуски одного шоу собираются в один материал. ◆Для каждого шоу можно включить автоимпорт новых выпусков (по Wi‑Fi).",
+          "Запишите на месте образец чтения от преподавателя и сделайте из него материал. Хотите потренировать текст — просто вставьте его, и получится материал с озвучкой и текстом («Создать из текста»: бесплатно 3 в месяц, ◆без ограничений с Reprise Premium).",
+          "Бесплатно: до 5 материалов (обучение не считается) и до 100 треков в материале. ◆Больше — с Reprise Premium."
+        ]
+      },
+      {
+        "title": "Деление на предложения и языки",
+        "items": [
+          "Распознавание речи на устройстве расшифровывает аудио и делит его по смысловым группам. Объединить соседние предложения или разбить длинное можно, удерживая предложение.",
+          "Распознавание речи поддерживает 7 языков: английский, китайский, корейский, французский, немецкий, испанский и японский. Для английского можно выбрать вариант США, Великобритании или Австралии. Интерфейс — на 14 языках с учётом региональных вариантов, озвученное обучение — на выбранном языке."
         ]
       },
       {
         "title": "Журнал учёбы",
         "items": [
-          "Время занятий и число прослушанных предложений за день",
-          "Дневная цель, серия дней, график за 7 дней, время по материалам и итоги за всё время",
-          "Поделитесь занятиями одним изображением или сохраните его в Фото (Пост 4:5 / История 9:16). ◆Больше тем: Тёмная, Лес, Закат и Монохром",
-          "◆Обзор за 14 дней, 1 месяц, 3 месяца, 6 месяцев, 1 год или всё время"
-        ]
-      },
-      {
-        "title": "14 языков интерфейса",
-        "items": [
-          "Русский, английский, японский, корейский, китайский (упрощённый и традиционный), испанский, португальский (Бразилия и Португалия), французский, немецкий, итальянский, нидерландский или шведский",
-          "Встроенное обучение знакомит с функциями с озвучкой на языке интерфейса"
-        ]
-      },
-      {
-        "title": "Всё остаётся на устройстве",
-        "items": [
-          "Аудио, расшифровки и журнал учёбы хранятся только на вашем устройстве и никогда не отправляются на сервер. Аккаунт не нужен"
-        ]
-      },
-      {
-        "title": "Импорт",
-        "items": [
-          "Бесплатно: до 5 материалов (обучение не считается) и 100 треков в материале. ◆Больше — с Reprise Premium",
-          "Из приложения «Файлы» (аудио или звуковая дорожка видео) или медиатеки (только песни без DRM)",
-          "Отправляйте в Reprise голосовые заметки, вложения из почты и не только через меню «Поделиться»",
-          "«Создать из текста»: вставьте текст, и голос на устройстве прочитает его, уже разделив на предложения. Бесплатно 3 в месяц, ◆без ограничений с Reprise Premium",
-          "Запись на месте, например образца чтения от преподавателя",
-          "Из Подкастов: найдите шоу по названию или вставьте RSS-ленту или ссылку Apple Podcasts и выберите выпуски. Каждое шоу — один материал, новые выпуски видны при его открытии",
-          "◆Автоимпорт новых выпусков (для каждого материала, только по Wi‑Fi)",
-          "Шоу без открытой RSS-ленты (например, только для подписчиков) импортировать нельзя"
+          "Каждый день записываются время занятий и число прослушанных предложений: график за 7 дней, время по материалам, серия дней подряд. Выберите нужные данные и сохраните журнал одним изображением или поделитесь им.",
+          "◆Обзор времени занятий за 14 дней, 1 месяц, 3 месяца, полгода, 1 год или всё время, а также выбор цветовой темы для изображения.",
+          "Анализ аудио и журнал учёбы остаются на вашем устройстве. Аккаунт не нужен."
         ]
       }
     ],
     "premium": {
       "title": "Reprise Premium (автоматически продлеваемая подписка)",
       "items": [
+        "Открывает все функции со значком ◆ и снимает бесплатные лимиты на материалы",
         "На месяц или на год. Цены показаны в приложении до покупки и зависят от страны или региона"
       ]
     },
-    "requirement": "iOS 26 или новее",
-    "slides": [
-      {
-        "id": "split",
-        "title": "Аудио делится на предложения",
-        "text": "Коснитесь пропущенного предложения и послушайте снова"
-      },
-      {
-        "id": "speed",
-        "title": "Одно предложение — сколько угодно раз",
-        "text": "Скорость от 0,5x до 2,0x, повтор и паузы"
-      },
-      {
-        "id": "check",
-        "title": "Проверьте, правильно ли сказали",
-        "text": "Распознавание речи на устройстве покажет это цветом"
-      },
-      {
-        "id": "podcast",
-        "title": "Подкасты — готовый материал",
-        "text": "Найдите передачу и выберите выпуски"
-      },
-      {
-        "id": "log",
-        "title": "Учёт занятий каждый день",
-        "text": "Серия дней, календарь и общие итоги"
-      },
-      {
-        "id": "languages",
-        "title": "Доступно на 14 языках",
-        "text": "Приложение и обучение на вашем языке"
-      },
-      {
-        "id": "privacy",
-        "title": "Без аккаунта. Всё на устройстве",
-        "text": "Аудио и журнал занятий не уходят на сервер"
-      }
-    ]
+    "requirement": "iOS 26 или новее"
   }
 }

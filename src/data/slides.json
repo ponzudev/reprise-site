@@ -1,0 +1,483 @@
+{
+  "en": [
+    {
+      "id": "split",
+      "title": "Every sentence, split automatically",
+      "text": "Tap the one you missed to hear it again"
+    },
+    {
+      "id": "speed",
+      "title": "One sentence, as often as you like",
+      "text": "0.5x–2.0x speed, loops and pauses to repeat"
+    },
+    {
+      "id": "check",
+      "title": "Check if you said it right",
+      "text": "On-device speech recognition shows it in color"
+    },
+    {
+      "id": "podcast",
+      "title": "Podcasts become practice material",
+      "text": "Search a show and pick the episodes"
+    },
+    {
+      "id": "log",
+      "title": "Track your study every day",
+      "text": "Streaks, a calendar and all-time totals"
+    },
+    {
+      "id": "languages",
+      "title": "Available in 14 languages",
+      "text": "The app and its tutorial, in your language"
+    },
+    {
+      "id": "privacy",
+      "title": "No account. All on your device",
+      "text": "Audio and study logs never go to a server"
+    }
+  ],
+  "ko": [
+    {
+      "id": "split",
+      "title": "외국어 음성을 문장별로 자동 분할",
+      "text": "놓친 문장은 탭 한 번으로 다시 듣기"
+    },
+    {
+      "id": "speed",
+      "title": "한 문장만, 몇 번이든",
+      "text": "0.5~2.0배속 · 반복 · 따라 말하기용 멈춤"
+    },
+    {
+      "id": "check",
+      "title": "제대로 말했는지 음성 인식으로 체크",
+      "text": "모범 음성대로 말했는지 색으로 표시"
+    },
+    {
+      "id": "podcast",
+      "title": "팟캐스트를 그대로 학습 자료로",
+      "text": "프로그램을 검색해 원하는 에피소드를 가져오기"
+    },
+    {
+      "id": "log",
+      "title": "매일의 학습 시간을 기록",
+      "text": "연속 학습일 · 캘린더 · 누적 기록"
+    },
+    {
+      "id": "languages",
+      "title": "14개 언어로 사용 가능",
+      "text": "화면도 튜토리얼도 내 언어로"
+    },
+    {
+      "id": "privacy",
+      "title": "계정 없이, 기기 안에서 완결",
+      "text": "음성도 기록도 서버로 보내지 않습니다"
+    }
+  ],
+  "zh-hans": [
+    {
+      "id": "split",
+      "title": "外语音频自动逐句切分",
+      "text": "没听清的那句，点一下就能重听"
+    },
+    {
+      "id": "speed",
+      "title": "一句话，想听几遍就几遍",
+      "text": "0.5–2.0 倍速 · 单句循环 · 跟读停顿"
+    },
+    {
+      "id": "check",
+      "title": "说得对不对，语音识别来检查",
+      "text": "用颜色显示是否说得和示范一样"
+    },
+    {
+      "id": "podcast",
+      "title": "播客直接变成学习材料",
+      "text": "搜索节目，挑选想要的单集导入"
+    },
+    {
+      "id": "log",
+      "title": "记录每天的学习时间",
+      "text": "连续天数 · 日历 · 累计数据"
+    },
+    {
+      "id": "languages",
+      "title": "支持14 种语言",
+      "text": "界面和教程都用你的语言"
+    },
+    {
+      "id": "privacy",
+      "title": "无需账号，全部在设备上完成",
+      "text": "音频和学习记录都不会上传到服务器"
+    }
+  ],
+  "zh-hant": [
+    {
+      "id": "split",
+      "title": "外語音訊自動逐句切分",
+      "text": "沒聽清楚的那句，點一下就能重聽"
+    },
+    {
+      "id": "speed",
+      "title": "一句話，想聽幾遍就幾遍",
+      "text": "0.5–2.0 倍速 · 單句循環 · 跟讀停頓"
+    },
+    {
+      "id": "check",
+      "title": "說得對不對，語音辨識來檢查",
+      "text": "用顏色顯示是否說得和示範一樣"
+    },
+    {
+      "id": "podcast",
+      "title": "Podcast直接變成學習教材",
+      "text": "搜尋節目，挑選想要的單集匯入"
+    },
+    {
+      "id": "log",
+      "title": "記錄每天的學習時間",
+      "text": "連續天數 · 日曆 · 累計數據"
+    },
+    {
+      "id": "languages",
+      "title": "支援14 種語言",
+      "text": "介面和教學都用你的語言"
+    },
+    {
+      "id": "privacy",
+      "title": "不需帳號，全部在裝置上完成",
+      "text": "音訊和學習紀錄都不會上傳到伺服器"
+    }
+  ],
+  "es": [
+    {
+      "id": "split",
+      "title": "El audio, dividido en frases",
+      "text": "Toca la frase que se te escapó y escúchala otra vez"
+    },
+    {
+      "id": "speed",
+      "title": "Una frase, las veces que quieras",
+      "text": "Velocidad de 0,5x a 2,0x, bucles y pausas para repetir"
+    },
+    {
+      "id": "check",
+      "title": "Comprueba si lo dijiste bien",
+      "text": "El reconocimiento de voz del dispositivo lo marca en color"
+    },
+    {
+      "id": "podcast",
+      "title": "Tus podcasts, material de estudio",
+      "text": "Busca un programa y elige los episodios"
+    },
+    {
+      "id": "log",
+      "title": "Registra tu estudio cada día",
+      "text": "Racha, calendario y totales acumulados"
+    },
+    {
+      "id": "languages",
+      "title": "Disponible en 14 idiomas",
+      "text": "La app y el tutorial, en tu idioma"
+    },
+    {
+      "id": "privacy",
+      "title": "Sin cuenta. Todo en tu dispositivo",
+      "text": "El audio y tu registro nunca van a un servidor"
+    }
+  ],
+  "pt-br": [
+    {
+      "id": "split",
+      "title": "O áudio dividido em frases",
+      "text": "Toque na frase que você perdeu e ouça de novo"
+    },
+    {
+      "id": "speed",
+      "title": "Uma frase, quantas vezes quiser",
+      "text": "Velocidade de 0,5x a 2,0x, loop e pausas para repetir"
+    },
+    {
+      "id": "check",
+      "title": "Veja se você falou certo",
+      "text": "O reconhecimento de voz no aparelho mostra em cores"
+    },
+    {
+      "id": "podcast",
+      "title": "Seus podcasts viram material de estudo",
+      "text": "Busque um programa e escolha os episódios"
+    },
+    {
+      "id": "log",
+      "title": "Registre seus estudos todos os dias",
+      "text": "Sequência, calendário e totais acumulados"
+    },
+    {
+      "id": "languages",
+      "title": "Disponível em 14 idiomas",
+      "text": "O app e o tutorial no seu idioma"
+    },
+    {
+      "id": "privacy",
+      "title": "Sem conta. Tudo no seu aparelho",
+      "text": "Áudio e registros nunca vão para um servidor"
+    }
+  ],
+  "pt-pt": [
+    {
+      "id": "split",
+      "title": "O áudio dividido em frases",
+      "text": "Toque na frase que não percebeu e volte a ouvi-la"
+    },
+    {
+      "id": "speed",
+      "title": "Uma frase, tantas vezes quantas quiser",
+      "text": "Velocidade de 0,5x a 2,0x, ciclos e pausas para repetir"
+    },
+    {
+      "id": "check",
+      "title": "Verifique se disse bem",
+      "text": "O reconhecimento de voz no dispositivo mostra-o a cores"
+    },
+    {
+      "id": "podcast",
+      "title": "Os seus podcasts como material de estudo",
+      "text": "Pesquise um programa e escolha os episódios"
+    },
+    {
+      "id": "log",
+      "title": "Registe o seu estudo todos os dias",
+      "text": "Sequência, calendário e totais acumulados"
+    },
+    {
+      "id": "languages",
+      "title": "Disponível em 14 idiomas",
+      "text": "A app e o tutorial no seu idioma"
+    },
+    {
+      "id": "privacy",
+      "title": "Sem conta. Tudo no seu dispositivo",
+      "text": "O áudio e os registos nunca vão para um servidor"
+    }
+  ],
+  "fr": [
+    {
+      "id": "split",
+      "title": "L’audio découpé en phrases",
+      "text": "Touchez la phrase manquée pour la réécouter"
+    },
+    {
+      "id": "speed",
+      "title": "Une phrase, autant de fois que voulu",
+      "text": "Vitesse de 0,5x à 2,0x, boucles et pauses pour répéter"
+    },
+    {
+      "id": "check",
+      "title": "Vérifiez si vous l’avez bien dit",
+      "text": "La reconnaissance vocale de l’appareil l’affiche en couleur"
+    },
+    {
+      "id": "podcast",
+      "title": "Vos podcasts deviennent des leçons",
+      "text": "Cherchez une émission et choisissez les épisodes"
+    },
+    {
+      "id": "log",
+      "title": "Suivez votre étude chaque jour",
+      "text": "Série, calendrier et totaux cumulés"
+    },
+    {
+      "id": "languages",
+      "title": "Disponible en 14 langues",
+      "text": "L’app et le tutoriel dans votre langue"
+    },
+    {
+      "id": "privacy",
+      "title": "Sans compte. Tout reste sur l’appareil",
+      "text": "L’audio et votre suivi ne vont jamais sur un serveur"
+    }
+  ],
+  "de": [
+    {
+      "id": "split",
+      "title": "Audio automatisch in Sätze geteilt",
+      "text": "Verpassten Satz antippen und noch einmal hören"
+    },
+    {
+      "id": "speed",
+      "title": "Ein Satz, so oft du willst",
+      "text": "0,5- bis 2,0-faches Tempo, Schleifen und Pausen"
+    },
+    {
+      "id": "check",
+      "title": "Prüfe, ob du es richtig sagst",
+      "text": "Die Spracherkennung auf dem Gerät zeigt es farbig"
+    },
+    {
+      "id": "podcast",
+      "title": "Podcasts werden Lernmaterial",
+      "text": "Sendung suchen und Folgen auswählen"
+    },
+    {
+      "id": "log",
+      "title": "Deine Lernzeit jeden Tag im Blick",
+      "text": "Serie, Kalender und Gesamtwerte"
+    },
+    {
+      "id": "languages",
+      "title": "In 14 Sprachen verfügbar",
+      "text": "App und Tutorial in deiner Sprache"
+    },
+    {
+      "id": "privacy",
+      "title": "Kein Konto. Alles auf dem Gerät",
+      "text": "Audio und Lernprotokoll gehen nie an einen Server"
+    }
+  ],
+  "it": [
+    {
+      "id": "split",
+      "title": "L’audio diviso in frasi",
+      "text": "Tocca la frase che ti è sfuggita e riascoltala"
+    },
+    {
+      "id": "speed",
+      "title": "Una frase, tutte le volte che vuoi",
+      "text": "Velocità da 0,5x a 2,0x, loop e pause per ripetere"
+    },
+    {
+      "id": "check",
+      "title": "Verifica se l’hai detta bene",
+      "text": "Il riconoscimento vocale sul dispositivo lo mostra a colori"
+    },
+    {
+      "id": "podcast",
+      "title": "I podcast diventano materiale di studio",
+      "text": "Cerca un programma e scegli gli episodi"
+    },
+    {
+      "id": "log",
+      "title": "Registra il tuo studio ogni giorno",
+      "text": "Serie, calendario e totali complessivi"
+    },
+    {
+      "id": "languages",
+      "title": "Disponibile in 14 lingue",
+      "text": "L’app e il tutorial nella tua lingua"
+    },
+    {
+      "id": "privacy",
+      "title": "Nessun account. Tutto sul dispositivo",
+      "text": "Audio e registro di studio non vanno mai su un server"
+    }
+  ],
+  "nl": [
+    {
+      "id": "split",
+      "title": "Audio automatisch in zinnen verdeeld",
+      "text": "Tik op de zin die je miste en luister opnieuw"
+    },
+    {
+      "id": "speed",
+      "title": "Eén zin, zo vaak als je wilt",
+      "text": "Snelheid van 0,5x tot 2,0x, loops en pauzes"
+    },
+    {
+      "id": "check",
+      "title": "Controleer of je het goed zegt",
+      "text": "Spraakherkenning op je toestel toont het in kleur"
+    },
+    {
+      "id": "podcast",
+      "title": "Podcasts worden lesmateriaal",
+      "text": "Zoek een programma en kies afleveringen"
+    },
+    {
+      "id": "log",
+      "title": "Houd je studietijd elke dag bij",
+      "text": "Reeks, kalender en totalen"
+    },
+    {
+      "id": "languages",
+      "title": "Beschikbaar in 14 talen",
+      "text": "App en tutorial in jouw taal"
+    },
+    {
+      "id": "privacy",
+      "title": "Geen account. Alles op je toestel",
+      "text": "Audio en studielogboek gaan nooit naar een server"
+    }
+  ],
+  "sv": [
+    {
+      "id": "split",
+      "title": "Ljudet delas upp i meningar",
+      "text": "Tryck på meningen du missade och lyssna igen"
+    },
+    {
+      "id": "speed",
+      "title": "En mening, så många gånger du vill",
+      "text": "Hastighet 0,5x–2,0x, loopar och pauser"
+    },
+    {
+      "id": "check",
+      "title": "Kolla om du sa rätt",
+      "text": "Taligenkänning på enheten visar det i färg"
+    },
+    {
+      "id": "podcast",
+      "title": "Poddar blir studiematerial",
+      "text": "Sök efter en podd och välj avsnitt"
+    },
+    {
+      "id": "log",
+      "title": "Följ din studietid varje dag",
+      "text": "Svit, kalender och totalt"
+    },
+    {
+      "id": "languages",
+      "title": "Finns på 14 språk",
+      "text": "Appen och guiden på ditt språk"
+    },
+    {
+      "id": "privacy",
+      "title": "Inget konto. Allt stannar på enheten",
+      "text": "Ljud och studielogg skickas aldrig till en server"
+    }
+  ],
+  "ru": [
+    {
+      "id": "split",
+      "title": "Аудио делится на предложения",
+      "text": "Коснитесь пропущенного предложения и послушайте снова"
+    },
+    {
+      "id": "speed",
+      "title": "Одно предложение — сколько угодно раз",
+      "text": "Скорость от 0,5x до 2,0x, повтор и паузы"
+    },
+    {
+      "id": "check",
+      "title": "Проверьте, правильно ли сказали",
+      "text": "Распознавание речи на устройстве покажет это цветом"
+    },
+    {
+      "id": "podcast",
+      "title": "Подкасты — готовый материал",
+      "text": "Найдите передачу и выберите выпуски"
+    },
+    {
+      "id": "log",
+      "title": "Учёт занятий каждый день",
+      "text": "Серия дней, календарь и общие итоги"
+    },
+    {
+      "id": "languages",
+      "title": "Доступно на 14 языках",
+      "text": "Приложение и обучение на вашем языке"
+    },
+    {
+      "id": "privacy",
+      "title": "Без аккаунта. Всё на устройстве",
+      "text": "Аудио и журнал занятий не уходят на сервер"
+    }
+  ]
+}
