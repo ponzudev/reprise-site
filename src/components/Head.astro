@@ -56,6 +56,9 @@ const fallback = alternates?.en;
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="sitemap" href="/sitemap.xml">
+{site.webAnalyticsToken && (
+  <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.webAnalyticsToken })}></script>
+)}
 {schemas.map((schema) => (
   <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
 ))}

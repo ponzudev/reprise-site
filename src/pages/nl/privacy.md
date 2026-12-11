@@ -7,7 +7,7 @@ description: Privacybeleid van Reprise. Je audio, transcripties en leerlogboek b
 
 # Privacybeleid van Reprise
 
-Laatst bijgewerkt: 2026-11-27
+Laatst bijgewerkt: 2026-12-11
 
 ## Samenvatting
 
@@ -109,6 +109,15 @@ De rechten op de audiobestanden en podcastafleveringen die je importeert, liggen
 ## Privacy van kinderen
 
 De app verzamelt van gebruikers van geen enkele leeftijd gegevens waarmee ze kunnen worden geïdentificeerd. Gebruiksgegevens (zie hierboven) zijn voor alle leeftijden hetzelfde en kunnen worden uitgezet in “Instellingen”.
+
+## Meting op deze website
+
+Al het bovenstaande gaat over de app. Deze website (reprise.ponzudev.app) doet de volgende twee dingen. De app verstuurt deze informatie nooit.
+
+- **Paginaweergaven**: om te weten welke pagina’s worden bekeken en hoe vaak, gebruikt de site Cloudflare Web Analytics. Het gebruikt geen cookies en identificeert bezoekers niet en volgt ze niet over andere sites. Wat wordt samengevoegd: de geopende pagina’s, de verwijzende site, het land, het type browser en besturingssysteem en hoelang het laden van pagina’s duurde
+- **App Store-knoppen**: de knoppen lopen via een doorverwijslink op deze site (/go/…), die bijhoudt hoe vaak erop is getikt als aantallen per dag, link en land. Er wordt geen IP-adres of persoonlijk identificeerbare informatie opgeslagen
+
+Zoals bij elk netwerkverzoek bevatten deze gewone verbindingsgegevens, zoals je IP-adres. Op de verwerking door Cloudflare is het privacybeleid van Cloudflare van toepassing (<https://www.cloudflare.com/privacypolicy/>).
 
 ## Wijzigingen in dit beleid
 

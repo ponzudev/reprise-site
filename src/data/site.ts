@@ -14,6 +14,9 @@ export const site = {
   // QR コード（public/assets/appstore-qr*.svg）にもこの ID が入っているので、変えたら QR コードも作り直す（README）。
   // 空のうちは、キャンペーンの印を付けずに App Store へ送る
   appStoreProviderId: '129358834',
+  // Cloudflare Web Analytics のサイトのタグ（公開の値）。どのページがどれくらい見られたかを、Cookie を使わずに数える。
+  // 空にすると計測のタグを出さない。数字は管理ダッシュボード（ponzudev/console）で見る
+  webAnalyticsToken: '1ce722dd983548f9af98625c438bf13d',
   supportEmail: 'reprise.app.support@gmail.com',
   ogImage: '/assets/og.png',
   requirement: 'iPhone 対応 · iOS 26 以降',
@@ -55,4 +58,15 @@ export function appStoreCampaignUrl(campaign: string, lang: keyof typeof languag
   if (!site.appStoreProviderId) return url;
   const query = new URLSearchParams({ pt: site.appStoreProviderId, ct: campaign, mt: '8' });
   return `${url}?${query}`;
+}
+
+/**
+ * App Store へのボタンやリンクの行き先。このサイトの転送リンク（/go/<印>）を通す。
+ * 転送リンクは管理ダッシュボード（ponzudev/console）の Worker が受け、押された回数を数えてから、
+ * その言語のストアへキャンペーンの印（pt・ct。appStoreCampaignUrl と同じもの）を付けて送る。
+ * 印（site-<言語>・share）は console の側にも登録してある。登録のない印は、印なしで製品ページへ送られる。
+ * プレビューや手元でも動くよう、絶対 URL にする。
+ */
+export function storeLink(campaign: string): string {
+  return `${site.url}/go/${campaign}`;
 }

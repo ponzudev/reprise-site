@@ -7,7 +7,7 @@ description: Política de privacidad de Reprise. El audio, las transcripciones y
 
 # Política de privacidad de Reprise
 
-Última actualización: 2026-11-27
+Última actualización: 2026-12-11
 
 ## Resumen
 
@@ -109,6 +109,15 @@ Los derechos de los archivos de audio y de los episodios de podcasts que importa
 ## Privacidad de los menores
 
 La app no recopila información que identifique a ningún usuario, sea cual sea su edad. Los datos de uso (descritos más arriba) son los mismos para todas las edades y se pueden desactivar en Ajustes.
+
+## Medición en este sitio web
+
+Todo lo anterior se refiere a la app. Este sitio web (reprise.ponzudev.app) hace las dos cosas siguientes. La app nunca envía esta información.
+
+- **Páginas vistas**: para saber qué páginas se ven y con qué frecuencia, el sitio usa Cloudflare Web Analytics. No usa cookies y no identifica a los visitantes ni los rastrea en otros sitios. Se agregan: las páginas abiertas, el sitio de procedencia, el país, el tipo de navegador y de sistema operativo, y el tiempo que tardaron en cargarse las páginas
+- **Botones del App Store**: los botones pasan por un enlace de redirección de este sitio (/go/…), que registra cuántas veces se pulsaron como recuentos por día, enlace y país. No se guarda ninguna dirección IP ni información que identifique a una persona
+
+Como cualquier solicitud de red, estas incluyen información de conexión habitual, como tu dirección IP. El tratamiento por parte de Cloudflare se rige por la política de privacidad de Cloudflare (<https://www.cloudflare.com/privacypolicy/>).
 
 ## Cambios en esta política
 

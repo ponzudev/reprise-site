@@ -7,7 +7,7 @@ description: "Datenschutzerklärung von Reprise: Audio, Transkripte und Lernprot
 
 # Reprise Datenschutzerklärung
 
-Zuletzt aktualisiert: 2026-11-27
+Zuletzt aktualisiert: 2026-12-11
 
 ## Zusammenfassung
 
@@ -109,6 +109,15 @@ Die Rechte an den von dir importierten Audiodateien und Podcast-Episoden liegen 
 ## Datenschutz für Kinder
 
 Die App erhebt unabhängig vom Alter keine Informationen, die Nutzer identifizieren. Die Nutzungsdaten (siehe oben) sind für alle Altersgruppen gleich und können in den „Einstellungen“ ausgeschaltet werden.
+
+## Messung auf dieser Website
+
+Alles Bisherige betrifft die App. Diese Website (reprise.ponzudev.app) tut die folgenden zwei Dinge. Die App sendet diese Informationen nie.
+
+- **Seitenaufrufe**: Um zu erfahren, welche Seiten wie oft aufgerufen werden, verwendet die Website Cloudflare Web Analytics. Es werden keine Cookies verwendet, und Besucher werden weder identifiziert noch über andere Websites hinweg verfolgt. Zusammengefasst werden: die geöffneten Seiten, die verweisende Website, das Land, die Art des Browsers und des Betriebssystems sowie die Ladezeit der Seiten
+- **App Store-Buttons**: Die Buttons führen über einen Weiterleitungslink dieser Website (/go/…), der zählt, wie oft sie angetippt wurden – als Anzahl pro Tag, Link und Land. Es werden keine IP-Adressen und keine personenbezogenen Informationen gespeichert
+
+Wie jede Netzwerkanfrage enthalten diese gewöhnliche Verbindungsinformationen wie deine IP-Adresse. Für den Umgang bei Cloudflare gilt die Datenschutzerklärung von Cloudflare (<https://www.cloudflare.com/privacypolicy/>).
 
 ## Änderungen dieser Datenschutzerklärung
 

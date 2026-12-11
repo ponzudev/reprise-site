@@ -1,7 +1,7 @@
 ---
 // App Store のバッジ。言語ごとに Apple のバッジ（public/assets/app-store-badge-<言語>.svg）を出し、
-// リンクにはその言語のストアと、どこから来たかの印（campaign）を付ける。
-import { appStoreCampaignUrl } from '../data/site';
+// リンクは転送リンク（/go/<campaign>）を通り、その言語のストアへ、どこから来たかの印を付けて送られる。
+import { storeLink } from '../data/site';
 import { strings, type Lang } from '../data/i18n';
 interface Props { compact?: boolean; lang?: 'ja' | Lang; campaign?: string }
 const { compact = false, lang = 'ja', campaign = `site-${lang}` } = Astro.props;
@@ -10,7 +10,7 @@ const label = lang === 'ja' ? 'App Store で Reprise をダウンロード' : st
 const width = lang === 'ja' ? 109 : strings[lang].badgeWidth;
 const alt = lang === 'ja' ? 'App Store からダウンロード' : strings[lang].badgeAlt;
 ---
-<a class:list={['app-store-badge', { compact }]} href={appStoreCampaignUrl(campaign, lang)} aria-label={label}>
+<a class:list={['app-store-badge', { compact }]} href={storeLink(campaign)} aria-label={label}>
   <img src={`/assets/app-store-badge-${lang}.svg`} width={width} height="40" alt={alt} />
 </a>
 <style>

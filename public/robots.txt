@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# App Store への転送リンク（クリックを数えるだけで、ページではない）
+Disallow: /go/
 
 Sitemap: https://reprise.ponzudev.app/sitemap.xml

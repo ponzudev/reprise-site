@@ -3,10 +3,10 @@
 // iPhone で開いたら App Store へ、それ以外（パソコン・Android など）はブラウザーの言語に合うトップページへ送る。
 // 自動で移らなかったときのために、同じ行き先のボタンとリンクを出しておく。
 import DocLayout from '../layouts/DocLayout.astro';
-import { site, appStoreCampaignUrl } from '../data/site';
+import { site, storeLink } from '../data/site';
 
-// 共有した人の国はさまざまなので、見る人の国のストアが開く URL（国コードなし）にする。
-const store = appStoreCampaignUrl('share', 'en');
+// 共有した人の国はさまざまなので、見る人の国のストアが開く（転送リンク share は国を決めていない）。
+const store = storeLink('share');
 const description =
   'Reprise（リプライズ）は、音声を一文ずつに区切り、言えるまで繰り返す語学練習アプリです。学習時間と連続日数が残るので、毎日の習慣にできます。基本機能は無料、アカウント登録は不要。';
 ---

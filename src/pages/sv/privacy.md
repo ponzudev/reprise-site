@@ -7,7 +7,7 @@ description: Integritetspolicy för Reprise. Ljud, transkriptioner och studielog
 
 # Integritetspolicy för Reprise
 
-Senast uppdaterad: 2026-11-27
+Senast uppdaterad: 2026-12-11
 
 ## Sammanfattning
 
@@ -109,6 +109,15 @@ Rättigheterna till ljudfiler och podcastavsnitt som du importerar tillhör dig 
 ## Barns integritet
 
 Appen samlar inte in några uppgifter som identifierar användaren, oavsett ålder. Användningsdata (se ovan) är densamma för alla åldrar och kan stängas av i ”Inställningar”.
+
+## Mätning på den här webbplatsen
+
+Allt ovan gäller appen. Den här webbplatsen (reprise.ponzudev.app) gör följande två saker. Appen skickar aldrig den här informationen.
+
+- **Sidvisningar**: för att veta vilka sidor som visas och hur ofta använder webbplatsen Cloudflare Web Analytics. Det använder inga cookies och identifierar inte besökare eller spårar dem över andra webbplatser. Det som sammanställs är: de öppnade sidorna, den hänvisande webbplatsen, landet, typen av webbläsare och operativsystem samt hur lång tid sidorna tog att läsa in
+- **App Store-knappar**: knapparna går via en omdirigeringslänk på den här webbplatsen (/go/…), som registrerar hur många gånger de har tryckts som antal per dag, länk och land. Ingen IP-adress eller personligt identifierbar information sparas
+
+Som alla nätverksförfrågningar innehåller dessa vanlig anslutningsinformation, till exempel din IP-adress. Cloudflares hantering styrs av Cloudflares integritetspolicy (<https://www.cloudflare.com/privacypolicy/>).
 
 ## Ändringar i den här policyn
 
