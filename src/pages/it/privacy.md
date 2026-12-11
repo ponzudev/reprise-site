@@ -7,7 +7,7 @@ description: Informativa sulla privacy di Reprise. Audio, trascrizioni e registr
 
 # Informativa sulla privacy di Reprise
 
-Ultimo aggiornamento: 2026-12-11
+Ultimo aggiornamento: 2026-12-12
 
 ## In sintesi
 
@@ -36,9 +36,9 @@ Per migliorare l'app, una volta al giorno vengono inviate le funzioni che hai us
 
 - **Cosa viene inviato**: i tipi di azioni e il loro numero (ad esempio: importazione di materiali e loro provenienza, divisione in frasi, modifica della velocità di riproduzione, apertura della schermata dell'abbonamento, la funzione da cui è stata aperta e se hai effettuato un acquisto), i valori delle impostazioni che scegli, il numero di materiali e di frasi contrassegnate, il tipo di piano (gratuito, prova gratuita, mensile o annuale), le versioni dell'app e di iOS, la lingua di visualizzazione e la lingua di studio, il paese dell'App Store, il giorno in cui hai installato l'app e un ID casuale per installazione
 - **Cosa non viene mai inviato**: i nomi di materiali o tracce, il testo delle frasi, l'audio importato, la tua voce registrata, le trascrizioni, i nomi dei programmi podcast, i termini di ricerca o gli URL, il registro di studio (tempo di studio e frasi riprodotte), il tuo indirizzo email, il nome o l'ID Apple, e i dati di pagamento
-- L'ID casuale per installazione serve solo a contare i dispositivi. Non è collegato al tuo ID Apple e cambia quando elimini l'app
+- L'ID casuale per installazione serve solo a contare i dispositivi e a collegare i record della stessa installazione, per vedere fin dove si arriva dopo aver iniziato a usare l'app. Non è collegato al tuo ID Apple e cambia quando elimini l'app
 - I dati di utilizzo vengono salvati in CloudKit di Apple. Vengono inviati solo quando hai effettuato l'accesso a iCloud, e lo sviluppatore riceve, insieme ai dati sopra indicati, solo un ID utente anonimo assegnato da Apple. I dati che non è stato possibile inviare restano sul dispositivo per un massimo di 14 giorni e poi vengono eliminati
-- I dati di utilizzo vengono usati solo in forma aggregata per migliorare l'app (per capire quali funzioni vengono usate e cosa porta agli acquisti), mai per pubblicità o tracciamento. I record ricevuti vengono eliminati dopo 180 giorni
+- I dati di utilizzo vengono usati solo per migliorare l'app (per capire quali funzioni vengono usate, dove ci si blocca e cosa porta agli acquisti), mai per pubblicità o tracciamento. Guardiamo i totali e, a volte, la sequenza di azioni sotto un ID casuale, che non ci dice chi sei. I record ricevuti vengono eliminati dopo 180 giorni
 
 ## Informazioni salvate sul dispositivo
 

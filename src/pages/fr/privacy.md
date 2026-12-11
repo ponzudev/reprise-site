@@ -7,7 +7,7 @@ description: Politique de confidentialité de Reprise. Vos audios, transcription
 
 # Politique de confidentialité de Reprise
 
-Dernière mise à jour : 2026-12-11
+Dernière mise à jour : 2026-12-12
 
 ## Résumé
 
@@ -36,9 +36,9 @@ Pour améliorer l'app, celle-ci envoie une fois par jour les fonctions que vous 
 
 - **Ce qui est envoyé** : les types d'actions et leur nombre (par exemple : importation d'un support et sa provenance, découpage en phrases, changement de la vitesse de lecture, ouverture de l'écran d'abonnement, la fonction qui l'a ouvert et si vous avez acheté), les valeurs des réglages que vous choisissez, le nombre de supports et de signets, votre type de formule (gratuite, essai gratuit, mensuelle ou annuelle), les versions de l'app et d'iOS, la langue d'affichage et la langue d'apprentissage, le pays de l'App Store, le jour où vous avez installé l'app, et un identifiant aléatoire propre à chaque installation
 - **Ce qui n'est jamais envoyé** : les noms des supports ou des pistes, le texte des phrases, l'audio importé, votre voix enregistrée, les transcriptions, les noms des émissions de podcasts, les termes de recherche ou les URL, le journal d'étude (temps d'étude et phrases lues), votre adresse e-mail, votre nom ou votre identifiant Apple, et les informations de paiement
-- L'identifiant aléatoire propre à chaque installation sert uniquement à compter les appareils. Il n'est pas lié à votre identifiant Apple et change lorsque vous supprimez l'app
+- L'identifiant aléatoire propre à chaque installation sert uniquement à compter les appareils et à relier les enregistrements d'une même installation, afin de voir jusqu'où l'on va après avoir commencé à utiliser l'app. Il n'est pas lié à votre identifiant Apple et change lorsque vous supprimez l'app
 - Les données d'utilisation sont stockées dans CloudKit d'Apple. Elles ne sont envoyées que lorsque vous êtes connecté à iCloud, et le développeur ne reçoit, avec les données ci-dessus, qu'un identifiant d'utilisateur anonyme attribué par Apple. Les données qui n'ont pas pu être envoyées sont conservées sur l'appareil pendant 14 jours au maximum, puis supprimées
-- Les données d'utilisation servent uniquement, sous forme agrégée, à améliorer l'app (pour savoir quelles fonctions sont utilisées et ce qui mène à un achat), jamais à des fins de publicité ou de suivi. Les enregistrements reçus sont supprimés au bout de 180 jours
+- Les données d'utilisation servent uniquement à améliorer l'app (pour savoir quelles fonctions sont utilisées, où l'on bloque et ce qui mène à un achat), jamais à des fins de publicité ou de suivi. Nous regardons les totaux et, parfois, la suite des actions sous un identifiant aléatoire, qui ne nous dit pas qui vous êtes. Les enregistrements reçus sont supprimés au bout de 180 jours
 
 ## Informations stockées sur l'appareil
 

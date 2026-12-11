@@ -7,7 +7,7 @@ description: "Datenschutzerklärung von Reprise: Audio, Transkripte und Lernprot
 
 # Reprise Datenschutzerklärung
 
-Zuletzt aktualisiert: 2026-12-11
+Zuletzt aktualisiert: 2026-12-12
 
 ## Zusammenfassung
 
@@ -36,9 +36,9 @@ Um die App zu verbessern, sendet sie einmal am Tag, welche Funktionen du wie oft
 
 - **Was gesendet wird**: Arten von Aktionen und ihre Anzahl (zum Beispiel: Import von Material und woher es stammt, Teilen in Sätze, Ändern des Wiedergabetempos, Öffnen des Abo-Bildschirms, welche Funktion ihn geöffnet hat und ob du gekauft hast), die Werte der von dir gewählten Einstellungen, die Anzahl der Materialien und Lesezeichen, deine Planart (kostenlos, kostenloser Probezeitraum, monatlich oder jährlich), die App- und iOS-Version, die Anzeige- und Lernsprache, das App-Store-Land, der Tag, an dem du die App installiert hast, und eine zufällige ID pro Installation
 - **Was nie gesendet wird**: Namen von Materialien oder Tracks, Satztexte, importiertes Audio, deine aufgenommene Stimme, Transkripte, Namen von Podcast-Sendungen, Suchbegriffe oder URLs, das Lernprotokoll (Lernzeit und abgespielte Sätze), deine E-Mail-Adresse, dein Name oder deine Apple-ID sowie Zahlungsinformationen
-- Die zufällige ID pro Installation dient nur zum Zählen von Geräten. Sie ist nicht mit deiner Apple-ID verknüpft und ändert sich, wenn du die App löschst
+- Die zufällige ID pro Installation dient nur dazu, Geräte zu zählen und die Datensätze derselben Installation zu verbinden, damit wir sehen, wie weit man nach dem ersten Start kommt. Sie ist nicht mit deiner Apple-ID verknüpft und ändert sich, wenn du die App löschst
 - Nutzungsdaten werden mit Apples CloudKit gespeichert. Sie werden nur gesendet, während du bei iCloud angemeldet bist, und der Entwickler erhält zusammen mit den oben genannten Daten nur eine anonyme Nutzer-ID, die Apple vergibt. Daten, die nicht gesendet werden konnten, bleiben bis zu 14 Tage auf dem Gerät und werden dann gelöscht
-- Nutzungsdaten werden nur zusammengefasst zur Verbesserung der App verwendet (um zu erfahren, welche Funktionen genutzt werden und was zu Käufen führt), nie für Werbung oder Tracking. Empfangene Datensätze werden nach 180 Tagen gelöscht
+- Nutzungsdaten werden nur zur Verbesserung der App verwendet (um zu erfahren, welche Funktionen genutzt werden, wo man nicht weiterkommt und was zu Käufen führt), nie für Werbung oder Tracking. Wir betrachten Gesamtzahlen und gelegentlich die Abfolge der Aktionen unter einer zufälligen ID, die uns nicht verrät, wer du bist. Empfangene Datensätze werden nach 180 Tagen gelöscht
 
 ## Auf dem Gerät gespeicherte Informationen
 
