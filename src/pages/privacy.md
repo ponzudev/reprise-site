@@ -5,7 +5,7 @@ description: Reprise（リプライズ）のプライバシーポリシー。音
 ---
 # Reprise（リプライズ）プライバシーポリシー
 
-最終更新日: 2026-11-27
+最終更新日: 2026-12-11
 
 ## 要約
 
@@ -108,6 +108,15 @@ Reprise Premium の購入・更新・解約は、Apple の App Store がすべ�
 
 本アプリは年齢を問わず、利用者を識別する情報を収集しません。利用状況（上記）は年齢を問わず同じ内容で、設定でオフにできます。
 
+## このサイトでの計測
+
+ここまではアプリについての説明です。このサイト（reprise.ponzudev.app）では、次の 2 つを行っています。アプリがこれらの情報を送ることはありません。
+
+- **ページの閲覧数**: どのページがどれくらい見られているかを知るために、Cloudflare Web Analytics を使っています。Cookie を使わず、訪問者を識別したり、ほかのサイトをまたいで追跡したりしません。集計されるのは、開いたページ、参照元のサイト、国、ブラウザーと OS の種類、ページの表示にかかった時間です
+- **App Store へのボタン**: ボタンはこのサイトの転送用のリンク（/go/…）を通り、押された回数を、日・リンク・国ごとの数として記録します。IP アドレスや、個人を識別できる情報は保存しません
+
+通信には、他の通信と同じく IP アドレスなどの通常の接続情報が含まれます。Cloudflare での扱いは、Cloudflare のプライバシーポリシー（<https://www.cloudflare.com/privacypolicy/>）に従います。
+
 ## 本ポリシーの変更
 
 変更する場合は、このページを更新し、最終更新日を改めます。
@@ -120,7 +129,7 @@ reprise.app.support@gmail.com
 
 # Reprise Privacy Policy
 
-Last updated: 2026-11-27
+Last updated: 2026-12-11
 
 ## Summary
 
@@ -222,6 +231,15 @@ Rights to the audio and podcast episodes you import belong to you or the origina
 ## Children's privacy
 
 The app collects no identifying information from users of any age. Usage data (above) is the same for all ages and can be turned off in Settings.
+
+## Measurement on this website
+
+Everything above is about the app. This website (reprise.ponzudev.app) does the following two things. The app never sends any of this information.
+
+- **Page views**: To learn which pages are viewed and how often, the site uses Cloudflare Web Analytics. It uses no cookies and does not identify visitors or track them across other sites. What is aggregated: the pages opened, the referring site, the country, the browser and operating system type, and how long pages took to load
+- **App Store buttons**: The buttons go through a redirect link on this site (/go/…), which records how many times they were pressed as counts per day, link and country. No IP address or personally identifying information is stored
+
+Like any network request, these include ordinary connection information such as your IP address. Cloudflare's handling is governed by Cloudflare's privacy policy (<https://www.cloudflare.com/privacypolicy/>).
 
 ## Changes
 

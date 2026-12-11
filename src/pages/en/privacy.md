@@ -6,7 +6,7 @@ description: Privacy policy for Reprise. Your audio, transcripts and study log s
 ---
 # Reprise Privacy Policy
 
-Last updated: 2026-11-27
+Last updated: 2026-12-11
 
 ## Summary
 
@@ -108,6 +108,15 @@ Rights to the audio and podcast episodes you import belong to you or the origina
 ## Children's privacy
 
 The app collects no identifying information from users of any age. Usage data (above) is the same for all ages and can be turned off in Settings.
+
+## Measurement on this website
+
+Everything above is about the app. This website (reprise.ponzudev.app) does the following two things. The app never sends any of this information.
+
+- **Page views**: To learn which pages are viewed and how often, the site uses Cloudflare Web Analytics. It uses no cookies and does not identify visitors or track them across other sites. What is aggregated: the pages opened, the referring site, the country, the browser and operating system type, and how long pages took to load
+- **App Store buttons**: The buttons go through a redirect link on this site (/go/…), which records how many times they were pressed as counts per day, link and country. No IP address or personally identifying information is stored
+
+Like any network request, these include ordinary connection information such as your IP address. Cloudflare's handling is governed by Cloudflare's privacy policy (<https://www.cloudflare.com/privacypolicy/>).
 
 ## Changes
 

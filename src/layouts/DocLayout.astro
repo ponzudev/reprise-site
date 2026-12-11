@@ -2,7 +2,7 @@
 // プライバシーポリシー・サポート・練習ガイドなど、Markdown で書く文書ページの共通レイアウト。
 // 日本語のほかの言語の文書は src/pages/<言語>/ に置き、先頭に lang: <言語> を書く。枠の言葉は src/data/docs/<言語>.json。
 import Head from '../components/Head.astro';
-import { site, appStoreCampaignUrl } from '../data/site';
+import { site, storeLink } from '../data/site';
 import { languages } from '../data/i18n';
 import { docStrings, docPath, splitDocPath, docAlternates, type DocLang } from '../data/docs';
 
@@ -28,7 +28,7 @@ const footer = [
   { href: docPath(lang, 'guides'), label: t.guides },
   { href: docPath(lang, 'support'), label: t.support },
   { href: docPath(lang, 'privacy'), label: t.privacyPolicy },
-  { href: appStoreCampaignUrl(`site-${lang}`, lang), label: 'App Store' },
+  { href: storeLink(`site-${lang}`), label: 'App Store' },
 ];
 const isCurrent = (href: string) => path === href || path.startsWith(href + '/');
 const switcher = alternates ? (Object.entries(alternates) as [DocLang, string][]) : [];
