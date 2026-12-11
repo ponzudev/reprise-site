@@ -7,7 +7,7 @@ description: Política de Privacidade do Reprise. O áudio, as transcrições e 
 
 # Política de Privacidade do Reprise
 
-Última atualização: 2026-12-11
+Última atualização: 2026-12-12
 
 ## Resumo
 
@@ -36,9 +36,9 @@ Para melhorar a app, esta envia uma vez por dia que funcionalidades utilizou e c
 
 - **O que é enviado**: os tipos de ação e o respetivo número de vezes (por exemplo: importar um material e a sua origem, dividir frases, alterar a velocidade de reprodução, abrir o ecrã de subscrição, que funcionalidade o abriu e se houve compra), os valores das definições que escolhe, o número de materiais de estudo e de frases marcadas, o tipo de plano (gratuito, período experimental gratuito, mensal ou anual), as versões da app e do iOS, os idiomas de apresentação e de estudo, o país da App Store, o dia em que instalou a app e um identificador aleatório por instalação
 - **O que nunca é enviado**: os nomes dos materiais ou das faixas, o texto das frases, o áudio importado, a sua voz gravada, as transcrições, os nomes dos programas de podcasts, os termos de pesquisa ou URL, os registos de estudo (tempo de estudo e frases reproduzidas), o seu endereço de e-mail, nome ou ID Apple e as informações de pagamento
-- O identificador aleatório por instalação é utilizado apenas para contar dispositivos. Não está associado ao seu ID Apple e muda quando apaga a app
+- O identificador aleatório por instalação é utilizado apenas para contar dispositivos e para ligar os registos da mesma instalação, para vermos até onde as pessoas chegam depois de começarem a utilizar a app. Não está associado ao seu ID Apple e muda quando apaga a app
 - Os dados de utilização são guardados no CloudKit da Apple. Só são enviados enquanto tiver sessão iniciada no iCloud, e o programador recebe apenas um identificador de utilizador anónimo atribuído pela Apple, juntamente com os dados acima. Os dados que não puderam ser enviados ficam guardados no dispositivo durante, no máximo, 14 dias e são depois apagados
-- Os dados de utilização são utilizados apenas de forma agregada para melhorar a app (para saber que funcionalidades são utilizadas e o que leva a compras), nunca para publicidade ou rastreamento. Os registos recebidos são apagados ao fim de 180 dias
+- Os dados de utilização são utilizados apenas para melhorar a app (para saber que funcionalidades são utilizadas, onde as pessoas ficam bloqueadas e o que leva a compras), nunca para publicidade ou rastreamento. Olhamos para os totais e, por vezes, para a sequência de ações sob um identificador aleatório, que não nos diz quem é. Os registos recebidos são apagados ao fim de 180 dias
 
 ## Informações guardadas no dispositivo
 
