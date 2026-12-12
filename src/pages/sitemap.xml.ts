@@ -1,6 +1,8 @@
 // サイトマップ。ページを足したら自動で入る（404 と、共有のリンクの行き先 /s は除く）。外部パッケージを増やさないため手書きにしている。
+// 検索に載せない文書ページ（noindex。src/data/docs.ts の isDocIndexed）も除く。
 import { canonical } from '../data/site';
 import { languages, langs } from '../data/i18n';
+import { isPathIndexed } from '../data/docs';
 
 const pages = import.meta.glob('./**/*.{astro,md}');
 
@@ -10,6 +12,7 @@ export function GET() {
     .filter((path) => path !== '/404' && path !== '/s' && path !== '/[lang]')
     // 言語ごとのトップページ（[lang].astro が作る /en など）
     .concat(langs.map((lang) => languages[lang].path))
+    .filter((path) => isPathIndexed(path))
     .map((path) => canonical(path))
     .sort();
   const body =
