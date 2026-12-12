@@ -4,7 +4,7 @@
 import Head from '../components/Head.astro';
 import { site, storeLink } from '../data/site';
 import { languages } from '../data/i18n';
-import { docStrings, docPath, splitDocPath, docAlternates, type DocLang } from '../data/docs';
+import { docStrings, docPath, splitDocPath, docAlternates, isDocIndexed, type DocLang } from '../data/docs';
 
 const { frontmatter = {}, title: titleProp, description: descriptionProp, fullTitle, ogType, noindex, jsonLd, lang: langProp } = Astro.props;
 const title = titleProp ?? frontmatter.title;
@@ -15,8 +15,14 @@ const ja = lang === 'ja';
 const description = descriptionProp ?? frontmatter.description ?? t.defaultDescription;
 const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '');
 const { rest } = splitDocPath(path);
-// 同じ文書のほかの言語版（hreflang と、フッターの言語の切り替え）。
-const alternates = noindex ? undefined : docAlternates(rest);
+// 検索に載せない言語・文書は noindex にする（どれを載せるかは src/data/docs.ts の isDocIndexed）。
+const unindexed = noindex || !isDocIndexed(lang, rest);
+// 同じ文書のほかの言語版。フッターの言語の切り替えには全部、hreflang には検索に載せるものだけを出す
+// （載せるページから noindex のページへ hreflang を張らない）。
+const versions = noindex ? undefined : docAlternates(rest);
+const alternates = versions && !unindexed
+  ? Object.fromEntries(Object.entries(versions).filter(([code]) => isDocIndexed(code as DocLang, rest)))
+  : undefined;
 const home = languages[lang].path;
 const nav = [
   { href: docPath(lang, 'guides'), label: t.guides },
@@ -31,12 +37,12 @@ const footer = [
   { href: storeLink(`site-${lang}`), label: 'App Store' },
 ];
 const isCurrent = (href: string) => path === href || path.startsWith(href + '/');
-const switcher = alternates ? (Object.entries(alternates) as [DocLang, string][]) : [];
+const switcher = versions ? (Object.entries(versions) as [DocLang, string][]) : [];
 ---
 <!doctype html>
 <html lang={languages[lang].tag}>
 <head>
-  <Head title={fullTitle ?? `${title}${t.titleSuffix}`} description={description} ogType={ogType} noindex={noindex} jsonLd={jsonLd} lang={lang} alternates={alternates} />
+  <Head title={fullTitle ?? `${title}${t.titleSuffix}`} description={description} ogType={ogType} noindex={unindexed} jsonLd={jsonLd} lang={lang} alternates={alternates} />
   <style is:global>
     :root {
       --bg: #f7f7f9;
