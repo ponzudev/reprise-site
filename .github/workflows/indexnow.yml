@@ -1,0 +1,26 @@
+# main へのマージで Cloudflare が自動でデプロイしたあと、変わったページを IndexNow で Bing などに知らせる。
+# デプロイが本番に出たかは /build.txt のコミットで見分ける（scripts/indexnow.mjs）。
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs --after "$GITHUB_SHA"
