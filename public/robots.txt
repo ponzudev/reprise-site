@@ -1,3 +1,11 @@
+# 検索エンジンと AI 検索のクローラーは、どれも全ページを読んでよい。
+# OAI-SearchBot（ChatGPT の検索）・ChatGPT-User（ChatGPT が利用者の求めで開く）・Bingbot（Bing。ChatGPT の検索も使う）・Googlebot は、
+# Cloudflare の設定などで巻き込まれて止められていないことがはっきりわかるよう、名前を書いて許可する。
+# 1 つのクローラーは、自分の名前が書かれたグループだけに従うので、同じグループにまとめて /go/ も全員に効かせる。
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Bingbot
+User-agent: Googlebot
 User-agent: *
 Allow: /
 # App Store への転送リンク（クリックを数えるだけで、ページではない）

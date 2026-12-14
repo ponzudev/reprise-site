@@ -13,12 +13,21 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 | `/support` | `src/pages/support.md` | サポート・よくある質問（ストアの「サポート URL」） |
 | `/privacy` | `src/pages/privacy.md` | プライバシーポリシー（ストアの「プライバシーポリシー URL」） |
 | `/sitemap.xml` | `src/pages/sitemap.xml.ts` | サイトマップ（ページを足すと自動で入る）。`public/robots.txt` から案内している |
+| `/build.txt` | `src/pages/build.txt.ts` | 公開中のサイトをビルドしたコミット。IndexNow の送信でデプロイが終わったかを見分けるのに使う |
+| `/c345184679ad4dd279f3395dd6705789.txt` | `public/` | IndexNow の鍵（公開してよい値） |
 | それ以外 | `src/pages/404.astro` | ページが見つからないとき |
 
 - 文書ページ（サポート・プライバシーポリシー・練習ガイド）は Markdown で書き、見た目は `src/layouts/DocLayout.astro` で揃える
 - 画像・音声は `public/assets/`
 - サポートとプライバシーポリシーの原稿の元はアプリ側リポジトリ（`ponzudev/ShadowPlayer`）の `docs/support.md`・`docs/privacy-policy.md`。直すときは両方に反映する（こちらでは先頭に `layout`・`title`・`description` を足し、プライバシーポリシーへのリンクを `/privacy` にする）
 - 外部のパッケージは Astro と Wrangler（デプロイ用）だけ。足すときは、本当に必要かを先に考える
+
+## 検索エンジンとクローラー
+
+- `public/robots.txt` は、OAI-SearchBot（ChatGPT の検索）・ChatGPT-User・Bingbot・Googlebot を名前で許可している。Cloudflare の「AI ボットのブロック」やマネージド robots.txt を有効にすると、これらが止められたり robots.txt が書き換えられたりするので、使わない
+- **IndexNow**: main へ push すると `.github/workflows/indexnow.yml` が、Cloudflare のデプロイが本番に出るのを `/build.txt` で待ち、出る前と中身が変わったページだけを `scripts/indexnow.mjs` で IndexNow に送る（Bing などがすぐ読みに来る）。全ページを送り直すときは `node scripts/indexnow.mjs`、ページを選ぶときは `node scripts/indexnow.mjs <URL> ...`
+- サイトマップには、検索に載せる・200 を返す・正規 URL のページだけを入れる（noindex・リダイレクト・404 は入れない）
+- Google は Search Console、Bing は Bing Webmaster Tools で、サイトマップとインデックスの様子を見る
 
 ## ほかの言語のページ
 
