@@ -66,8 +66,11 @@ if (args[0] === '--after') {
   if (!commit) throw new Error('--after にはコミットを渡す');
   // デプロイが先に終わっていたら、出る前の中身がわからないので、全ページを送る。
   let before = null;
-  if ((await deployedCommit()) !== commit) {
+  const previous = await deployedCommit();
+  if (previous !== commit) {
     before = await snapshot(await sitemapUrls());
+    // 出る前の中身を集めている間にデプロイが出ていたら、新しい中身が混ざっているかもしれないので、全ページを送る。
+    if ((await deployedCommit()) !== previous) before = null;
     const started = Date.now();
     while ((await deployedCommit()) !== commit) {
       if (Date.now() - started > waitLimitMs) throw new Error(`${commit} のデプロイが ${waitLimitMs / 60000} 分たっても本番に出ない`);
