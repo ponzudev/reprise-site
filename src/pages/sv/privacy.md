@@ -7,7 +7,7 @@ description: Integritetspolicy för Reprise. Ljud, transkriptioner och studielog
 
 # Integritetspolicy för Reprise
 
-Senast uppdaterad: 2026-12-12
+Senast uppdaterad: 2026-12-15
 
 ## Sammanfattning
 
@@ -34,7 +34,7 @@ Från ”Inställningar” → ”Feedback” kan du skicka felrapporter och ön
 
 För att förbättra appen skickas en gång per dag vilka funktioner du har använt och hur ofta. Du kan när som helst stänga av detta i ”Inställningar” → ”Skicka användningsdata”; när du stänger av det raderas också data på enheten som ännu inte har skickats.
 
-- **Det som skickas**: typer av åtgärder och hur många gånger de har utförts (till exempel import av material och varifrån det kom, uppdelning i meningar, ändring av uppspelningshastigheten, öppning av prenumerationsskärmen, vilken funktion som öppnade den och om du köpte), värdena för inställningar som du väljer, antalet studiematerial och bokmärken, din plantyp (gratis, gratis provperiod, månadsvis eller årsvis), app- och iOS-versionen, visningsspråket och studiespråket, App Store-landet, dagen då du installerade appen och ett slumpmässigt ID per installation
+- **Det som skickas**: typer av åtgärder och hur många gånger de har utförts (till exempel import av material och varifrån det kom, uppdelning i meningar, ändring av uppspelningshastigheten, öppning av prenumerationsskärmen, vilken funktion som öppnade den och om du köpte), hur länge appen var öppen (totalt per dag), värdena för inställningar som du väljer, antalet studiematerial och bokmärken, din plantyp (gratis, gratis provperiod, månadsvis eller årsvis), app- och iOS-versionen, visningsspråket och studiespråket, App Store-landet, dagen då du installerade appen och ett slumpmässigt ID per installation
 - **Det som aldrig skickas**: namn på studiematerial eller spår, meningarnas text, importerat ljud, din inspelade röst, transkriptioner, namn på podcastprogram, söktermer eller URL:er, studieloggar (studietid och antal uppspelade meningar), din e-postadress, ditt namn eller ditt Apple‑ID och betalningsuppgifter
 - Det slumpmässiga ID:t per installation används bara för att räkna enheter och för att koppla ihop posterna från samma installation, så att vi ser hur långt man kommer efter att ha börjat använda appen. Det är inte kopplat till ditt Apple‑ID och ändras när du raderar appen
 - Användningsdata lagras i Apples CloudKit. Den skickas bara när du är inloggad på iCloud, och utvecklaren får bara ett anonymt användar-ID som Apple tilldelar tillsammans med uppgifterna ovan. Data som inte kunde skickas sparas på enheten i högst 14 dagar och raderas sedan

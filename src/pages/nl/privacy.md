@@ -7,7 +7,7 @@ description: Privacybeleid van Reprise. Je audio, transcripties en leerlogboek b
 
 # Privacybeleid van Reprise
 
-Laatst bijgewerkt: 2026-12-12
+Laatst bijgewerkt: 2026-12-15
 
 ## Samenvatting
 
@@ -34,7 +34,7 @@ Via “Instellingen” → “Feedback” kun je fouten en wensen naar de ontwik
 
 Om de app te verbeteren, verstuurt de app één keer per dag welke functies je hebt gebruikt en hoe vaak. Je kunt dit op elk moment uitzetten via “Instellingen” → “Gebruiksgegevens versturen”; als je het uitzet, worden ook de gegevens op het apparaat gewist die nog niet zijn verstuurd.
 
-- **Wat wordt verstuurd**: soorten handelingen en hoe vaak ze voorkomen (bijvoorbeeld: materiaal importeren en waar het vandaan komt, zinnen opdelen, de afspeelsnelheid wijzigen, het abonnementsscherm openen, via welke functie het werd geopend en of je iets hebt gekocht), de waarden van instellingen die je kiest, het aantal materialen en bladwijzers, je soort abonnement (gratis, gratis proefperiode, maandelijks of jaarlijks), de versie van de app en de iOS-versie, de weergavetaal en de taal die je leert, het land van de App Store, de dag waarop je de app hebt geïnstalleerd en een willekeurige ID per installatie
+- **Wat wordt verstuurd**: soorten handelingen en hoe vaak ze voorkomen (bijvoorbeeld: materiaal importeren en waar het vandaan komt, zinnen opdelen, de afspeelsnelheid wijzigen, het abonnementsscherm openen, via welke functie het werd geopend en of je iets hebt gekocht), hoe lang de app open was (totaal per dag), de waarden van instellingen die je kiest, het aantal materialen en bladwijzers, je soort abonnement (gratis, gratis proefperiode, maandelijks of jaarlijks), de versie van de app en de iOS-versie, de weergavetaal en de taal die je leert, het land van de App Store, de dag waarop je de app hebt geïnstalleerd en een willekeurige ID per installatie
 - **Wat nooit wordt verstuurd**: namen van materialen of tracks, de tekst van zinnen, geïmporteerde audio, je opgenomen stem, transcripties, namen van podcastprogramma's, zoektermen of URL's, het leerlogboek (leertijd en aantal afgespeelde zinnen), je e-mailadres, naam of Apple ID, en betaalgegevens
 - De willekeurige ID per installatie wordt alleen gebruikt om apparaten te tellen en om de gegevens van dezelfde installatie aan elkaar te koppelen, zodat we zien hoe ver mensen komen nadat ze de app zijn gaan gebruiken. Deze is niet gekoppeld aan je Apple ID en verandert als je de app verwijdert
 - Gebruiksgegevens worden bewaard in CloudKit van Apple. Ze worden alleen verstuurd als je bij iCloud bent ingelogd, en de ontwikkelaar ontvangt naast de bovenstaande gegevens alleen een anonieme gebruikers-ID die Apple toekent. Gegevens die niet konden worden verstuurd, blijven maximaal 14 dagen op het apparaat en worden daarna gewist
