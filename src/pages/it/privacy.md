@@ -7,7 +7,7 @@ description: Informativa sulla privacy di Reprise. Audio, trascrizioni e registr
 
 # Informativa sulla privacy di Reprise
 
-Ultimo aggiornamento: 2026-12-12
+Ultimo aggiornamento: 2026-12-15
 
 ## In sintesi
 
@@ -34,7 +34,7 @@ Da “Impostazioni” → “Feedback” puoi inviare allo sviluppatore segnalaz
 
 Per migliorare l'app, una volta al giorno vengono inviate le funzioni che hai usato e con quale frequenza. Puoi disattivare l'invio in qualsiasi momento da “Impostazioni” → “Invia dati di utilizzo”; disattivandolo vengono eliminati anche i dati sul dispositivo non ancora inviati.
 
-- **Cosa viene inviato**: i tipi di azioni e il loro numero (ad esempio: importazione di materiali e loro provenienza, divisione in frasi, modifica della velocità di riproduzione, apertura della schermata dell'abbonamento, la funzione da cui è stata aperta e se hai effettuato un acquisto), i valori delle impostazioni che scegli, il numero di materiali e di frasi contrassegnate, il tipo di piano (gratuito, prova gratuita, mensile o annuale), le versioni dell'app e di iOS, la lingua di visualizzazione e la lingua di studio, il paese dell'App Store, il giorno in cui hai installato l'app e un ID casuale per installazione
+- **Cosa viene inviato**: i tipi di azioni e il loro numero (ad esempio: importazione di materiali e loro provenienza, divisione in frasi, modifica della velocità di riproduzione, apertura della schermata dell'abbonamento, la funzione da cui è stata aperta e se hai effettuato un acquisto), per quanto tempo l'app è rimasta aperta (totale giornaliero), i valori delle impostazioni che scegli, il numero di materiali e di frasi contrassegnate, il tipo di piano (gratuito, prova gratuita, mensile o annuale), le versioni dell'app e di iOS, la lingua di visualizzazione e la lingua di studio, il paese dell'App Store, il giorno in cui hai installato l'app e un ID casuale per installazione
 - **Cosa non viene mai inviato**: i nomi di materiali o tracce, il testo delle frasi, l'audio importato, la tua voce registrata, le trascrizioni, i nomi dei programmi podcast, i termini di ricerca o gli URL, il registro di studio (tempo di studio e frasi riprodotte), il tuo indirizzo email, il nome o l'ID Apple, e i dati di pagamento
 - L'ID casuale per installazione serve solo a contare i dispositivi e a collegare i record della stessa installazione, per vedere fin dove si arriva dopo aver iniziato a usare l'app. Non è collegato al tuo ID Apple e cambia quando elimini l'app
 - I dati di utilizzo vengono salvati in CloudKit di Apple. Vengono inviati solo quando hai effettuato l'accesso a iCloud, e lo sviluppatore riceve, insieme ai dati sopra indicati, solo un ID utente anonimo assegnato da Apple. I dati che non è stato possibile inviare restano sul dispositivo per un massimo di 14 giorni e poi vengono eliminati

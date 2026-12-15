@@ -5,7 +5,7 @@ description: Reprise（リプライズ）のプライバシーポリシー。音
 ---
 # Reprise（リプライズ）プライバシーポリシー
 
-最終更新日: 2026-12-12
+最終更新日: 2026-12-15
 
 ## 要約
 
@@ -32,7 +32,7 @@ Reprise（リプライズ）が受け取るのは、利用者が自分で送る�
 
 アプリをよりよくするため、どの機能をどれくらい使ったかを、1 日に 1 回まとめて開発者へ送ります。「設定」→「利用状況を送る」でいつでもオフにでき、オフにすると、まだ送っていない記録も端末から消します。
 
-- **送るもの**: 操作の種類と回数（例: 教材を取り込んだ・どこから取り込んだか、文を分割した、再生の速度を変えた、購入画面を開いた・どの機能から開いたか・購入したか）、選んだ設定の値、教材とブックマークの数、プランの種類（無料・無料体験・月額・年額）、アプリと iOS のバージョン、表示の言語と学習する言語、App Store の国、インストールした日、インストールごとのランダムな ID
+- **送るもの**: 操作の種類と回数（例: 教材を取り込んだ・どこから取り込んだか、文を分割した、再生の速度を変えた、購入画面を開いた・どの機能から開いたか・購入したか）、アプリを開いていた時間（1 日の合計）、選んだ設定の値、教材とブックマークの数、プランの種類（無料・無料体験・月額・年額）、アプリと iOS のバージョン、表示の言語と学習する言語、App Store の国、インストールした日、インストールごとのランダムな ID
 - **送らないもの**: 教材やトラックの名前、文の本文、取り込んだ音声、録音した声、文字起こし、Podcast の番組名・検索語・URL、学習記録（学習時間・再生した文の数）、メールアドレス・名前・Apple ID、支払いの情報
 - インストールごとのランダムな ID は、端末の数を数えることと、同じインストールの記録をつなげて、使い始めてからどこまで進んだかを見ることだけに使います。Apple ID とは結び付かず、アプリを削除すると変わります
 - 受け皿には Apple の CloudKit を使います。送るのは iCloud にサインインしているときだけで、開発者が受け取るのは Apple が付ける匿名の利用者 ID と上の内容だけです。送れなかった記録は端末に 14 日まで残し、それより古いものは消します
@@ -129,7 +129,7 @@ reprise.app.support@gmail.com
 
 # Reprise Privacy Policy
 
-Last updated: 2026-12-12
+Last updated: 2026-12-15
 
 ## Summary
 
@@ -156,7 +156,7 @@ You can send bug reports and requests from Settings → Feedback, and read repli
 
 To improve the app, it sends once a day which features you used and how often. You can turn this off at any time in Settings → Share Usage Data; turning it off also deletes data on the device that hasn't been sent yet.
 
-- **What is sent**: types of actions and their counts (for example: importing material and where it came from, splitting sentences, changing the playback speed, opening the subscription screen, which feature opened it, and whether you purchased), the values of settings you choose, the number of study materials and bookmarks, your plan type (free, free trial, monthly or yearly), the app and iOS versions, the display and learning languages, the App Store country, the day you installed the app, and a random per-install ID
+- **What is sent**: types of actions and their counts (for example: importing material and where it came from, splitting sentences, changing the playback speed, opening the subscription screen, which feature opened it, and whether you purchased), how long the app was open (total per day), the values of settings you choose, the number of study materials and bookmarks, your plan type (free, free trial, monthly or yearly), the app and iOS versions, the display and learning languages, the App Store country, the day you installed the app, and a random per-install ID
 - **What is never sent**: names of study materials or tracks, sentence text, imported audio, your recorded voice, transcripts, podcast show names, search terms or URLs, study records (study time and sentences played), your email address, name or Apple ID, and payment information
 - The random per-install ID is used only to count devices and to connect the records from the same install, so we can see how far people get after they start using the app. It is not linked to your Apple ID and changes when you delete the app
 - Usage data is stored with Apple's CloudKit. It is sent only while you are signed in to iCloud, and the developer receives only an anonymous user ID assigned by Apple together with the data above. Data that could not be sent is kept on the device for up to 14 days and then deleted

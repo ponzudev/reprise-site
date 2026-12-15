@@ -7,7 +7,7 @@ description: Política de privacidad de Reprise. El audio, las transcripciones y
 
 # Política de privacidad de Reprise
 
-Última actualización: 2026-12-12
+Última actualización: 2026-12-15
 
 ## Resumen
 
@@ -34,7 +34,7 @@ Desde Ajustes → «Comentarios» puedes enviar al desarrollador informes de err
 
 Para mejorar la app, una vez al día se envía qué funciones has usado y con qué frecuencia. Puedes desactivarlo en cualquier momento en Ajustes → «Enviar datos de uso»; al desactivarlo también se borran los datos del dispositivo que aún no se hayan enviado.
 
-- **Qué se envía**: los tipos de acciones y cuántas veces se realizan (por ejemplo: importar material y su procedencia, dividir en frases, cambiar la velocidad de reproducción, abrir la pantalla de suscripción, qué función la abrió y si compraste), los valores de los ajustes que eliges, el número de materiales y de marcadores, tu tipo de plan (gratuito, prueba gratuita, mensual o anual), las versiones de la app y de iOS, los idiomas de la interfaz y de aprendizaje, el país del App Store, el día en que instalaste la app y un identificador aleatorio por instalación
+- **Qué se envía**: los tipos de acciones y cuántas veces se realizan (por ejemplo: importar material y su procedencia, dividir en frases, cambiar la velocidad de reproducción, abrir la pantalla de suscripción, qué función la abrió y si compraste), cuánto tiempo estuvo abierta la app (total por día), los valores de los ajustes que eliges, el número de materiales y de marcadores, tu tipo de plan (gratuito, prueba gratuita, mensual o anual), las versiones de la app y de iOS, los idiomas de la interfaz y de aprendizaje, el país del App Store, el día en que instalaste la app y un identificador aleatorio por instalación
 - **Qué nunca se envía**: los nombres de materiales o pistas, el texto de las frases, el audio importado, tu voz grabada, las transcripciones, los nombres de programas de podcasts, los términos de búsqueda o las URL, el registro de estudio (tiempo de estudio y frases reproducidas), tu dirección de correo electrónico, tu nombre o tu Apple ID, ni la información de pago
 - El identificador aleatorio por instalación se usa solo para contar dispositivos y para unir los registros de una misma instalación, de modo que podamos ver hasta dónde se llega después de empezar a usar la app. No está vinculado a tu Apple ID y cambia si eliminas la app
 - Los datos de uso se guardan en CloudKit de Apple. Solo se envían mientras tienes la sesión iniciada en iCloud, y el desarrollador solo recibe, junto con los datos anteriores, un identificador de usuario anónimo asignado por Apple. Los datos que no se han podido enviar se conservan en el dispositivo hasta 14 días y después se borran
