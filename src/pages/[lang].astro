@@ -26,12 +26,14 @@ const privacyUrl = `${language.path}/privacy`;
 // 利用規約（Apple の標準 EULA）は英語だけ。添える「（英語）」のかっこは、韓国語・中国語は全角、ほかは半角。
 const english = lang === 'en' ? '' : ['ko', 'zh-hans', 'zh-hant'].includes(lang) ? `（${t.footer.englishOnly}）` : ` (${t.footer.englishOnly})`;
 const requirement = `${t.device} · ${text.requirement}`;
+// <title> は、その言語の App Store の名前とサブタイトル（ストアの文面を流し直すと、名前を変えたときも付いてくる）。
+const title = `${text.name} | ${text.subtitle}`;
 
 const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'MobileApplication',
-    name: 'Reprise: Repeating Player',
+    name: text.name,
     alternateName: 'Reprise',
     description: text.promotionalText,
     url: canonical(language.path),
@@ -54,7 +56,7 @@ const file = (id: string) => `${order.indexOf(id) + 1}-${id}`;
 <!doctype html>
 <html lang={language.tag}>
 <head>
-<Head title={t.title} description={text.promotionalText} ogTitle={`Reprise — ${text.subtitle}`} jsonLd={jsonLd} lang={lang} alternates={alternates} />
+<Head title={title} description={text.promotionalText} ogTitle={`Reprise — ${text.subtitle}`} jsonLd={jsonLd} lang={lang} alternates={alternates} />
 <meta name="theme-color" content="#ffffff">
 </head>
 <body>

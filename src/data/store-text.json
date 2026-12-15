@@ -1,5 +1,6 @@
 {
   "en": {
+    "name": "Reprise: Language Shadowing",
     "subtitle": "Listen & Repeat Each Sentence",
     "promotionalText": "Tap to replay the sentence you missed. Reprise splits audio into sentences on your device, with speed control, loops and pauses for shadowing. No account needed.",
     "intro": "Missed a sentence? Hear it again. Then say it yourself. Reprise is a language-learning player for repeating and shadowing with the audio courses and podcasts you already use. It splits imported audio into sentences automatically, so even in the middle of a long conversation you just tap the sentence you want and replay that one, as many times as you like. No scrubbing.",
@@ -33,7 +34,7 @@
         "title": "Sentence splitting and languages",
         "items": [
           "On-device speech recognition transcribes the audio and splits it along natural phrase boundaries. Want to join two sentences or break up a long one? Just touch and hold.",
-          "Speech recognition supports 7 languages: English, Chinese, Korean, French, German, Spanish and Japanese. For English, choose US, UK or Australian. The app comes in 14 display languages, including regional variants, and the audio tutorial plays in the language you choose."
+          "Speech recognition supports 7 languages: English, Chinese, Korean, French, German, Spanish and Japanese. For English, choose US, UK or Australian. The app comes in 15 display languages, including regional variants, and the audio tutorial plays in the language you choose."
         ]
       },
       {
@@ -55,6 +56,7 @@
     "requirement": "iOS 26 or later"
   },
   "ko": {
+    "name": "Reprise: 쉐도잉 & 리피팅",
     "subtitle": "외국어 음성을 한 문장씩 집중 반복 연습",
     "promotionalText": "놓친 문장도 탭 한 번이면 다시 들을 수 있어요. 기기 안에서 음성을 문장 단위로 자동 분할하고, 속도 조절·반복·쉐도잉용 포즈까지 어학 연습에 필요한 기능을 모두 갖췄어요. 계정 등록도 필요 없어요.",
     "intro": "놓친 한 문장을 다시 한번. 이번에는 내 목소리로. Reprise(리프라이즈)는 갖고 있는 어학 교재나 팟캐스트로 리피팅과 쉐도잉을 할 수 있는 어학 플레이어예요. 가져온 음성을 문장 단위로 자동으로 나눠 주기 때문에, 긴 대화 중간이라도 연습하고 싶은 문장을 탭하면 그 부분만 몇 번이고 다시 들을 수 있어요.",
@@ -88,7 +90,7 @@
         "title": "문장 구분과 지원 언어",
         "items": [
           "기기 내 음성 인식으로 받아쓰고, 말의 덩어리에 맞춰 음성을 나눠요. 앞뒤 문장을 합치거나 긴 문장을 짧게 나누고 싶을 때는 길게 눌러 조정할 수 있어요.",
-          "음성 인식은 영어・중국어・한국어・프랑스어・독일어・스페인어・일본어 7개 언어를 지원해요. 영어는 미국・영국・호주 중에서 고를 수 있어요. 화면 표시 언어는 지역별 설정을 포함해 14가지. 음성 튜토리얼도 고른 언어로 들을 수 있어요."
+          "음성 인식은 영어・중국어・한국어・프랑스어・독일어・스페인어・일본어 7개 언어를 지원해요. 영어는 미국・영국・호주 중에서 고를 수 있어요. 화면 표시 언어는 지역별 설정을 포함해 15가지. 음성 튜토리얼도 고른 언어로 들을 수 있어요."
         ]
       },
       {
@@ -110,6 +112,7 @@
     "requirement": "iOS 26 이상"
   },
   "zh-hans": {
+    "name": "Reprise: 复述与影子跟读",
     "subtitle": "外语音频逐句精听，反复练到听懂为止",
     "promotionalText": "没听清的句子，轻点一下就能重听。Reprise 在设备上将音频自动切分成句子和短语，倍速、循环、影子跟读用的停顿一应俱全。无需注册账户。",
     "intro": "没听清的那一句，再来一遍。这一次，用你自己的声音。Reprise 是一款语言学习播放器，用你手头的教材音频或播客就能做复述和影子跟读练习。导入的音频会自动按句切分，即使在长对话中间，只要轻点想练的那一句，就能只把这一句反复重听。",
@@ -143,7 +146,7 @@
         "title": "断句与支持的语言",
         "items": [
           "通过设备端语音识别转写文字，并按意群切分音频。想把前后两句合并，或把长句拆短时，长按即可调整。",
-          "语音识别支持英语、中文（普通话，以简体字转写）、韩语、法语、德语、西班牙语、日语共 7 种语言，英语可选美国、英国、澳大利亚。界面语言含地区设置共 14 种，语音教程也能用所选语言收听。"
+          "语音识别支持英语、中文（普通话，以简体字转写）、韩语、法语、德语、西班牙语、日语共 7 种语言，英语可选美国、英国、澳大利亚。界面语言含地区设置共 15 种，语音教程也能用所选语言收听。"
         ]
       },
       {
@@ -165,6 +168,7 @@
     "requirement": "iOS 26 或更高版本"
   },
   "zh-hant": {
+    "name": "Reprise: 複述與影子跟讀",
     "subtitle": "外語音訊逐句精聽，反覆練到聽懂為止",
     "promotionalText": "沒聽清楚的句子，點一下就能重聽。Reprise 在裝置上將音訊自動切分成句子和片語，倍速、循環、影子跟讀用的停頓一應俱全。不需註冊帳號。",
     "intro": "沒聽清楚的那一句，再來一次。這一次，用你自己的聲音。Reprise 是一款語言學習播放器，用手邊的教材音訊或 Podcast 就能做複述和影子跟讀練習。匯入的音訊會自動逐句切分，即使在長篇對話中間，只要點一下想練的那一句，就能只把這一句反覆重聽。",
@@ -198,7 +202,7 @@
         "title": "斷句與支援的語言",
         "items": [
           "透過裝置上的語音辨識轉錄文字，並依意群切分音訊。想把前後兩句合併，或把長句拆短時，長按即可調整。",
-          "語音辨識支援英文、中文（普通話，以簡體字轉錄）、韓文、法文、德文、西班牙文、日文共 7 種語言，英文可選美國、英國、澳洲。介面語言含地區設定共 14 種，語音教學也能用所選語言收聽。"
+          "語音辨識支援英文、中文（普通話，以簡體字轉錄）、韓文、法文、德文、西班牙文、日文共 7 種語言，英文可選美國、英國、澳洲。介面語言含地區設定共 15 種，語音教學也能用所選語言收聽。"
         ]
       },
       {
@@ -220,6 +224,7 @@
     "requirement": "iOS 26 或以上版本"
   },
   "es": {
+    "name": "Reprise: Repetir y shadowing",
     "subtitle": "Idiomas: repite frase a frase",
     "promotionalText": "Toca para volver a escuchar la frase que se te escapó. Reprise divide el audio en frases en tu dispositivo, con velocidad, bucles y pausas para shadowing. Sin cuenta.",
     "intro": "¿Esa frase que no has entendido? Escúchala otra vez. Y ahora, dila tú. Reprise es un reproductor de repetición y shadowing para tus propios materiales de idiomas y podcasts. Divide el audio en frases automáticamente: aunque estés en mitad de una conversación larga, toca la frase que quieras practicar y escúchala las veces que quieras, sin arrastrar la barra.",
@@ -251,7 +256,7 @@
         "title": "División en frases e idiomas",
         "items": [
           "El reconocimiento de voz del dispositivo transcribe el audio y lo divide por grupos de palabras. Para unir dos frases o partir una larga, mantenla pulsada.",
-          "Reconoce 7 idiomas: inglés (Estados Unidos, Reino Unido o Australia), chino, coreano, francés, alemán, español y japonés. La app está en 14 idiomas, con variantes regionales, y el tutorial con audio se escucha en el idioma que elijas."
+          "Reconoce 7 idiomas: inglés (Estados Unidos, Reino Unido o Australia), chino, coreano, francés, alemán, español y japonés. La app está en 15 idiomas, con variantes regionales, y el tutorial con audio se escucha en el idioma que elijas."
         ]
       },
       {
@@ -283,6 +288,7 @@
     "requirement": "iOS 26 o posterior"
   },
   "pt-br": {
+    "name": "Reprise: Repetição e shadowing",
     "subtitle": "Idiomas: repita frase a frase",
     "promotionalText": "Toque para ouvir de novo a frase que você perdeu. O Reprise divide o áudio em frases no seu aparelho, com velocidade, loop e pausas para shadowing. Sem precisar de conta.",
     "intro": "Aquela frase que você não entendeu? Ouça de novo. E agora, fale você. O Reprise é um player de repetição e shadowing para os seus próprios materiais de idiomas e podcasts. Ele divide o áudio em frases automaticamente: mesmo no meio de uma conversa longa, toque na frase que quer praticar e ouça quantas vezes quiser, sem arrastar a barra.",
@@ -314,7 +320,7 @@
         "title": "Divisão em frases e idiomas",
         "items": [
           "O reconhecimento de fala do aparelho transcreve o áudio e o divide em blocos de sentido. Para juntar duas frases ou dividir uma frase longa, toque e segure.",
-          "Reconhece 7 idiomas: inglês (Estados Unidos, Reino Unido ou Austrália), chinês, coreano, francês, alemão, espanhol e japonês. O app está em 14 idiomas, com variantes regionais, e o tutorial em áudio é narrado no idioma que você escolher."
+          "Reconhece 7 idiomas: inglês (Estados Unidos, Reino Unido ou Austrália), chinês, coreano, francês, alemão, espanhol e japonês. O app está em 15 idiomas, com variantes regionais, e o tutorial em áudio é narrado no idioma que você escolher."
         ]
       },
       {
@@ -346,6 +352,7 @@
     "requirement": "iOS 26 ou posterior"
   },
   "pt-pt": {
+    "name": "Reprise: Repetição e shadowing",
     "subtitle": "Línguas: repita frase a frase",
     "promotionalText": "Toque para voltar a ouvir a frase que não percebeu. O Reprise divide o áudio em frases no seu dispositivo, com velocidade, ciclos e pausas para shadowing. Sem conta.",
     "intro": "Aquela frase que não percebeu? Ouça-a outra vez. E agora, diga-a você. O Reprise é um leitor de repetição e shadowing para os seus próprios materiais de línguas e podcasts. Divide o áudio em frases automaticamente: mesmo a meio de uma conversa longa, toque na frase que quer praticar e ouça-a as vezes que quiser, sem arrastar a barra.",
@@ -377,7 +384,7 @@
         "title": "Divisão em frases e línguas",
         "items": [
           "O reconhecimento de voz do dispositivo transcreve o áudio e divide-o em blocos de sentido. Para juntar duas frases ou dividir uma frase longa, mantenha-a premida.",
-          "Reconhece 7 línguas: inglês (Estados Unidos, Reino Unido ou Austrália), chinês, coreano, francês, alemão, espanhol e japonês. A app está em 14 línguas, com variantes regionais, e o tutorial em áudio é narrado na língua que escolher."
+          "Reconhece 7 línguas: inglês (Estados Unidos, Reino Unido ou Austrália), chinês, coreano, francês, alemão, espanhol e japonês. A app está em 15 línguas, com variantes regionais, e o tutorial em áudio é narrado na língua que escolher."
         ]
       },
       {
@@ -409,6 +416,7 @@
     "requirement": "iOS 26 ou posterior"
   },
   "fr": {
+    "name": "Reprise: Répéter & Shadowing",
     "subtitle": "Audio en VO, phrase par phrase",
     "promotionalText": "Touchez la phrase manquée pour la réécouter. Reprise découpe l’audio en phrases sur votre appareil : vitesse, boucles et pauses pour le shadowing. Sans compte.",
     "intro": "La phrase qui vous a échappé, réécoutez-la. Puis redites-la avec votre propre voix. Reprise est un lecteur pour pratiquer la répétition et le shadowing avec vos manuels et podcasts. L’audio est découpé automatiquement en phrases : même au milieu d’une longue conversation, touchez la phrase à travailler et réécoutez-la à volonté, sans chercher dans la barre de lecture.",
@@ -444,7 +452,7 @@
         "items": [
           "La reconnaissance vocale sur l’appareil transcrit l’audio et le découpe selon le sens. Touchez longuement une phrase pour la fusionner ou la redécouper",
           "Reconnaissance en 7 langues : anglais, chinois, coréen, français, allemand, espagnol et japonais. Anglais au choix : États-Unis, Royaume-Uni ou Australie",
-          "14 langues d’affichage, variantes régionales comprises, et tutoriel audio dans votre langue"
+          "15 langues d’affichage, variantes régionales comprises, et tutoriel audio dans votre langue"
         ]
       },
       {
@@ -472,6 +480,7 @@
     "requirement": "iOS 26 ou version ultérieure"
   },
   "de": {
+    "name": "Reprise: Repeating & Shadowing",
     "subtitle": "Fremdsprachen satzweise üben",
     "promotionalText": "Tippe auf den verpassten Satz und hör ihn erneut. Reprise teilt Audio direkt auf dem Gerät in Sätze – mit Tempo, Schleifen und Pausen fürs Shadowing. Ohne Konto.",
     "intro": "Den Satz, den du nicht verstanden hast, noch einmal hören. Und dann mit deiner eigenen Stimme. Reprise ist ein Player fürs Nachsprechen und Shadowing mit deinen eigenen Lehrbuch-Audios und Podcasts. Er teilt Audio automatisch in Sätze: Tippe auch mitten in einem langen Gespräch auf den Satz, den du üben willst, und hör nur diesen – so oft du willst, ganz ohne Spulen.",
@@ -507,7 +516,7 @@
         "items": [
           "Die Spracherkennung auf dem Gerät transkribiert das Audio und teilt es nach Sinneinheiten. Halte einen Satz gedrückt, um ihn zu verbinden oder kürzer zu teilen",
           "Erkennung in 7 Sprachen: Englisch, Chinesisch, Koreanisch, Französisch, Deutsch, Spanisch und Japanisch. Englisch wahlweise USA, Großbritannien oder Australien",
-          "14 Anzeigesprachen inklusive regionaler Varianten, das Audio-Tutorial auch in deiner Sprache"
+          "15 Anzeigesprachen inklusive regionaler Varianten, das Audio-Tutorial auch in deiner Sprache"
         ]
       },
       {
@@ -535,6 +544,7 @@
     "requirement": "iOS 26 oder neuer"
   },
   "it": {
+    "name": "Reprise: Ripetere & Shadowing",
     "subtitle": "Lingue straniere frase a frase",
     "promotionalText": "Tocca la frase che ti è sfuggita e riascoltala. Reprise divide l’audio in frasi sul dispositivo, con velocità, loop e pause per lo shadowing. Nessun account richiesto.",
     "intro": "La frase che non hai capito, riascoltala. Poi ripetila con la tua voce. Reprise è un player per ripetizione e shadowing con i tuoi libri di testo e podcast. L’audio viene diviso automaticamente in frasi: anche nel mezzo di una lunga conversazione, tocca la frase da allenare e riascolta solo quella, tutte le volte che vuoi, senza usare la barra di avanzamento.",
@@ -570,7 +580,7 @@
         "items": [
           "Il riconoscimento vocale sul dispositivo trascrive l’audio e lo divide secondo il senso. Tieni premuta una frase per unirla o dividerla di nuovo",
           "Riconoscimento in 7 lingue: inglese, cinese, coreano, francese, tedesco, spagnolo e giapponese. Inglese a scelta: Stati Uniti, Regno Unito o Australia",
-          "14 lingue dell’app, varianti regionali incluse, e tutorial audio nella tua lingua"
+          "15 lingue dell’app, varianti regionali incluse, e tutorial audio nella tua lingua"
         ]
       },
       {
@@ -598,6 +608,7 @@
     "requirement": "iOS 26 o versioni successive"
   },
   "nl": {
+    "name": "Reprise: Nazeggen & Shadowing",
     "subtitle": "Talen zin voor zin oefenen",
     "promotionalText": "Tik en hoor de zin die je miste opnieuw. Reprise deelt audio op je toestel op in zinnen, met snelheid, loops en pauzes voor shadowing. Geen account nodig.",
     "intro": "De zin die je niet verstond, nog een keer. En nu met je eigen stem. Reprise is een speler om te oefenen met nazeggen en shadowing, met je eigen lesmateriaal en podcasts. Geïmporteerde audio wordt automatisch opgedeeld in zinnen. Zelfs midden in een lang gesprek tik je op de zin die je wilt oefenen en luister je alleen die opnieuw, zo vaak als je wilt – zonder te zoeken met de schuifbalk.",
@@ -633,7 +644,7 @@
         "items": [
           "Spraakherkenning op je toestel zet de audio om in tekst en deelt hem op volgens betekenisgroepen. Wil je zinnen samenvoegen of een lange zin korter maken, houd hem dan ingedrukt",
           "Spraakherkenning in 7 talen: Engels, Chinees, Koreaans, Frans, Duits, Spaans en Japans. Voor Engels kies je uit de VS, het VK of Australië",
-          "De app is beschikbaar in 14 weergavetalen (inclusief regionale varianten). Ook de audiotutorial hoor je in je eigen taal"
+          "De app is beschikbaar in 15 weergavetalen (inclusief regionale varianten). Ook de audiotutorial hoor je in je eigen taal"
         ]
       },
       {
@@ -661,6 +672,7 @@
     "requirement": "iOS 26 of later"
   },
   "sv": {
+    "name": "Reprise: Repetera & Shadowing",
     "subtitle": "Öva språk mening för mening",
     "promotionalText": "Tryck och hör meningen du missade igen. Reprise delar upp ljud i meningar på din enhet, med hastighet, loopar och pauser för shadowing. Inget konto behövs.",
     "intro": "Meningen du inte uppfattade – lyssna en gång till. Och säg den sedan med din egen röst. Reprise är en spelare för att öva upprepning och shadowing med ditt eget kursmaterial och dina poddar. Importerat ljud delas automatiskt upp i meningar. Även mitt i ett långt samtal trycker du bara på meningen du vill öva och lyssnar på just den så många gånger du vill – utan att leta med tidslinjen.",
@@ -696,7 +708,7 @@
         "items": [
           "Taligenkänningen på enheten skriver ut ljudet och delar upp det efter betydelsegrupper. Vill du slå ihop meningar eller korta en lång mening håller du ned den",
           "Taligenkänning på 7 språk: engelska, kinesiska, koreanska, franska, tyska, spanska och japanska. För engelska väljer du mellan USA, Storbritannien och Australien",
-          "Appen finns på 14 visningsspråk (inklusive regionala varianter). Även ljudguiden hör du på ditt språk"
+          "Appen finns på 15 visningsspråk (inklusive regionala varianter). Även ljudguiden hör du på ditt språk"
         ]
       },
       {
@@ -725,6 +737,7 @@
     "requirement": "iOS 26 eller senare"
   },
   "ru": {
+    "name": "Reprise: повторение и шэдоуинг",
     "subtitle": "Язык на слух: фраза за фразой",
     "promotionalText": "Коснитесь — и пропущенное предложение прозвучит снова. Reprise делит аудио на предложения прямо на устройстве: скорость, повтор и паузы для шэдоуинга. Без аккаунта.",
     "intro": "Не расслышали фразу? Послушайте её ещё раз — а потом скажите сами. Reprise — плеер для повторения и шэдоуинга на ваших учебных аудио и подкастах. Аудио автоматически делится на предложения: даже посреди длинного диалога коснитесь нужного — и слушайте только его сколько угодно раз.",
@@ -758,7 +771,7 @@
         "title": "Деление на предложения и языки",
         "items": [
           "Распознавание речи на устройстве расшифровывает аудио и делит его по смысловым группам. Объединить соседние предложения или разбить длинное можно, удерживая предложение.",
-          "Распознавание речи поддерживает 7 языков: английский, китайский, корейский, французский, немецкий, испанский и японский. Для английского можно выбрать вариант США, Великобритании или Австралии. Интерфейс — на 14 языках с учётом региональных вариантов, озвученное обучение — на выбранном языке."
+          "Распознавание речи поддерживает 7 языков: английский, китайский, корейский, французский, немецкий, испанский и японский. Для английского можно выбрать вариант США, Великобритании или Австралии. Интерфейс — на 15 языках с учётом региональных вариантов, озвученное обучение — на выбранном языке."
         ]
       },
       {

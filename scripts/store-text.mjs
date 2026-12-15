@@ -3,7 +3,8 @@
 //
 //   node scripts/store-text.mjs <ShadowPlayer の store フォルダ>
 //
-// ストアの文面（store/metadata/<ロケール>/）をそのまま使うので、ストアの文面を変えたらこれを流し直す。訳はここでは作らない。
+// ストアの文面（store/metadata/<ロケール>/ の名前・サブタイトル・プロモーション用テキスト・説明文）をそのまま使うので、
+// ストアの文面を変えたらこれを流し直す。訳はここでは作らない。
 // スクリーンショットの見出し（スライドの題と説明）は、アプリ側の 7 枚の型（store/screenshots/captions.json）が
 // 4 枚の型に替わって無くなったので、サイトの src/data/slides.json に持つ（ここでは取り込まない）。
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -82,6 +83,8 @@ const out = {};
 for (const [lang, locale] of Object.entries(languages)) {
   const page = toPage(lang, parseDescription(read('metadata', locale, 'description.txt')));
   out[lang] = {
+    // 名前とサブタイトルは、ページの <title>（「名前 | サブタイトル」）と構造化データのアプリ名にも使う
+    name: read('metadata', locale, 'name.txt'),
     subtitle: read('metadata', locale, 'subtitle.txt'),
     promotionalText: read('metadata', locale, 'promotional_text.txt'),
     ...page,
