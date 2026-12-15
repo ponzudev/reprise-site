@@ -49,9 +49,9 @@ export const languages: Record<'ja' | Lang, Language> = {
 
 export const langs = Object.keys(storeText) as Lang[];
 
+// <title> と構造化データのアプリ名は、ここに置かず App Store の名前とサブタイトル（store-text.json）から作る
+// （[lang].astro）。ストアの名前を変えたあと、古い名前がここに残らないようにするため。
 interface Strings {
-  /** <title>。 */
-  title: string;
   /** 最初の画面の見出し（2 行）。 */
   headline: [string, string];
   skip: string;
@@ -74,7 +74,6 @@ interface Strings {
 export const strings: Record<Lang, Strings> = {
   en: {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing and repeating, sentence by sentence',
     headline: ['One sentence at a time,', 'until you can say it.'],
     skip: 'Skip to content',
     nav: { screens: 'Screens', features: 'Features', pricing: 'Pricing' },
@@ -90,7 +89,6 @@ export const strings: Record<Lang, Strings> = {
   },
   ko: {
     badgeWidth: 130,
-    title: 'Reprise: Repeating Player | 한 문장씩 연습하는 쉐도잉·리피팅 플레이어',
     headline: ['그 한 문장을,', '말할 수 있을 때까지.'],
     skip: '본문으로 건너뛰기',
     nav: { screens: '화면', features: '기능', pricing: '요금' },
@@ -106,7 +104,6 @@ export const strings: Record<Lang, Strings> = {
   },
   'zh-hans': {
     badgeWidth: 109,
-    title: 'Reprise: Repeating Player | 逐句练习的影子跟读·复述播放器',
     headline: ['这一句，', '练到说得出口。'],
     skip: '跳到正文',
     nav: { screens: '界面', features: '功能', pricing: '价格' },
@@ -122,7 +119,6 @@ export const strings: Record<Lang, Strings> = {
   },
   'zh-hant': {
     badgeWidth: 109,
-    title: 'Reprise: Repeating Player | 逐句練習的影子跟讀・複述播放器',
     headline: ['這一句，', '練到說得出口。'],
     skip: '跳到內文',
     nav: { screens: '畫面', features: '功能', pricing: '價格' },
@@ -138,7 +134,6 @@ export const strings: Record<Lang, Strings> = {
   },
   es: {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing y repetición, frase a frase',
     headline: ['Frase a frase,', 'hasta que puedas decirla.'],
     skip: 'Saltar al contenido',
     nav: { screens: 'Pantallas', features: 'Funciones', pricing: 'Precios' },
@@ -154,7 +149,6 @@ export const strings: Record<Lang, Strings> = {
   },
   'pt-br': {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing e repetição, frase por frase',
     headline: ['Frase por frase,', 'até você conseguir dizer.'],
     skip: 'Pular para o conteúdo',
     nav: { screens: 'Telas', features: 'Recursos', pricing: 'Preços' },
@@ -170,7 +164,6 @@ export const strings: Record<Lang, Strings> = {
   },
   'pt-pt': {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing e repetição, frase a frase',
     headline: ['Frase a frase,', 'até a conseguir dizer.'],
     skip: 'Saltar para o conteúdo',
     nav: { screens: 'Ecrãs', features: 'Funcionalidades', pricing: 'Preços' },
@@ -186,7 +179,6 @@ export const strings: Record<Lang, Strings> = {
   },
   fr: {
     badgeWidth: 127,
-    title: 'Reprise: Repeating Player | Shadowing et répétition, phrase par phrase',
     headline: ['Une phrase à la fois,', 'jusqu’à savoir la dire.'],
     skip: 'Aller au contenu',
     nav: { screens: 'Écrans', features: 'Fonctions', pricing: 'Tarifs' },
@@ -202,7 +194,6 @@ export const strings: Record<Lang, Strings> = {
   },
   de: {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing und Nachsprechen, Satz für Satz',
     headline: ['Satz für Satz,', 'bis du ihn sagen kannst.'],
     skip: 'Zum Inhalt springen',
     nav: { screens: 'Einblicke', features: 'Funktionen', pricing: 'Preise' },
@@ -218,7 +209,6 @@ export const strings: Record<Lang, Strings> = {
   },
   it: {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing e ripetizione, una frase alla volta',
     headline: ['Una frase alla volta,', 'finché non riesci a dirla.'],
     skip: 'Vai al contenuto',
     nav: { screens: 'Schermate', features: 'Funzioni', pricing: 'Prezzi' },
@@ -234,7 +224,6 @@ export const strings: Record<Lang, Strings> = {
   },
   nl: {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing en nazeggen, zin voor zin',
     headline: ['Zin voor zin,', 'tot je hem kunt zeggen.'],
     skip: 'Naar de inhoud',
     nav: { screens: 'Schermen', features: 'Functies', pricing: 'Prijzen' },
@@ -250,7 +239,6 @@ export const strings: Record<Lang, Strings> = {
   },
   sv: {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Shadowing och upprepning, mening för mening',
     headline: ['En mening i taget,', 'tills du kan säga den.'],
     skip: 'Hoppa till innehållet',
     nav: { screens: 'Skärmar', features: 'Funktioner', pricing: 'Priser' },
@@ -266,7 +254,6 @@ export const strings: Record<Lang, Strings> = {
   },
   ru: {
     badgeWidth: 120,
-    title: 'Reprise: Repeating Player | Шэдоуинг и повторение, предложение за предложением',
     headline: ['Фраза за фразой,', 'пока не получится.'],
     skip: 'Перейти к содержимому',
     nav: { screens: 'Экраны', features: 'Функции', pricing: 'Цены' },

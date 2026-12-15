@@ -33,7 +33,7 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 
 アプリは 14 の言語、App Store の文面は 18 ロケールに対応している。サイトのトップページは、アプリと同じ 14 の言語にある（日本語のほか、英語・韓国語・中国語（簡体字・繁体字）・スペイン語・ポルトガル語（ブラジル・ポルトガル）・フランス語・ドイツ語・イタリア語・オランダ語・スウェーデン語・ロシア語）。
 
-- **紹介文は App Store の文面をそのまま使う。** `src/data/store-text.json` は、アプリ側リポジトリ（`ponzudev/ShadowPlayer`）の `store/metadata/<ロケール>/`（サブタイトル・プロモーション用テキスト・説明文）と `store/screenshots/captions.json`（スクリーンショットの見出し）から `node scripts/store-text.mjs <ShadowPlayer の store フォルダ>` で作る。ストアの文面を変えたら流し直す（訳をこちらで書き直さない）
+- **紹介文は App Store の文面をそのまま使う。** `src/data/store-text.json` は、アプリ側リポジトリ（`ponzudev/ShadowPlayer`）の `store/metadata/<ロケール>/`（名前・サブタイトル・プロモーション用テキスト・説明文）から `node scripts/store-text.mjs <ShadowPlayer の store フォルダ>` で作る。ストアの文面を変えたら流し直す（訳をこちらで書き直さない）。各言語のトップページの `<title>` は「ストアの名前 | サブタイトル」、構造化データのアプリ名はストアの名前なので、名前を変えたときも流し直すだけでよい（日本語のトップの `<title>` は `src/pages/index.astro` に手で書いている）。スクリーンショットの題と説明は `src/data/slides.json`
 - **画面は App Store と同じ紹介画像**（`public/assets/store/<言語>-1-split.webp` 〜 `7-privacy.webp` と高精細版 `@2x`。幅 660 と 1320）。App Store に出ている画像を取り込んだもので、ストアの画像を変えたら同じ名前で置き換える
 - **枠の言葉**（見出し・ボタン・案内）と、言語ごとの URL・App Store の国は `src/data/i18n.ts`。App Store のバッジは `public/assets/app-store-badge-<言語>.svg`（出どころは `docs/app-store-badge.md`）
 - **言語を足すとき**: `scripts/store-text.mjs` の `languages` と `src/data/i18n.ts` の `Lang`・`languages`・`strings` に足し、バッジ・紹介画像・QR コードを置く。`/s`（`src/pages/s.astro`）の言語の振り分けにも足す。ページ・サイトマップ・言語の切り替え・hreflang には自動で入る
