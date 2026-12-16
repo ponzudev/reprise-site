@@ -10,7 +10,7 @@ description: Assistance pour Reprise. Importer de l'audio, que vérifier quand l
 Reprise est un lecteur audio pour apprendre les langues qui découpe vos audios en phrases, pour les réécouter et les répéter une à une.
 Tout fonctionne sur votre appareil, sans création de compte.
 
-Les noms des boutons et des menus cités sur cette page sont ceux que l'app affiche en français. Reprise est disponible en 14 langues d'affichage (Réglages → Affichage).
+Les noms des boutons et des menus cités sur cette page sont ceux que l'app affiche en français. Reprise est disponible en 15 langues d'affichage (Réglages → Affichage).
 
 ## Contact
 

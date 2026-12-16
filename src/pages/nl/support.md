@@ -10,7 +10,7 @@ description: Ondersteuning voor Reprise. Audio importeren, wat je controleert al
 Reprise is een taalspeler die lesaudio in zinnen opdeelt, zodat je elke zin zo vaak kunt herhalen als je wilt.
 Alles werkt op je eigen apparaat en je hebt geen account nodig.
 
-De namen van knoppen en menu's op deze pagina zijn de namen die de app in het Nederlands toont. Reprise is beschikbaar in 14 weergavetalen (Instellingen → Weergave).
+De namen van knoppen en menu's op deze pagina zijn de namen die de app in het Nederlands toont. Reprise is beschikbaar in 15 weergavetalen (Instellingen → Weergave).
 
 ## Contact
 

@@ -10,7 +10,7 @@ description: Support för Reprise. Så importerar du ljud, vad du kan kontroller
 Reprise är en språkspelare som delar upp ljudmaterial i meningar så att du kan lyssna på dem om och om igen.
 Allt körs på enheten, och du behöver inget konto.
 
-Namnen på knappar och menyer på den här sidan är de som appen visar på svenska. Reprise finns på 14 visningsspråk (Inställningar → Visning).
+Namnen på knappar och menyer på den här sidan är de som appen visar på svenska. Reprise finns på 15 visningsspråk (Inställningar → Visning).
 
 ## Kontakt
 

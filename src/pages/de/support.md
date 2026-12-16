@@ -10,7 +10,7 @@ description: "Support für Reprise: Audio importieren, was du prüfen kannst, we
 Reprise ist ein Sprachen-Player, der Audio-Lernmaterial in Sätze teilt, damit du jeden Satz immer wieder hören kannst.
 Alles läuft auf deinem Gerät, ein Konto ist nicht nötig.
 
-Die Namen von Tasten und Menüs auf dieser Seite sind die, die die App auf Deutsch anzeigt. Reprise gibt es in 14 Anzeigesprachen („Einstellungen“ → „Anzeige“).
+Die Namen von Tasten und Menüs auf dieser Seite sind die, die die App auf Deutsch anzeigt. Reprise gibt es in 15 Anzeigesprachen („Einstellungen“ → „Anzeige“).
 
 ## Kontakt
 

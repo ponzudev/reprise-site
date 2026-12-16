@@ -10,7 +10,7 @@ description: Support for Reprise. How to import audio, what to check when senten
 Reprise is a language-learning audio player that splits audio into sentences so you can replay and repeat one sentence at a time.
 Everything runs on your device, and no account is required.
 
-The names of buttons and menus on this page are the ones the app shows in English. Reprise is available in 14 display languages (Settings → Display).
+The names of buttons and menus on this page are the ones the app shows in English. Reprise is available in 15 display languages (Settings → Display).
 
 ## Contact
 
