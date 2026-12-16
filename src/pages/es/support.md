@@ -10,7 +10,7 @@ description: Página de ayuda de Reprise. Cómo importar audio, qué revisar cua
 Reprise es un reproductor para aprender idiomas que divide el audio en frases para que puedas escucharlas una y otra vez.
 Todo funciona en tu dispositivo y no necesitas crear una cuenta.
 
-Los nombres de botones y menús de esta página son los que muestra la app en español. Reprise está disponible en 14 idiomas (Ajustes → Pantalla → «Idioma de la app»).
+Los nombres de botones y menús de esta página son los que muestra la app en español. Reprise está disponible en 15 idiomas (Ajustes → Pantalla → «Idioma de la app»).
 
 ## Contacto
 

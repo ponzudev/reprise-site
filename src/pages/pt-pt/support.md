@@ -10,7 +10,7 @@ description: "Suporte do Reprise: como importar áudio, o que verificar quando a
 O Reprise é um leitor de áudio para aprender línguas que divide o áudio em frases, para que possa ouvir e repetir uma frase de cada vez.
 Tudo funciona no seu dispositivo e não é necessário criar conta.
 
-Os nomes dos botões e menus nesta página são os que a app apresenta em português (Portugal). O Reprise está disponível em 14 idiomas (Definições → Apresentação).
+Os nomes dos botões e menus nesta página são os que a app apresenta em português (Portugal). O Reprise está disponível em 15 idiomas (Definições → Apresentação).
 
 ## Contacto
 

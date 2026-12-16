@@ -10,7 +10,7 @@ description: Assistenza per Reprise. Come importare l'audio, cosa controllare qu
 Reprise è un lettore per lo studio delle lingue che divide l'audio in frasi, così puoi riascoltarle e ripeterle una alla volta.
 Tutto funziona sul dispositivo e non serve registrare un account.
 
-I nomi dei pulsanti e dei menu in questa pagina sono quelli che l'app mostra in italiano. Reprise è disponibile in 14 lingue di visualizzazione (Impostazioni → Visualizzazione).
+I nomi dei pulsanti e dei menu in questa pagina sono quelli che l'app mostra in italiano. Reprise è disponibile in 15 lingue di visualizzazione (Impostazioni → Visualizzazione).
 
 ## Contatti
 
