@@ -64,12 +64,12 @@ export function docAlternates(rest: string): Partial<Record<DocLang, string>> {
   return result;
 }
 
-// 検索エンジンに載せる文書ページ。
+// 検索エンジンに載せる言語。
 // 訳しただけで中身がほぼ同じページが一度に増えると、サイト全体が「量産したページ」と見られてインデックスされにくくなる。
-// そこで、文書ページ（練習ガイド・サポート）は、元の日本語と英語だけを検索に載せる。ほかの言語のページは消さずに残し
-// （App Store のサポートの URL や、言語の切り替えから開ける）、noindex を付けてサイトマップと hreflang から外す。
+// そこで、トップページと文書ページ（練習ガイド・サポート）は、元の日本語と英語だけを検索に載せる。ほかの言語のページは消さずに残し
+// （App Store のマーケティング・サポートの URL や、言語の切り替えから開ける）、noindex を付けてサイトマップと hreflang から外す。
+// 2026-12 時点で、日本語・英語のページも「クロール済み - インデックス未登録」のままだったため、トップページも同じ扱いにした。
 // 言語を戻すのは、その国から実際に来る人がいて、ネイティブが読んで直し、その言語の学習者向けの例に書き換えてから。1 言語ずつ戻す。
-// 各言語のトップページ（src/pages/index.astro・[lang].astro）は文書ページではないので、ここに関係なく全言語を載せる。
 export const indexedDocLangs: readonly DocLang[] = ['ja', 'en'];
 
 /** どの言語でも検索に載せない文書ページ（検索から来る人の役に立たないもの）。 */
@@ -80,11 +80,22 @@ export function isDocIndexed(lang: DocLang, rest: string): boolean {
   return indexedDocLangs.includes(lang) && !unindexedDocs.has(rest);
 }
 
+/** その言語のトップページ（/・/en など）を検索に載せるか。 */
+export function isTopIndexed(lang: DocLang): boolean {
+  return indexedDocLangs.includes(lang);
+}
+
+/** 検索に載せるトップページだけの、言語 → パス（トップページの hreflang に使う）。 */
+export function topAlternates(): Partial<Record<DocLang, string>> {
+  return Object.fromEntries(docLangs.filter(isTopIndexed).map((lang) => [lang, languages[lang].path]));
+}
+
 /** サイトのパス（/de/guides/shadowing・/en など）を検索に載せるか。サイトマップで使う。 */
 export function isPathIndexed(pathname: string): boolean {
   const path = pathname.replace(/\.html$/, '').replace(/\/$/, '');
-  // 各言語のトップページは、いつも載せる。
-  if (path === '' || docLangs.some((lang) => languages[lang].path === path)) return true;
+  if (path === '') return isTopIndexed('ja');
+  const top = docLangs.find((lang) => languages[lang].path === path);
+  if (top) return isTopIndexed(top);
   const { lang, rest } = splitDocPath(path);
   return isDocIndexed(lang, rest);
 }

@@ -27,6 +27,7 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 - `public/robots.txt` は、OAI-SearchBot（ChatGPT の検索）・ChatGPT-User・Bingbot・Googlebot を名前で許可している。Cloudflare の「AI ボットのブロック」やマネージド robots.txt を有効にすると、これらが止められたり robots.txt が書き換えられたりするので、使わない
 - **IndexNow**: main へ push すると `.github/workflows/indexnow.yml` が、Cloudflare のデプロイが本番に出るのを `/build.txt` で待ち、出る前と中身が変わったページだけを `scripts/indexnow.mjs` で IndexNow に送る（Bing などがすぐ読みに来る）。全ページを送り直すときは `node scripts/indexnow.mjs`、ページを選ぶときは `node scripts/indexnow.mjs <URL> ...`
 - サイトマップには、検索に載せる・200 を返す・正規 URL のページだけを入れる（noindex・リダイレクト・404 は入れない）
+- 末尾にスラッシュの付いた URL（`/guides/`）は、`public/_redirects` で付かない URL へ 301 で転送する（Cloudflare の `html_handling` に任せると 307 になるため）。サイトのパスを 4 段以上にするときは、ここに 1 行足す
 - Google は Search Console、Bing は Bing Webmaster Tools で、サイトマップとインデックスの様子を見る
 
 ## ほかの言語のページ
@@ -39,7 +40,7 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 - **言語を足すとき**: `scripts/store-text.mjs` の `languages` と `src/data/i18n.ts` の `Lang`・`languages`・`strings` に足し、バッジ・紹介画像・QR コードを置く。`/s`（`src/pages/s.astro`）の言語の振り分けにも足す。ページ・サイトマップ・言語の切り替え・hreflang には自動で入る
 - App Store のリンクは、英語は国コードなし（見る人の国のストアが開く）、日本語は日本のストア、ほかはその言語でページが出る国のストア（韓国・中国・台湾・スペイン・ブラジル・ポルトガル・フランス・ドイツ・イタリア・オランダ・スウェーデン・ロシア）。スペイン語のページはスペイン向けの文面を使う（メキシコ向けのストアの文面との違いは言い回しだけ）
 - 練習ガイド・サポート・プライバシーポリシーは 14 言語すべてにある。ほかの言語の文書は `src/pages/<言語>/` に置き、先頭に `lang: <言語>` を書く。ナビゲーション・フッター・アプリの案内などの枠の言葉は `src/data/docs/<言語>.json`。同じ文書のほかの言語版は自動でフッターの言語の切り替えに出る（`src/data/docs.ts`）
-- **検索に載せる文書ページは、日本語と英語の練習ガイド・サポートだけ**（`src/data/docs.ts` の `indexedDocLangs`・`isDocIndexed`）。ほかの言語の文書ページと、全言語のプライバシーポリシーは noindex にし、サイトマップと hreflang から外している（ページは残す）。訳しただけのページを一度に増やすと、サイト全体が量産したページと見られてインデックスされにくくなるため。言語を戻すときは、その国から来る人がいて、ネイティブが読んで直し、その言語の学習者向けの例に書き換えてから、`indexedDocLangs` に 1 言語ずつ足し、Search Console でインデックスの様子を数週間見てから次へ進む。トップページは全言語を載せる
+- **検索に載せるのは、日本語と英語のトップページ・練習ガイド・サポートだけ**（`src/data/docs.ts` の `indexedDocLangs`・`isTopIndexed`・`isDocIndexed`）。ほかの言語のトップページと文書ページ、全言語のプライバシーポリシーは noindex にし、サイトマップと hreflang から外している（ページは残す。フッターの言語の切り替えと、App Store の各ロケールの URL からは開ける）。訳しただけのページを一度に増やすと、サイト全体が量産したページと見られてインデックスされにくくなるため（2026-12 に日本語・英語のページも含めて 1 ページもインデックスされていなかったので、トップページも外した）。言語を戻すときは、その国から来る人がいて、ネイティブが読んで直し、その言語の学習者向けの例に書き換えてから、`indexedDocLangs` に 1 言語ずつ足し、Search Console でインデックスの様子を数週間見てから次へ進む
 - `/privacy` の後半には英語版も残している（アプリの購読画面と、ストアの説明文の「プライバシーポリシー」が `/privacy` を指しているため）
 - ほかの言語の文書は日本語の文書の訳。画面の言葉（ボタン・メニュー名）は、アプリのその言語の表示（String Catalog）と同じにする。日本語を直したら、ほかの言語も直す
 - App Store Connect の各ロケールの「マーケティング URL」「サポート URL」「プライバシーポリシー URL」は、アプリ側リポジトリの `store/metadata/<ロケール>/marketing_url.txt`・`support_url.txt` で、その言語のページへ向ける

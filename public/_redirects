@@ -1,0 +1,6 @@
+# 末尾にスラッシュの付いた URL を、付かない正規の URL へ恒久的に（301）転送する。
+# Cloudflare の html_handling（drop-trailing-slash）に任せると 307（一時的な転送）になり、
+# 検索エンジンが別の URL として扱い続けることがあるため。サイトのパスは 3 段まで（/en/guides/shadowing）。
+/:a/ /:a 301
+/:a/:b/ /:a/:b 301
+/:a/:b/:c/ /:a/:b/:c 301
