@@ -8,6 +8,7 @@ import { featureScreens } from '../data/featureScreens';
 import { site } from '../data/site';
 import { faq } from '../data/faq';
 import { languages } from '../data/i18n';
+import { topAlternates } from '../data/docs';
 import '../styles/lp.css';
 
 // 検索される言葉（リピーティング・シャドーイング）を両方入れる。App Store の名前「Reprise リピーティング＆シャドーイング」と揃える。
@@ -15,8 +16,8 @@ const title = 'Reprise（リプライズ）｜リピーティングとシャド�
 const description =
   '一文を聞く。合図が鳴ったら、同じ文を声に出す。言えるまで、その一文を繰り返す。Reprise は、教材や Podcast の音声を音声解析で自動的に一文ずつに分け、聞いた文の長さに合わせた間を用意する、ストイックな練習アプリです。文ごとの再生回数と、伝わるかチェックで「完璧！」になった文が残ります。基本機能は無料、アカウント登録は不要。';
 const store = site.appStoreUrl;
-// ほかの言語のトップページ（検索エンジン向けの hreflang と、フッターの言語の切り替えに使う）。
-const alternates = Object.fromEntries(Object.entries(languages).map(([code, item]) => [code, item.path]));
+// 検索に載せるほかの言語のトップページ（検索エンジン向けの hreflang。どれを載せるかは src/data/docs.ts の indexedDocLangs）。
+const alternates = topAlternates();
 
 const jsonLd = [
   {

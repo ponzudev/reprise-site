@@ -6,7 +6,7 @@ import Head from '../components/Head.astro';
 import AppStoreBadge from '../components/AppStoreBadge.astro';
 import { site, canonical, appStoreUrl } from '../data/site';
 import { languages, langs, strings, storeText, type Lang } from '../data/i18n';
-import { docStrings } from '../data/docs';
+import { docStrings, isTopIndexed, topAlternates } from '../data/docs';
 import '../styles/intl.css';
 
 export function getStaticPaths() {
@@ -18,7 +18,9 @@ const t = strings[lang];
 const text = storeText[lang];
 const language = languages[lang];
 const store = appStoreUrl(lang);
-const alternates = Object.fromEntries(Object.entries(languages).map(([code, item]) => [code, item.path]));
+// 検索に載せない言語のトップページは noindex にし、hreflang も出さない（src/data/docs.ts の indexedDocLangs）。
+const indexed = isTopIndexed(lang);
+const alternates = indexed ? topAlternates() : undefined;
 // 練習ガイド・サポート・プライバシーポリシーは、その言語のページ（src/pages/<言語>/）。
 const guidesUrl = `${language.path}/guides`;
 const supportUrl = `${language.path}/support`;
@@ -56,7 +58,7 @@ const file = (id: string) => `${order.indexOf(id) + 1}-${id}`;
 <!doctype html>
 <html lang={language.tag}>
 <head>
-<Head title={title} description={text.promotionalText} ogTitle={`Reprise — ${text.subtitle}`} jsonLd={jsonLd} lang={lang} alternates={alternates} />
+<Head title={title} description={text.promotionalText} ogTitle={`Reprise — ${text.subtitle}`} noindex={!indexed} jsonLd={jsonLd} lang={lang} alternates={alternates} />
 <meta name="theme-color" content="#ffffff">
 </head>
 <body>
