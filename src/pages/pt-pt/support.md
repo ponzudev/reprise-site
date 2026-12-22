@@ -36,7 +36,9 @@ Se estiver a comunicar um problema, as seguintes informações ajudam-nos a resp
 - **Corrigir divisões e texto** — unir uma frase que ficou cortada a meio e anular a união, dividir em fragmentos ou em blocos, “Ajustar esta frase” e voltar a dividir a faixa inteira. Há uma frase cortada a meio de propósito, para que possa experimentar unir
 - **Falar em voz alta e continuar** — shadowing e repetição, o Teste de clareza, a revisão das frases marcadas, o registo de estudo e como adicionar materiais
 
-O tutorial não conta para o número de materiais que pode ter gratuitamente. O texto do tutorial não pode ser reescrito (mas pode experimentar corrigir as divisões). Quando já não precisar dele, pode apagá-lo como qualquer outro material. Um tutorial apagado não volta a ser adicionado.
+O tutorial não conta para o número de materiais que pode ter gratuitamente. O texto do tutorial não pode ser reescrito (mas pode experimentar corrigir as divisões). Quando já não precisar dele, pode apagá-lo como qualquer outro material. Um tutorial apagado não volta a ser adicionado automaticamente.
+
+A partir da versão 1.3.4, pode rever os ecrãs de boas-vindas e o tutorial quando quiser em Definições → “Ver a introdução novamente”. Se tiver apagado o tutorial, este volta a ser adicionado. Os seus outros materiais e o registo de estudo mantêm-se.
 
 ### De onde posso importar áudio?
 

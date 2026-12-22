@@ -36,7 +36,9 @@ Dat is een tutorial die wordt toegevoegd als je de app voor het eerst opent. Dri
 - **Opdeling en tekst corrigeren** — een zin die halverwege is afgebroken samenvoegen en dat weer ongedaan maken, opdelen in zinsdelen of woordgroepen, “Pas deze zin aan” en de hele track opnieuw opdelen. Eén zin is met opzet halverwege afgebroken, zodat je het samenvoegen echt kunt uitproberen
 - **Hardop oefenen en volhouden** — shadowing en nazeggen (repeating), de Helderheidscheck, zinnen met een bladwijzer herhalen, het leerlogboek en materiaal toevoegen
 
-De tutorial telt niet mee voor het aantal materialen dat je gratis kunt bewaren. De tekst van de tutorial kun je niet herschrijven (de opdeling corrigeren kun je wel uitproberen). Heb je hem niet meer nodig, dan kun je hem verwijderen zoals elk ander materiaal. Een verwijderde tutorial wordt niet opnieuw toegevoegd.
+De tutorial telt niet mee voor het aantal materialen dat je gratis kunt bewaren. De tekst van de tutorial kun je niet herschrijven (de opdeling corrigeren kun je wel uitproberen). Heb je hem niet meer nodig, dan kun je hem verwijderen zoals elk ander materiaal. Een verwijderde tutorial wordt niet automatisch opnieuw toegevoegd.
+
+Vanaf versie 1.3.4 kun je de welkomstschermen en de tutorial op elk moment opnieuw bekijken via Instellingen → “Introductie opnieuw bekijken”. Had je de tutorial verwijderd, dan wordt die weer toegevoegd. Je andere materialen en je leerlogboek blijven ongewijzigd.
 
 ### Waarvandaan kan ik audio importeren?
 
