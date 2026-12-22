@@ -36,7 +36,9 @@ Das ist ein Tutorial, das beim ersten Öffnen der App hinzugefügt wird. Drei Tr
 - **Teilung und Text korrigieren** — einen mittendrin abgeschnittenen Satz verbinden und das Verbinden widerrufen, in Phrasen oder Chunks teilen, „Diesen Satz anpassen“ und den ganzen Track erneut teilen. Ein Satz ist absichtlich mittendrin abgeschnitten, damit du das Verbinden ausprobieren kannst
 - **Laut sprechen und dranbleiben** — Shadowing und Nachsprechen, Klarheits-Check, Wiederholen der Sätze mit Lesezeichen, Lernprotokoll und Hinzufügen von Material
 
-Das Tutorial zählt nicht zur Anzahl der Materialien, die du kostenlos behalten kannst. Der Text des Tutorials lässt sich nicht umschreiben (die Teilung kannst du aber korrigieren). Wenn du es nicht mehr brauchst, kannst du es wie jedes andere Material löschen. Ein gelöschtes Tutorial wird nicht erneut hinzugefügt.
+Das Tutorial zählt nicht zur Anzahl der Materialien, die du kostenlos behalten kannst. Der Text des Tutorials lässt sich nicht umschreiben (die Teilung kannst du aber korrigieren). Wenn du es nicht mehr brauchst, kannst du es wie jedes andere Material löschen. Ein gelöschtes Tutorial wird nicht automatisch erneut hinzugefügt.
+
+Ab Version 1.3.4 kannst du dir die Willkommensseiten und das Tutorial jederzeit unter „Einstellungen“ → „Einführung erneut ansehen“ noch einmal ansehen. Ein gelöschtes Tutorial wird dabei wieder hinzugefügt. Deine anderen Materialien und dein Lernprotokoll bleiben unverändert.
 
 ### Woher kann ich Audio importieren?
 

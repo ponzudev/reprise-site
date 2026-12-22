@@ -36,7 +36,9 @@ Es un tutorial que se añade la primera vez que abres la app. Tres pistas (unos 
 - **Corrige divisiones y texto** — unir una frase que quedó partida por la mitad y deshacer la unión, dividir en fragmentos o en bloques, «Ajustar esta frase» y volver a dividir toda la pista. Una frase está partida a propósito para que puedas probar a unirla
 - **Habla en voz alta y sigue** — shadowing y repetición, la Prueba de claridad, el repaso de las frases marcadas, el registro de estudio y cómo añadir materiales
 
-El tutorial no cuenta para el número de materiales que puedes tener gratis. Su texto no se puede reescribir (aunque sí puedes probar a corregir las divisiones). Cuando ya no lo necesites, puedes eliminarlo como cualquier otro material; una vez eliminado, no se vuelve a añadir.
+El tutorial no cuenta para el número de materiales que puedes tener gratis. Su texto no se puede reescribir (aunque sí puedes probar a corregir las divisiones). Cuando ya no lo necesites, puedes eliminarlo como cualquier otro material; una vez eliminado, no se vuelve a añadir automáticamente.
+
+A partir de la versión 1.3.4, puedes volver a ver las pantallas de bienvenida y el tutorial cuando quieras en Ajustes → «Volver a ver la introducción». Si habías eliminado el tutorial, se añade de nuevo. Tus demás materiales y tu registro de estudio no cambian.
 
 ### ¿Desde dónde puedo importar audio?
 

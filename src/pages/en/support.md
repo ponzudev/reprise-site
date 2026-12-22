@@ -36,7 +36,9 @@ It is a tutorial added the first time you open the app. Three tracks (about 4 mi
 - **Fixing splits and text** — merging a sentence that was cut in the middle and undoing it, splitting into phrases or chunks, “Adjust This Sentence,” and splitting the whole track again. One sentence is cut in the middle on purpose so you can try merging
 - **Speaking practice** — shadowing and repeating, Clarity Check, reviewing bookmarked sentences, the Study Log, and adding materials
 
-The tutorial does not count toward the number of materials you can keep for free. Its text cannot be rewritten (you can still try fixing the splits). You can delete it like any other material once you no longer need it; a deleted tutorial is not added again.
+The tutorial does not count toward the number of materials you can keep for free. Its text cannot be rewritten (you can still try fixing the splits). You can delete it like any other material once you no longer need it; a deleted tutorial is not added again automatically.
+
+In version 1.3.4 and later, you can go back through the welcome screens and the tutorial at any time from Settings → “View Introduction Again”. If you deleted the tutorial, this adds it again. Your other materials and your Study Log stay as they are.
 
 ### Where can I import audio from?
 

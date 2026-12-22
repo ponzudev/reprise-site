@@ -36,7 +36,9 @@ Det är en guide som läggs till första gången du öppnar appen. Tre spår (sa
 - **Rätta uppdelning och text** – att slå ihop en mening som klippts av mitt i och ångra det, att dela upp i fraser eller ordgrupper, ”Justera den här meningen” och att dela upp hela spåret igen. En mening är avsiktligt avklippt mitt i, så att du kan prova att slå ihop
 - **Tala högt och fortsätt** – shadowing och repeating, Tydlighetskoll, repetition av bokmärkta meningar, studieloggen och att lägga till material
 
-Guiden räknas inte in i antalet material du kan ha gratis. Guidens text kan inte skrivas om (men du kan prova att rätta uppdelningen). När du inte behöver den längre kan du radera den som vilket annat material som helst. En raderad guide läggs inte till igen.
+Guiden räknas inte in i antalet material du kan ha gratis. Guidens text kan inte skrivas om (men du kan prova att rätta uppdelningen). När du inte behöver den längre kan du radera den som vilket annat material som helst. En raderad guide läggs inte till igen automatiskt.
+
+Från och med version 1.3.4 kan du när som helst gå igenom välkomstskärmarna och guiden igen via Inställningar → ”Visa introduktionen igen”. Om du har raderat guiden läggs den till igen. Ditt övriga material och din studielogg påverkas inte.
 
 ### Varifrån kan jag importera ljud?
 

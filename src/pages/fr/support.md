@@ -36,7 +36,9 @@ C'est un tutoriel ajouté la première fois que vous ouvrez l'app. Trois pistes 
 - **Corriger le découpage et le texte** — fusionner une phrase coupée en plein milieu et annuler la fusion, découper en segments ou en blocs, « Ajuster cette phrase », et redécouper toute la piste. Une phrase y est volontairement coupée en plein milieu pour que vous puissiez essayer la fusion
 - **Parler et persévérer** — le shadowing et la répétition, le Test de clarté, la révision des phrases avec signet, le journal d'étude et l'ajout de supports
 
-Le tutoriel ne compte pas dans le nombre de supports que vous pouvez garder gratuitement. Son texte ne peut pas être modifié (vous pouvez tout de même essayer de corriger le découpage). Quand vous n'en avez plus besoin, vous pouvez le supprimer comme n'importe quel autre support. Un tutoriel supprimé n'est pas ajouté à nouveau.
+Le tutoriel ne compte pas dans le nombre de supports que vous pouvez garder gratuitement. Son texte ne peut pas être modifié (vous pouvez tout de même essayer de corriger le découpage). Quand vous n'en avez plus besoin, vous pouvez le supprimer comme n'importe quel autre support. Un tutoriel supprimé n'est pas ajouté à nouveau automatiquement.
+
+À partir de la version 1.3.4, vous pouvez revoir les écrans de bienvenue et le tutoriel à tout moment dans Réglages → « Revoir l'introduction ». Si vous aviez supprimé le tutoriel, il est ajouté à nouveau. Vos autres supports et votre journal d'étude restent inchangés.
 
 ### D'où puis-je importer de l'audio ?
 

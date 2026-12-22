@@ -36,7 +36,9 @@ Se segnali un problema, queste informazioni ci aiutano a rispondere più in fret
 - **Correggi divisioni e testo** — unire una frase tagliata a metà e annullare l'unione, dividere in segmenti o blocchi, “Regola questa frase” e dividere di nuovo l'intera traccia. Una frase è tagliata a metà apposta, così puoi provare a unirla
 - **Parla ad alta voce e continua** — shadowing e repeating, il Test di chiarezza, il ripasso delle frasi contrassegnate, il registro di studio e l'aggiunta di materiali
 
-Il tutorial non conta nel numero di materiali che puoi tenere gratis. Il suo testo non si può riscrivere (puoi comunque provare a correggere le divisioni). Quando non ti serve più, puoi eliminarlo come qualsiasi altro materiale; un tutorial eliminato non viene aggiunto di nuovo.
+Il tutorial non conta nel numero di materiali che puoi tenere gratis. Il suo testo non si può riscrivere (puoi comunque provare a correggere le divisioni). Quando non ti serve più, puoi eliminarlo come qualsiasi altro materiale; un tutorial eliminato non viene aggiunto di nuovo automaticamente.
+
+Dalla versione 1.3.4 puoi rivedere le schermate di benvenuto e il tutorial quando vuoi da Impostazioni → “Rivedi l'introduzione”. Se avevi eliminato il tutorial, viene aggiunto di nuovo. Gli altri materiali e il registro di studio restano invariati.
 
 ### Da dove posso importare l'audio?
 
