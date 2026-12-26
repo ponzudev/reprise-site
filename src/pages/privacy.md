@@ -5,7 +5,7 @@ description: Reprise（リプライズ）のプライバシーポリシー。音
 ---
 # Reprise（リプライズ）プライバシーポリシー
 
-最終更新日: 2026-12-15
+最終更新日: 2026-12-26
 
 ## 要約
 
@@ -88,9 +88,10 @@ Podcast から作った教材については、番組の RSS フィードの URL
 | ファイル | 利用者が選んだ、または他のアプリから共有された音声・動画ファイルを取り込むため（動画は音声だけを取り出して保存します） |
 | マイク | 利用者が「録音する」で録音した音声を教材として保存するため、および「伝わるかチェック」で自分の声を録音し、読んだ本文が正しく認識されるかを確かめるため。録音は利用者が始めたときだけ行い、端末内に保存します |
 | 写真（追加のみ） | 学習記録の共有で「写真に保存」を押したときに、作った画像を写真に追加するため。写真を読み取ることはありません |
+| 通知 | 利用者が「練習のリマインド」をオンにしたときに、選んだ時間に 1 日 1 回、練習をお知らせするため。通知は端末の中だけで作り、サーバーからは送りません。設定でいつでもオフにできます |
 | ネットワーク | Podcast の番組を検索し、RSS フィードとエピソードをダウンロードするため（上記「Podcast 機能の通信」）、フィードバックを送り、返信を受け取るため（上記「フィードバック」）、および利用状況を送るため（上記「利用状況」） |
 
-いずれも、取り込みと解析のためにのみ使用します。端末から読み取った内容（音声・曲・ファイル・写真）を外部へ送信することはありません。
+いずれも、上の用途のためにのみ使用します。端末から読み取った内容（音声・曲・ファイル・写真）を外部へ送信することはありません。
 
 ## Reprise Premium（定期購読）
 
@@ -129,7 +130,7 @@ reprise.app.support@gmail.com
 
 # Reprise Privacy Policy
 
-Last updated: 2026-12-15
+Last updated: 2026-12-26
 
 ## Summary
 
@@ -212,9 +213,10 @@ Only when you use "Add from Podcasts", or open study material created from a pod
 | Files | To import audio or video files you select or share from other apps (only the audio of a video is kept) |
 | Microphone | To save audio you record with "Record" as study material, and to record your own voice in "Clarity Check" so you can see whether the sentence you read is recognized correctly. Recording happens only when you start it, and recordings stay on the device |
 | Photos (add only) | To add the study-log image to your photo library when you tap Save to Photos. The app never reads your photos |
+| Notifications | To remind you to practice once a day at the time you choose, when you turn on "Practice Reminder". Reminders are created on the device, not sent from a server, and you can turn them off anytime in Settings |
 | Network | To search for podcasts and download their RSS feeds and episodes (see "Network use by the podcast feature"), to send feedback and receive replies (see "Feedback"), and to send usage data (see "Usage data") |
 
-Used only for importing and analysis. Nothing read from your device (audio, songs, files or photos) is transmitted anywhere.
+Used only for the purposes above. Nothing read from your device (audio, songs, files or photos) is transmitted anywhere.
 
 ## Reprise Premium (subscription)
 
