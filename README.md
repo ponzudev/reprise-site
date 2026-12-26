@@ -28,6 +28,7 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 - **IndexNow**: main へ push すると `.github/workflows/indexnow.yml` が、Cloudflare のデプロイが本番に出るのを `/build.txt` で待ち、出る前と中身が変わったページだけを `scripts/indexnow.mjs` で IndexNow に送る（Bing などがすぐ読みに来る）。全ページを送り直すときは `node scripts/indexnow.mjs`、ページを選ぶときは `node scripts/indexnow.mjs <URL> ...`
 - サイトマップには、検索に載せる・200 を返す・正規 URL のページだけを入れる（noindex・リダイレクト・404 は入れない）
 - 末尾にスラッシュの付いた URL（`/guides/`）は、`public/_redirects` で付かない URL へ 301 で転送する（Cloudflare の `html_handling` に任せると 307 になるため）。サイトのパスを 4 段以上にするときは、ここに 1 行足す
+- `http://` で来た要求は、`src/worker.js` が `https://` へ 301 で転送する。サイトのほかの配信は静的ファイルのまま（`wrangler.jsonc` の `assets`）
 - Google は Search Console、Bing は Bing Webmaster Tools で、サイトマップとインデックスの様子を見る
 
 ## ほかの言語のページ
@@ -50,6 +51,8 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 - 各ページの `<head>`（タイトル・説明・正規 URL・OGP・Smart App Banner・構造化データ）は `src/components/Head.astro` にまとめている
 - App Store の URL・料金・対応言語は `src/data/site.ts`、トップの「よくある質問」は `src/data/faq.ts`（画面と構造化データの両方に使う）。料金や機能が変わったら、この 2 つとトップの料金表を直す
 - 練習ガイドを足すときは、`src/pages/guides/`（ほかの言語は `src/pages/<言語>/guides/`）に Markdown を置く。先頭に `layout`・`title`・`description`・`order`（並び順）・`published`（公開日）を書くと、一覧・サイトマップ・ほかのガイドからのリンクに自動で入る
+- ガイドの終わりに出す「ほかの練習ガイド」は、並び順で次の 3 本のタイトルだけ（`src/layouts/GuideLayout.astro`）。全部を説明文つきで出すと、短いガイドどうしが似たページになるため
+- 日本語と英語のシャドーイング・リピーティングのガイドには、例文・詰まる原因の表・進め方の例がある。訳ではなく、読む人の学習言語に合わせて別々に書いたもの（日本語は英語の例文、英語はスペイン語・フランス語の例文）なので、検索に載せていないほかの言語には訳さない。中身を直したら、先頭の `updated` を直した日にする
 - SNS 共有用の画像は `public/assets/og.png`（1200×630）。元は `scripts/og.html` で、`npx -p playwright node scripts/og.mjs` で作り直す
 - `/s`（`src/pages/s.astro`）は、アプリの学習記録の共有で投稿文に入るリンクの行き先。iPhone なら App Store へ、それ以外はブラウザーの言語に合うトップページへ送る（検索には出さない）。アプリが投稿文に入れる URL なので、パスを変えない。`src/data/site.ts` の `appStoreProviderId` に App Store Connect のプロバイダ ID を入れると、サイトの App Store へのリンクすべてにキャンペーンの印が付き、どこから来た人がダウンロードしたかを App Store Connect の「App アナリティクス」で見られる（言語ごとのページは `site-<言語>`（`site-ja`・`site-en`・`site-de` など。言語は URL のパスと同じ）、QR コードは `qr-<言語>`、学習記録の共有は `share`）
 - App Store へのボタンとリンクは、このサイトの転送リンク `https://reprise.ponzudev.app/go/<印>` を通す（`src/data/site.ts` の `storeLink`）。`/go/*` は管理ダッシュボード（`ponzudev/console`）の Worker が受け、押された回数を数えてから、その言語のストアへキャンペーンの印を付けて送る。印（`site-<言語>`・`share`）と送り先の国は console の `links` に登録してある。言語を足したら console にも `site-<言語>` を足す（登録のない印は、印なしの製品ページへ送られる）。QR コードは画像なので、これまでどおり App Store の URL を直接指す
