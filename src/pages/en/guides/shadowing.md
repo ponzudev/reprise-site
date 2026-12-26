@@ -2,9 +2,10 @@
 layout: ../../../layouts/GuideLayout.astro
 lang: en
 title: How to shadow with any audio you like
-description: The basic steps of shadowing, and how to practice with audio you choose yourself, such as podcasts or your own audio files. Even audio without a script can be split into sentences for practice in Reprise.
+description: The basic steps of shadowing, a worked example, fixes for the places you get stuck, and a sample one-week plan, plus how to practice with podcasts or your own audio files.
 order: 1
 published: 2026-11-10
+updated: 2026-12-27
 ---
 
 # How to shadow with any audio you like
@@ -22,6 +23,50 @@ If you start chasing the audio right away, your mouth often can't keep up. Going
 5. Redo only the sentences you stumbled on. Go back to the sentences you couldn't say and repeat them at a slower speed
 
 It is easier to keep going if you practice a short piece of 1–2 minutes many times. If it feels too fast, start at a lower speed.
+
+## A worked example
+
+Say you are learning Spanish and this sentence comes up:
+
+> ¿Me puedes decir a qué hora sale el tren?
+> (Can you tell me what time the train leaves?)
+
+If you read it word by word, the speaker will leave you behind, because the words are not said separately.
+
+- The beats to hit: **decir**, **hora**, **tren**
+- Where words join: the h in *hora* is silent, so *qué hora* runs together like “keh-ora.” In *sale el*, the two e sounds merge, so it comes out close to “sal-el”
+- What to keep even: Spanish vowels stay short and clear. English speakers tend to stretch the stressed ones and blur the rest, which is often what makes them fall behind
+
+On the first few passes, aim only for the three beats and mumble the rest. Once the beats land with the speaker, fill in the words between them.
+
+## Where you get stuck, and what to do about it
+
+If the same sentence trips you up three times in a row, stop chasing it. Look at the text and work out which of these it is.
+
+| What happens | Likely reason | Try this |
+|---|---|---|
+| You are late from the first word | You are waiting to be sure the sentence has started | Drop the first word and come in on the second |
+| Your mouth stops partway | A run of sounds is awkward for you | Say just that part about five times without the audio, then go back |
+| The end of the sentence disappears | You run out of breath or memory | Split it where the meaning breaks and practice the second half first |
+| You keep up but take nothing in | Copying the sounds uses all your attention | Read the text for meaning, then slow the audio a little |
+| You can't tell what is off | You can't hear yourself while speaking | Record yourself and compare one sentence at a time |
+
+If you can't stay with a sentence even while reading it, it is too hard to shadow for now. Use [repeating](/en/guides/repeating) until you can say it, then come back.
+
+## A sample week with one minute of audio
+
+Staying with the same minute lets you notice what changed since yesterday. This is one way to spread it out at 10–15 minutes a day. Stretch or shorten it to suit the audio.
+
+| Day | What to do | Move on when |
+|---|---|---|
+| 1 | Listen twice without the text, then check the meaning | You can say what each sentence is about |
+| 2 | Read along with the audio at a slower speed | You reach the end without stopping |
+| 3 | Work only on the sentences that tripped you up | Three or fewer still do |
+| 4–5 | Shadow without the text at a slower speed | You go silent in no more than two places |
+| 6 | Shadow at the original speed | Your beats land with the speaker's |
+| 7 | Record yourself, listen back, and pick one or two sentences to carry over | — |
+
+For notes, the date, the speed and the spot where you got stuck are enough. “Dec 3, 0.8×, *sale el* in sentence 3” tells you exactly where to start the next day.
 
 ## What gets in the way when you use your own audio
 

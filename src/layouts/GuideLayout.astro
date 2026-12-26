@@ -14,7 +14,11 @@ const t = docStrings[lang];
 const home = languages[lang].path;
 const guidesHref = docPath(lang, 'guides');
 const url = canonical(Astro.url.pathname);
-const others = (await getGuides(lang)).filter((guide) => canonical(guide.href) !== url);
+// 終わりに出すほかのガイドは、並び順で次の 3 本をタイトルだけ（最後まで行ったら先頭へ戻る）。
+// 全部を説明文つきで出すと、短いガイドでは本文の半分がどのページも同じ文章になり、検索で似たページと見られやすい。
+const guides = await getGuides(lang);
+const current = guides.findIndex((guide) => canonical(guide.href) === url);
+const others = [...guides.slice(current + 1), ...guides.slice(0, Math.max(current, 0))].slice(0, 3);
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -48,7 +52,7 @@ const jsonLd = [
     <h2>{t.otherGuides}</h2>
     <ul class="guide-list">
       {others.map((guide) => (
-        <li><a href={guide.href}><strong>{guide.title}</strong><span>{guide.description}</span></a></li>
+        <li><a href={guide.href}><strong>{guide.title}</strong></a></li>
       ))}
     </ul>
   </Fragment>

@@ -155,6 +155,11 @@ const switcher = versions ? (Object.entries(versions) as [DocLang, string][]) : 
       vertical-align: top;
     }
     main th { color: var(--muted); font-weight: 600; font-size: .85rem; }
+    /* スマホ幅で 3 列の表が、右端だけ切れて横スクロールになるのを防ぐ。 */
+    @media (max-width: 600px) {
+      main table { font-size: .9rem; }
+      main th, main td { min-width: 6em; padding: 10px 6px; }
+    }
     main code {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: .9em; background: var(--bg); padding: .1em .4em; border-radius: 6px;

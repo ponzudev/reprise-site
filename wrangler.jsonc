@@ -2,9 +2,13 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "reprise-site",
   "compatibility_date": "2026-11-01",
-  // 静的サイトなので Worker のコードは持たず、Astro のビルド結果（dist）をそのまま配信する。
+  // Astro のビルド結果（dist）をそのまま配信する。src/worker.js は http:// を https:// へ転送するだけで、
+  // どの要求もファイルより先にここを通す（run_worker_first）。転送しない要求は、そのまま dist のファイルを返す。
+  "main": "src/worker.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page"
   },
@@ -12,6 +16,8 @@
   "routes": [
     { "pattern": "reprise.ponzudev.app", "custom_domain": true }
   ],
+  // 手元（wrangler dev）では localhost として動かす。公開先のホスト名のままだと、http の要求が本番へ転送されてしまう。
+  "dev": { "host": "localhost" },
   // PR ごとのプレビュー（Workers Builds が `wrangler preview` で作る）に必要。中身は空でよい。
   "previews": {}
 }
