@@ -12,6 +12,7 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 | `/guides/◯◯` | `src/pages/guides/*.md` | 練習ガイド（シャドーイング・リピーティングなど。検索から来る人向けの記事） |
 | `/support` | `src/pages/support.md` | サポート・よくある質問（ストアの「サポート URL」） |
 | `/privacy` | `src/pages/privacy.md` | プライバシーポリシー（ストアの「プライバシーポリシー URL」） |
+| `/strata`（ほかの言語は `/<言語>/strata`） | `src/components/StrataPage.astro` | 英語リーディングアプリ Strata の商品案内（スタイルは `src/styles/strata.css`）。下の「Strata の商品案内」 |
 | `/sitemap.xml` | `src/pages/sitemap.xml.ts` | サイトマップ（ページを足すと自動で入る）。`public/robots.txt` から案内している |
 | `/build.txt` | `src/pages/build.txt.ts` | 公開中のサイトをビルドしたコミット。IndexNow の送信でデプロイが終わったかを見分けるのに使う |
 | `/c345184679ad4dd279f3395dd6705789.txt` | `public/` | IndexNow の鍵（公開してよい値） |
@@ -45,6 +46,16 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 - `/privacy` の後半には英語版も残している（アプリの購読画面と、ストアの説明文の「プライバシーポリシー」が `/privacy` を指しているため）
 - ほかの言語の文書は日本語の文書の訳。画面の言葉（ボタン・メニュー名）は、アプリのその言語の表示（String Catalog）と同じにする。日本語を直したら、ほかの言語も直す
 - App Store Connect の各ロケールの「マーケティング URL」「サポート URL」「プライバシーポリシー URL」は、アプリ側リポジトリの `store/metadata/<ロケール>/marketing_url.txt`・`support_url.txt` で、その言語のページへ向ける
+
+## Strata の商品案内
+
+- 文言は言語ごとに `src/data/strata/<言語>.ts`（型は `types.ts`）。見本の英文と構造は `article.ts` にあり、どの言語でも同じものを使う
+- **言語を足すとき**: `<言語>.ts` を作り、`src/data/strata/index.ts` の `texts` に 1 行足す。`/<言語>/strata`・言語の切り替え・hreflang・サイトマップに自動で入る
+- **App Store で公開したとき**: `src/data/strata/index.ts` の `appStoreUrl` を入れる（押された回数を数えるなら、console に登録した `/go/strata-site-ja`）。「公開準備中」が App Store のバッジに変わり、noindex が外れてサイトマップに入る
+- 料金と本数は `src/data/strata/plan.ts`。案内ページの料金の節とよくある質問に使う。変えたら `src/pages/strata/support.md` の「料金と購読」も直す
+- サポートとプライバシーポリシーは `src/pages/strata/support.md`・`privacy.md`（ほかの言語は `src/pages/<言語>/strata/`）。先頭に `app: strata` と書くと、枠が Strata のものになる。アプリの設定画面と App Store の申請欄がこの URL を指すので、パスを変えない
+- 解説のしくみや送るデータがアプリで変わったら、案内ページの「送るものと、送らないもの」とプライバシーポリシーの両方を直す
+- アイコンはアプリの `AppIcon-1024.png` を縮小したもの、SNS 共有用の画像は `scripts/strata-og.html` を 1200×630 で撮ったもの（どちらも `public/assets/strata/`）
 
 ## 検索・共有のための設定
 

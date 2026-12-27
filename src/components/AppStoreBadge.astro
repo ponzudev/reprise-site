@@ -3,14 +3,14 @@
 // リンクは転送リンク（/go/<campaign>）を通り、その言語のストアへ、どこから来たかの印を付けて送られる。
 import { storeLink } from '../data/site';
 import { strings, type Lang } from '../data/i18n';
-interface Props { compact?: boolean; lang?: 'ja' | Lang; campaign?: string }
+interface Props { compact?: boolean; lang?: 'ja' | Lang; campaign?: string; /** Reprise のほかのアプリの行き先と読み上げの言葉。 */ href?: string; label?: string }
 const { compact = false, lang = 'ja', campaign = `site-${lang}` } = Astro.props;
-const label = lang === 'ja' ? 'App Store で Reprise をダウンロード' : strings[lang].badgeLabel;
+const label = Astro.props.label ?? (lang === 'ja' ? 'App Store で Reprise をダウンロード' : strings[lang].badgeLabel);
 // バッジの横幅は言語で違う（高さ 40 のときの幅。縦横比を変えない。日本語のほかは src/data/i18n.ts）。
 const width = lang === 'ja' ? 109 : strings[lang].badgeWidth;
 const alt = lang === 'ja' ? 'App Store からダウンロード' : strings[lang].badgeAlt;
 ---
-<a class:list={['app-store-badge', { compact }]} href={storeLink(campaign)} aria-label={label}>
+<a class:list={['app-store-badge', { compact }]} href={Astro.props.href ?? storeLink(campaign)} aria-label={label}>
   <img src={`/assets/app-store-badge-${lang}.svg`} width={width} height="40" alt={alt} />
 </a>
 <style>

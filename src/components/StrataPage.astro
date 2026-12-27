@@ -1,0 +1,248 @@
+---
+// Strata の商品案内ページの本体。言語によらず同じ作りで、文言は src/data/strata/<言語>.ts から読む。
+import Head from './Head.astro';
+import AppStoreBadge from './AppStoreBadge.astro';
+import { site, canonical } from '../data/site';
+import { languages } from '../data/i18n';
+import type { DocLang } from '../data/docs';
+import { strata, strataHead, texts, isReleased, strataAlternates, strataPath, hasStrataPage } from '../data/strata';
+import { article } from '../data/strata/article';
+import '../styles/strata.css';
+
+interface Props { lang: DocLang }
+const { lang } = Astro.props;
+const t = texts[lang];
+if (!t) throw new Error(`src/data/strata に ${lang} の文言がありません`);
+if (t.demo.sentences.length !== article.sentences.length) throw new Error(`${lang} の見本の解説の数が、英文の数と合いません`);
+
+const url = canonical(strataPath(lang));
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'MobileApplication',
+    name: strata.name,
+    description: t.description,
+    url,
+    image: site.url + strata.touchIcon,
+    operatingSystem: 'iOS 26.0',
+    applicationCategory: 'EducationalApplication',
+    inLanguage: languages[lang].tag,
+    ...(isReleased && { installUrl: strata.appStoreUrl }),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: t.faq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
+const nav = [
+  { href: '#layers', label: t.nav.layers },
+  { href: '#materials', label: t.nav.materials },
+  { href: '#review', label: t.nav.review },
+  { href: '#pricing', label: t.nav.pricing },
+  { href: '#privacy', label: t.nav.privacy },
+];
+const versions = Object.entries(strataAlternates) as [DocLang, string][];
+---
+<!doctype html>
+<html lang={languages[lang].tag}>
+<head>
+  <Head title={t.title} description={t.description} ogTitle={t.ogTitle} jsonLd={jsonLd} lang={lang}
+    alternates={strataAlternates} noindex={!isReleased} app={strataHead} />
+  <meta name="theme-color" content="#173353">
+</head>
+<body>
+<a class="skip" href="#main">{t.skip}</a>
+
+<div class="top">
+  <header class="header wrap">
+    <a class="brand" href={strataPath(lang)}><img src={strata.icon} width="36" height="36" alt="">{strata.name}</a>
+    <nav aria-label={t.nav.label}>
+      {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+    </nav>
+  </header>
+
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <h1>{t.hero.heading.map((line) => <span>{line}</span>)}</h1>
+      <p class="lead">{t.hero.lead}</p>
+      {isReleased
+        ? <AppStoreBadge lang={lang} href={strata.appStoreUrl} label={t.badgeLabel} />
+        : <p class="soon">{t.comingSoon}</p>}
+      <p class="micro">{t.hero.requirement}</p>
+    </div>
+
+    <figure class="demo" aria-label={t.demo.label}>
+      <div class="phone">
+        <div class="reader" lang="en">
+          <p class="article-title">{article.title}</p>
+          <div class="article-body">
+            {article.sentences.map((sentence, i) => (
+              <Fragment><button type="button" aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={`sentence-${i}`}>{sentence.text}</button></Fragment>
+            ))}
+          </div>
+        </div>
+        <p class="demo-hint">{t.demo.hint}</p>
+        <div class="sheets">
+          {article.sentences.map((sentence, i) => {
+            const note = t.demo.sentences[i];
+            const used = new Set(sentence.diagram.map((part) => part.role).filter(Boolean));
+            return (
+              <div class="sheet" id={`sentence-${i}`} data-active={i === 0 ? '' : undefined}>
+                <p class="diagram" lang="en" role="img" aria-label={sentence.text}>
+                  {sentence.diagram.map((part, j) => (
+                    <Fragment>{part.open || part.close
+                      ? <span class:list={['bracket', part.open ?? part.close]} data-role={part.role}>{part.open ? '[' : ']'}</span>
+                      : <span class:list={[part.role && 'part']} data-role={part.role}>{part.text}</span>}{part.open || sentence.diagram[j + 1]?.close ? '' : ' '}</Fragment>
+                  ))}
+                </p>
+                <ul class="legend">
+                  {Object.entries(t.demo.roles).filter(([role]) => used.has(role as 'S')).map(([role, name]) => (
+                    <li data-role={role}><b>{role}</b>{name}</li>
+                  ))}
+                </ul>
+                <h2>{t.demo.structure}</h2>
+                <p>{note.structure}</p>
+                <h2>{t.demo.words}</h2>
+                {note.words.map((word) => (
+                  <p><b lang="en">{word.word}</b> <span class="sound">{word.sound}</span> <span class="kind">{word.kind}</span> {word.meaning}</p>
+                ))}
+                {note.references.length > 0 && <h2>{t.demo.references}</h2>}
+                {note.references.map((item) => (
+                  <p lang="en"><b>{item.word}</b> → {item.refersTo}</p>
+                ))}
+                <h2>{t.demo.translation}</h2>
+                <p>{note.translation}</p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+      <figcaption>{t.demo.note}</figcaption>
+    </figure>
+  </section>
+</div>
+
+<main id="main">
+  <section class="section wrap" id="layers">
+    <div class="heading">
+      <h2>{t.layers.heading}</h2>
+      <p>{t.layers.lead}</p>
+    </div>
+    <ol class="layers">
+      {t.layers.items.map((item) => <li><h3>{item.name}</h3><p>{item.text}</p></li>)}
+    </ol>
+  </section>
+
+  <section class="section tinted" id="materials">
+    <div class="wrap">
+      <div class="heading">
+        <h2>{t.materials.heading}</h2>
+        <p>{t.materials.lead}</p>
+      </div>
+      <dl class="rows">
+        {t.materials.items.map((item) => <div><dt>{item.name}</dt><dd>{item.text}</dd></div>)}
+      </dl>
+      <p class="fine">{t.materials.note}</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="review">
+    <div class="heading">
+      <h2>{t.review.heading}</h2>
+      <p>{t.review.lead}</p>
+    </div>
+    <dl class="rows">
+      {t.review.items.map((item) => <div><dt>{item.name}</dt><dd>{item.text}</dd></div>)}
+    </dl>
+  </section>
+
+  <section class="section tinted" id="pricing">
+    <div class="wrap">
+      <div class="heading">
+        <h2>{t.pricing.heading}</h2>
+        <p>{t.pricing.lead}</p>
+      </div>
+      <div class="cards">
+        {t.pricing.plans.map((item) => (
+          <div>
+            <h3>{item.name}</h3>
+            <p class="price">{item.price}{item.unit && <small> {item.unit}</small>}</p>
+            <p class="price-sub">{item.sub}</p>
+            <ul>{item.items.map((line) => <li>{line}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+      <ul class="fine">{t.pricing.notes.map((line) => <li>{line}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section" id="privacy">
+    <div class="wrap">
+      <div class="heading">
+        <h2>{t.privacy.heading}</h2>
+        <p>{t.privacy.lead}</p>
+      </div>
+      <div class="cards outlined">
+        <div><h3>{t.privacy.sentTitle}</h3><ul>{t.privacy.sent.map((item) => <li>{item}</li>)}</ul></div>
+        <div><h3>{t.privacy.keptTitle}</h3><ul>{t.privacy.kept.map((item) => <li>{item}</li>)}</ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tinted" id="faq">
+    <div class="wrap">
+      <div class="heading"><h2>{t.faqHeading}</h2></div>
+      <div class="faq">
+        {t.faq.map((item) => <details><summary>{item.q}</summary><p>{item.a}</p></details>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <img src={strata.touchIcon} width="72" height="72" alt="">
+      <h2>{t.closing.heading.map((line) => <span>{line}</span>)}</h2>
+      <p>{t.closing.text}</p>
+      {isReleased
+        ? <AppStoreBadge lang={lang} href={strata.appStoreUrl} label={t.badgeLabel} />
+        : <p class="soon">{t.comingSoon}</p>}
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  {hasStrataPage(lang, 'support') && <a href={strataPath(lang, 'support')}>{t.footer.support}</a>}
+  {hasStrataPage(lang, 'privacy') && <a href={strataPath(lang, 'privacy')}>{t.footer.privacy}</a>}
+  <a href={languages[lang].path}>{t.footer.sibling}</a>
+  {versions.length > 1 && (
+    <nav aria-label={t.footer.languages}>
+      {versions.map(([code, href]) => (
+        code === lang
+          ? <span aria-current="page">{languages[code].label}</span>
+          : <a href={href} lang={languages[code].tag} hreflang={languages[code].tag}>{languages[code].label}</a>
+      ))}
+    </nav>
+  )}
+  <small>© {strata.name}</small>
+</footer>
+
+<script>
+  // 見本の文を押すと、その文の解説に切り替える。
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.article-body button');
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      buttons.forEach((other) => {
+        const active = other === button;
+        other.setAttribute('aria-expanded', String(active));
+        document.getElementById(other.getAttribute('aria-controls') ?? '')?.toggleAttribute('data-active', active);
+      });
+    });
+  });
+</script>
+</body>
+</html>
