@@ -11,8 +11,8 @@ export const strata = {
   // App Store の製品ページの URL。空のうちは「公開準備中」と出し、ページを検索に載せない（noindex・サイトマップに入れない）。
   // 公開したら入れる。押された回数を数えるなら、管理ダッシュボード（ponzudev/console）に登録した転送リンク（/go/<印>）にする。
   appStoreUrl: '',
-  // App Store の Apple ID（数字）。入れると、iPhone の Safari で上に App Store の案内（Smart App Banner）が出る。
-  appId: '',
+  // App Store の Apple ID。公開後（appStoreUrl を入れたあと）は、iPhone の Safari で上に App Store の案内（Smart App Banner）が出る。
+  appId: '6837551813',
   // サポートの窓口。Reprise と同じアドレスで受ける。
   supportEmail: 'reprise.app.support@gmail.com',
   icon: '/assets/strata/icon-120.png',
@@ -22,6 +22,9 @@ export const strata = {
 };
 
 export const isReleased = strata.appStoreUrl !== '';
+
+/** Head.astro に渡す値。公開するまでは App Store の案内を出さない。 */
+export const strataHead = { ...strata, appId: isReleased ? strata.appId : '' };
 
 export const strataLangs = Object.keys(texts) as DocLang[];
 

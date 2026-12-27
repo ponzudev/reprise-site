@@ -5,7 +5,7 @@ import AppStoreBadge from './AppStoreBadge.astro';
 import { site, canonical } from '../data/site';
 import { languages } from '../data/i18n';
 import type { DocLang } from '../data/docs';
-import { strata, texts, isReleased, strataAlternates, strataPath, hasStrataPage } from '../data/strata';
+import { strata, strataHead, texts, isReleased, strataAlternates, strataPath, hasStrataPage } from '../data/strata';
 import { article } from '../data/strata/article';
 import '../styles/strata.css';
 
@@ -52,7 +52,7 @@ const versions = Object.entries(strataAlternates) as [DocLang, string][];
 <html lang={languages[lang].tag}>
 <head>
   <Head title={t.title} description={t.description} ogTitle={t.ogTitle} jsonLd={jsonLd} lang={lang}
-    alternates={strataAlternates} noindex={!isReleased} app={strata} />
+    alternates={strataAlternates} noindex={!isReleased} app={strataHead} />
   <meta name="theme-color" content="#173353">
 </head>
 <body>

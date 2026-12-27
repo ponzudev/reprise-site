@@ -110,7 +110,7 @@ export const ja: StrataText = {
         name: 'Strata Premium',
         price: yen(plan.monthly),
         unit: '/ 月',
-        sub: `または年額 ${yen(plan.yearly)}（月あたり ${yen(Math.round(plan.yearly / 12))}）。年額は ${plan.trialDays} 日間の無料体験つき`,
+        sub: `または年額 ${yen(plan.yearly)}（月あたり ${yen(Math.round(plan.yearly / 12))}）。年額は、初めての方に限り ${plan.trialDays} 日間無料`,
         items: [`記事の解析：月 ${plan.premiumArticles} 本まで`, '使える機能は無料と同じ'],
       },
     ],
@@ -122,7 +122,7 @@ export const ja: StrataText = {
   },
   faqHeading: 'よくある質問',
   faq: [
-    { q: '料金はかかりますか？', a: `月 ${plan.freeArticles} 本の記事までは無料です。もっと読みたいときは、月 ${plan.premiumArticles} 本まで解析できる Strata Premium（月額 ${yen(plan.monthly)}、年額 ${yen(plan.yearly)}）があります。広告は出ません。` },
+    { q: '料金はかかりますか？', a: `月 ${plan.freeArticles} 本の記事までは無料です。もっと読みたいときは、月 ${plan.premiumArticles} 本まで解析できる Strata Premium（月額 ${yen(plan.monthly)}、年額 ${yen(plan.yearly)}）があります。年額は、初めて登録する方に限り ${plan.trialDays} 日間無料です。広告は出ません。` },
     { q: 'どの言語の記事を読めますか？', a: '英語の記事に対応しています。訳と解説は日本語です。' },
     { q: 'どのくらいの英語力が必要ですか？', a: '主語・動詞・目的語といった、中学・高校で習う文法の言葉がわかれば使えます。メディアは、入門から上級までの目安で選べます。' },
     { q: 'AI の解説は正しいですか？', a: '間違えることがあります。大事なところは、元の記事や辞書で確かめてください。' },

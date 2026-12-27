@@ -5,7 +5,7 @@ import Head from '../components/Head.astro';
 import { site, storeLink } from '../data/site';
 import { languages } from '../data/i18n';
 import { docStrings, docPath, splitDocPath, docAlternates, isDocIndexed, type DocLang } from '../data/docs';
-import { strata, texts as strataTexts, isReleased, strataPath } from '../data/strata';
+import { strata, strataHead, texts as strataTexts, isReleased, strataPath } from '../data/strata';
 
 const { frontmatter = {}, title: titleProp, description: descriptionProp, fullTitle, ogType, noindex, jsonLd, lang: langProp } = Astro.props;
 const title = titleProp ?? frontmatter.title;
@@ -55,7 +55,7 @@ const switcher = versions ? (Object.entries(versions) as [DocLang, string][]) : 
 <!doctype html>
 <html lang={languages[lang].tag}>
 <head>
-  <Head title={fullTitle ?? `${title}${strataText?.footer.titleSuffix ?? t.titleSuffix}`} description={description} ogType={ogType} noindex={unindexed} jsonLd={jsonLd} lang={lang} alternates={alternates} app={strataText && strata} />
+  <Head title={fullTitle ?? `${title}${strataText?.footer.titleSuffix ?? t.titleSuffix}`} description={description} ogType={ogType} noindex={unindexed} jsonLd={jsonLd} lang={lang} alternates={alternates} app={strataText && strataHead} />
   <style is:global>
     :root {
       --bg: #f7f7f9;
