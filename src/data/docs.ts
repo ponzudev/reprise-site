@@ -73,7 +73,7 @@ export function docAlternates(rest: string): Partial<Record<DocLang, string>> {
 export const indexedDocLangs: readonly DocLang[] = ['ja', 'en'];
 
 /** どの言語でも検索に載せない文書ページ（検索から来る人の役に立たないもの）。 */
-const unindexedDocs = new Set(['privacy']);
+const unindexedDocs = new Set(['privacy', 'strata/privacy']);
 
 /** その言語の、その文書ページ（rest は 'support'・'guides/shadowing' など）を検索に載せるか。 */
 export function isDocIndexed(lang: DocLang, rest: string): boolean {

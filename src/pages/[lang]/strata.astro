@@ -1,0 +1,11 @@
+---
+// Strata の商品案内ページ（日本語のほかの言語）。src/data/strata/index.ts の texts に足した言語だけ作られる。
+import StrataPage from '../../components/StrataPage.astro';
+import { strataLangs } from '../../data/strata';
+
+export function getStaticPaths() {
+  return strataLangs.filter((lang) => lang !== 'ja').map((lang) => ({ params: { lang }, props: { lang } }));
+}
+const { lang } = Astro.props;
+---
+<StrataPage lang={lang} />

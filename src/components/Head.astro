@@ -19,13 +19,16 @@ interface Props {
    * 検索エンジンが、見る人の言語に合うページを出せるようにする（hreflang）。
    */
   alternates?: Partial<Record<keyof typeof languages, string>>;
+  /** Reprise のほかのアプリのページで渡す、そのアプリの名前・画像・App Store の Apple ID。省くと Reprise。 */
+  app?: { name: string; appId: string; ogImage: string; favicon: string; touchIcon: string };
 }
 
-const { title, description, ogTitle = title, ogType = 'website', noindex = false, jsonLd, lang = 'ja', alternates } = Astro.props;
+const { title, description, ogTitle = title, ogType = 'website', noindex = false, jsonLd, lang = 'ja', alternates, app } = Astro.props;
 const url = canonical(Astro.url.pathname);
-const image = site.url + site.ogImage;
+const image = site.url + (app?.ogImage ?? site.ogImage);
+const appId = app ? app.appId : site.appId;
 const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
-const siteName = lang === 'ja' ? `${site.name}（${site.nameJa}）` : site.name;
+const siteName = app ? app.name : lang === 'ja' ? `${site.name}（${site.nameJa}）` : site.name;
 const alternateLinks = alternates && !noindex ? Object.entries(alternates) : [];
 // どの言語にも当てはまらない人には英語のページを出す。
 const fallback = alternates?.en;
@@ -39,7 +42,7 @@ const fallback = alternates?.en;
   <link rel="alternate" hreflang={languages[code].tag} href={canonical(path)}>
 ))}
 {alternateLinks.length > 0 && fallback && <link rel="alternate" hreflang="x-default" href={canonical(fallback)}>}
-<meta name="apple-itunes-app" content={`app-id=${site.appId}`}>
+{appId && <meta name="apple-itunes-app" content={`app-id=${appId}`}>}
 <meta property="og:site_name" content={siteName}>
 <meta property="og:locale" content={languages[lang].ogLocale}>
 {alternateLinks.filter(([code]) => code !== lang).map(([code]) => (
@@ -53,8 +56,8 @@ const fallback = alternates?.en;
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" href={app?.favicon ?? '/assets/favicon.png'}>
+<link rel="apple-touch-icon" href={app?.touchIcon ?? '/assets/apple-touch-icon.png'}>
 <link rel="sitemap" href="/sitemap.xml">
 {site.webAnalyticsToken && (
   <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.webAnalyticsToken })}></script>
