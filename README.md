@@ -52,7 +52,7 @@ Reprise（リプライズ）のサイト。Astro でビルドし、Cloudflare Wo
 - 文言は言語ごとに `src/data/strata/<言語>.ts`（型は `types.ts`）。見本の英文と構造は `article.ts` にあり、どの言語でも同じものを使う
 - **言語を足すとき**: `<言語>.ts` を作り、`src/data/strata/index.ts` の `texts` に 1 行足す。`/<言語>/strata`・言語の切り替え・hreflang・サイトマップに自動で入る
 - **App Store で公開したとき**: `src/data/strata/index.ts` の `appStoreUrl` と `appId` を入れる（押された回数を数えるなら、console に登録した `/go/strata-site-ja`）。「公開準備中」が App Store のバッジに変わり、noindex が外れてサイトマップに入る
-- 料金と無料で使える範囲は決まるまで書かない。決まったら、よくある質問の「料金はかかりますか？」を直す
+- 料金と本数は `src/data/strata/plan.ts`。案内ページの料金の節とよくある質問に使う。変えたら `src/pages/strata/support.md` の「料金と購読」も直す
 - サポートとプライバシーポリシーは `src/pages/strata/support.md`・`privacy.md`（ほかの言語は `src/pages/<言語>/strata/`）。先頭に `app: strata` と書くと、枠が Strata のものになる。アプリの設定画面と App Store の申請欄がこの URL を指すので、パスを変えない
 - 解説のしくみや送るデータがアプリで変わったら、案内ページの「送るものと、送らないもの」とプライバシーポリシーの両方を直す
 - アイコンはアプリの `AppIcon-1024.png` を縮小したもの、SNS 共有用の画像は `scripts/strata-og.html` を 1200×630 で撮ったもの（どちらも `public/assets/strata/`）

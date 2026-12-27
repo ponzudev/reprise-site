@@ -43,8 +43,8 @@ const nav = [
   { href: '#layers', label: t.nav.layers },
   { href: '#materials', label: t.nav.materials },
   { href: '#review', label: t.nav.review },
+  { href: '#pricing', label: t.nav.pricing },
   { href: '#privacy', label: t.nav.privacy },
-  { href: '#faq', label: t.nav.faq },
 ];
 const versions = Object.entries(strataAlternates) as [DocLang, string][];
 ---
@@ -161,23 +161,45 @@ const versions = Object.entries(strataAlternates) as [DocLang, string][];
     </dl>
   </section>
 
-  <section class="section tinted" id="privacy">
+  <section class="section tinted" id="pricing">
+    <div class="wrap">
+      <div class="heading">
+        <h2>{t.pricing.heading}</h2>
+        <p>{t.pricing.lead}</p>
+      </div>
+      <div class="cards">
+        {t.pricing.plans.map((item) => (
+          <div>
+            <h3>{item.name}</h3>
+            <p class="price">{item.price}{item.unit && <small> {item.unit}</small>}</p>
+            <p class="price-sub">{item.sub}</p>
+            <ul>{item.items.map((line) => <li>{line}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+      <ul class="fine">{t.pricing.notes.map((line) => <li>{line}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section" id="privacy">
     <div class="wrap">
       <div class="heading">
         <h2>{t.privacy.heading}</h2>
         <p>{t.privacy.lead}</p>
       </div>
-      <div class="data">
+      <div class="cards outlined">
         <div><h3>{t.privacy.sentTitle}</h3><ul>{t.privacy.sent.map((item) => <li>{item}</li>)}</ul></div>
         <div><h3>{t.privacy.keptTitle}</h3><ul>{t.privacy.kept.map((item) => <li>{item}</li>)}</ul></div>
       </div>
     </div>
   </section>
 
-  <section class="section wrap" id="faq">
-    <div class="heading"><h2>{t.faqHeading}</h2></div>
-    <div class="faq">
-      {t.faq.map((item) => <details><summary>{item.q}</summary><p>{item.a}</p></details>)}
+  <section class="section tinted" id="faq">
+    <div class="wrap">
+      <div class="heading"><h2>{t.faqHeading}</h2></div>
+      <div class="faq">
+        {t.faq.map((item) => <details><summary>{item.q}</summary><p>{item.a}</p></details>)}
+      </div>
     </div>
   </section>
 

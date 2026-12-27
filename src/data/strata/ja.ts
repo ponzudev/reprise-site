@@ -1,17 +1,19 @@
+import { plan } from './plan';
 import type { StrataText } from './types';
 
-// 料金・無料で使える範囲は決まっていないので、ここには書かない。決まったら faq の「料金」を直す。
+const yen = (value: number) => `¥${value.toLocaleString('ja-JP')}`;
+
 export const ja: StrataText = {
   title: 'Strata｜英語の記事を、文の構造から読む iPhone アプリ',
   description:
     'Strata は、英語の記事を一文ずつ読み解く iPhone アプリです。気になる文をタップすると、主語と動詞、節のまとまり、単語、指示語、訳が開きます。読んだ文と単語は、そのまま復習カードになります。',
   ogTitle: 'Strata — 読めない一文の、骨組みが見える。',
   skip: '本文へスキップ',
-  nav: { label: 'メインナビゲーション', layers: '解説', materials: '読むもの', review: '復習', privacy: 'データの扱い', faq: '質問' },
+  nav: { label: 'メインナビゲーション', layers: '解説', materials: '読むもの', review: '復習', pricing: '料金', privacy: 'データの扱い' },
   hero: {
     heading: ['読めない一文の、', '骨組みが見える。'],
     lead: 'Strata は、英語の記事を一文ずつ読み解くアプリです。気になる文をタップすると、どれが主語でどれが動詞か、どこからどこまでが一つのまとまりかが、文の上に描かれます。',
-    requirement: 'iPhone 対応 · iOS 26 以降',
+    requirement: `iPhone 対応 · iOS 26 以降 · 月 ${plan.freeArticles} 本の記事まで無料`,
   },
   comingSoon: 'App Store で公開準備中',
   badgeLabel: 'App Store で Strata をダウンロード',
@@ -93,9 +95,33 @@ export const ja: StrataText = {
     keptTitle: 'iPhone の中に置くもの',
     kept: ['閲覧の履歴と、保存した記事', '復習カードと単語帳', '記事ごとの読書の記録'],
   },
+  pricing: {
+    heading: '料金の違いは、解析できる本数だけ。',
+    lead: '復習も、読書の記録も、記事の保存も、無料のまま使えます。',
+    plans: [
+      {
+        name: '無料',
+        price: yen(0),
+        sub: 'まずは気になる記事で。',
+        items: [`記事の解析：月 ${plan.freeArticles} 本まで`, '解析した記事の解説と、文についての質問', '復習・単語帳・読書の記録'],
+      },
+      {
+        name: 'Strata Premium',
+        price: yen(plan.monthly),
+        unit: '/ 月',
+        sub: `または年額 ${yen(plan.yearly)}（月あたり ${yen(Math.round(plan.yearly / 12))}）。年額は ${plan.trialDays} 日間の無料体験つき`,
+        items: [`記事の解析：月 ${plan.premiumArticles} 本まで`, '使える機能は無料と同じ'],
+      },
+    ],
+    notes: [
+      `${plan.sentencesPerArticle} 文までの記事を 1 本と数えます。${plan.sentencesPerArticle * 2} 文なら 2 本、${plan.sentencesPerArticle * 2 + 20} 文なら 3 本です。`,
+      'その月の本数を使い切ると、翌月まで新しい解説と質問は使えません。解説が済んだ文は、そのまま読めます。',
+      '価格は日本の App Store のものです。Premium は自動更新の定期購読で、無料体験のあとは年額の購読に切り替わります。解約は、App Store のサブスクリプション設定からいつでもできます。',
+    ],
+  },
   faqHeading: 'よくある質問',
   faq: [
-    { q: '料金はかかりますか？', a: '料金は準備中です。公開するときに、このページと App Store でお知らせします。' },
+    { q: '料金はかかりますか？', a: `月 ${plan.freeArticles} 本の記事までは無料です。もっと読みたいときは、月 ${plan.premiumArticles} 本まで解析できる Strata Premium（月額 ${yen(plan.monthly)}、年額 ${yen(plan.yearly)}）があります。広告は出ません。` },
     { q: 'どの言語の記事を読めますか？', a: '英語の記事に対応しています。訳と解説は日本語です。' },
     { q: 'どのくらいの英語力が必要ですか？', a: '主語・動詞・目的語といった、中学・高校で習う文法の言葉がわかれば使えます。メディアは、入門から上級までの目安で選べます。' },
     { q: 'AI の解説は正しいですか？', a: '間違えることがあります。大事なところは、元の記事や辞書で確かめてください。' },

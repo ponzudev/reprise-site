@@ -24,7 +24,7 @@ export interface StrataText {
   description: string;
   ogTitle: string;
   skip: string;
-  nav: { label: string; layers: string; materials: string; review: string; privacy: string; faq: string };
+  nav: { label: string; layers: string; materials: string; review: string; pricing: string; privacy: string };
   hero: { heading: string[]; lead: string; requirement: string };
   /** 公開前に App Store のボタンの代わりに出す言葉。 */
   comingSoon: string;
@@ -45,6 +45,12 @@ export interface StrataText {
   materials: { heading: string; lead: string; items: { name: string; text: string }[]; note: string };
   review: { heading: string; lead: string; items: { name: string; text: string }[] };
   privacy: { heading: string; lead: string; sentTitle: string; sent: string[]; keptTitle: string; kept: string[] };
+  pricing: {
+    heading: string;
+    lead: string;
+    plans: { name: string; price: string; unit?: string; sub: string; items: string[] }[];
+    notes: string[];
+  };
   faqHeading: string;
   faq: { q: string; a: string }[];
   closing: { heading: string[]; text: string };
