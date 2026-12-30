@@ -5,8 +5,10 @@ export const plan = {
   yearly: 12000,
   /** 無料体験の日数（年額だけ）。 */
   trialDays: 7,
-  /** 1 か月に解析できる記事の本数。 */
-  freeArticles: 3,
+  /** 無料で解析できる記事の本数。初回と、使い切ったあとの毎週月曜日。 */
+  freeInitialArticles: 3,
+  freeWeeklyArticles: 1,
+  /** Premium で 1 か月に解析できる記事の本数。 */
   premiumArticles: 60,
   /** この文の数までを 1 本と数える。 */
   sentencesPerArticle: 50,
